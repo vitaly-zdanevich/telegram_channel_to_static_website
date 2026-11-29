@@ -20,6 +20,11 @@ prev_title = ""
 prev_body = "#linux\n#game\n#wwii\n#landing\n#ad\n#warthunder\nwarthunder.com"
 views = 15
 ids = [1092]
+
+[[extra.related]]
+path = "@/posts/2026-11-29-2303/index.md"
+label = "I did the #plugin for #audacity: export without reencoding - thr…"
+date = "2026-11-29"
 +++
 
 {{ tag(t="recording") }} my screen (like previous message) with {{ tag(t="ffmpeg") }}:  

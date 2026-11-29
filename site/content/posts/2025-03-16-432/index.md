@@ -22,6 +22,11 @@ views = 37
 ids = [432]
 
 [[extra.related]]
+path = "@/posts/2026-11-28-2301/index.md"
+label = "#animal #rat"
+date = "2026-11-28"
+
+[[extra.related]]
 path = "@/posts/2026-10-08-2197/index.md"
 label = "#animal #navyseal By oh10.23, source"
 date = "2026-10-08"
@@ -40,11 +45,6 @@ date = "2026-09-16"
 path = "@/posts/2026-07-27-2073/index.md"
 label = "#toy #animal #antlers"
 date = "2026-07-27"
-
-[[extra.related]]
-path = "@/posts/2026-06-27-1868/index.md"
-label = "#love #toy #breakup Eсли тяжело засыпать одному - можно обнимать…"
-date = "2026-06-27"
 +++
 
 {{ tag(t="animal") }}  

@@ -22,6 +22,11 @@ views = 20
 ids = [2075]
 
 [[extra.related]]
+path = "@/posts/2026-11-28-2301/index.md"
+label = "#animal #rat"
+date = "2026-11-28"
+
+[[extra.related]]
 path = "@/posts/2026-10-08-2197/index.md"
 label = "#animal #navyseal By oh10.23, source"
 date = "2026-10-08"
@@ -40,11 +45,6 @@ date = "2026-07-27"
 path = "@/posts/2026-03-13-1439/index.md"
 label = "#webdesign #animal #cat"
 date = "2026-03-13"
-
-[[extra.related]]
-path = "@/posts/2025-04-25-481/index.md"
-label = "#sex #mouse #horoscope From"
-date = "2025-04-25"
 +++
 
 {{ tag(t="animal") }}  

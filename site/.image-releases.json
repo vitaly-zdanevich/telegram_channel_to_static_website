@@ -23347,6 +23347,24 @@
       }
     },
     {
+      "message_id": 2071,
+      "media_id": 5418053862284795573,
+      "declared_bytes": 72967,
+      "tag": "images-2000",
+      "asset": "telegram-image-2071-5418053862284795573-x-564x755-72967.jpg",
+      "bytes": 72967,
+      "source": {
+        "kind": "photo",
+        "web_key": "5418053862284795573_1261488968_460005045"
+      },
+      "photo_variant": {
+        "kind": "x",
+        "width": 564,
+        "height": 755,
+        "bytes": 72967
+      }
+    },
+    {
       "message_id": 2073,
       "media_id": 5422557461912164380,
       "declared_bytes": 75571,
@@ -24538,6 +24556,78 @@
         "width": 857,
         "height": 1280,
         "bytes": 246249
+      }
+    },
+    {
+      "message_id": 2298,
+      "media_id": 5336863256515124094,
+      "declared_bytes": 272858,
+      "tag": "images-2000",
+      "asset": "telegram-image-2298-5336863256515124094-y-1024x1280-272858.jpg",
+      "bytes": 272858,
+      "source": {
+        "kind": "photo",
+        "web_key": "5336863256515124094_1242585307_460004222"
+      },
+      "photo_variant": {
+        "kind": "y",
+        "width": 1024,
+        "height": 1280,
+        "bytes": 272858
+      }
+    },
+    {
+      "message_id": 2299,
+      "media_id": 5285519061385160246,
+      "declared_bytes": 138546,
+      "tag": "images-2000",
+      "asset": "telegram-image-2299-5285519061385160246-y-731x1280-138546.jpg",
+      "bytes": 138546,
+      "source": {
+        "kind": "photo",
+        "web_key": "5285519061385160246_1230630805_460006966"
+      },
+      "photo_variant": {
+        "kind": "y",
+        "width": 731,
+        "height": 1280,
+        "bytes": 138546
+      }
+    },
+    {
+      "message_id": 2300,
+      "media_id": 5285519061385160168,
+      "declared_bytes": 146755,
+      "tag": "images-2000",
+      "asset": "telegram-image-2300-5285519061385160168-y-731x1280-146755.jpg",
+      "bytes": 146755,
+      "source": {
+        "kind": "photo",
+        "web_key": "5285519061385160168_1230630805_460006888"
+      },
+      "photo_variant": {
+        "kind": "y",
+        "width": 731,
+        "height": 1280,
+        "bytes": 146755
+      }
+    },
+    {
+      "message_id": 2302,
+      "media_id": 5285519061385159185,
+      "declared_bytes": 151151,
+      "tag": "images-2000",
+      "asset": "telegram-image-2302-5285519061385159185-y-731x1280-151151.jpg",
+      "bytes": 151151,
+      "source": {
+        "kind": "photo",
+        "web_key": "5285519061385159185_1230630805_460005905"
+      },
+      "photo_variant": {
+        "kind": "y",
+        "width": 731,
+        "height": 1280,
+        "bytes": 151151
       }
     }
   ]

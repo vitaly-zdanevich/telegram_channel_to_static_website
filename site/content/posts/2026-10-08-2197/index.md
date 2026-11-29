@@ -22,6 +22,11 @@ views = 10
 ids = [2197]
 
 [[extra.related]]
+path = "@/posts/2026-11-28-2301/index.md"
+label = "#animal #rat"
+date = "2026-11-28"
+
+[[extra.related]]
 path = "@/posts/2026-07-27-2073/index.md"
 label = "#toy #animal #antlers"
 date = "2026-07-27"
@@ -40,11 +45,6 @@ date = "2025-03-16"
 path = "@/posts/2026-07-27-2075/index.md"
 label = "#animal #mouse #grass #ground #watering #cares"
 date = "2026-07-27"
-
-[[extra.related]]
-path = "@/posts/2026-03-10-1417/index.md"
-label = "#stone #animal #museum #belarus #globustut #year2005"
-date = "2026-03-10"
 +++
 
 {{ tag(t="animal") }}  

@@ -12,10 +12,13 @@ discussions_html = "<section class='discussions' aria-labelledby='comments-headi
 id = 2296
 day = "2026-11-22"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2296"
+next_id = 2298
+next_title = ""
+next_body = "#нагенерыши\nЗаготовка, скорее концепция, даже."
 prev_id = 2295
 prev_title = ""
 prev_body = "#tbilisi\n#dayoflife\n#russian\n#art\nBy sergeyprihodko, source"
-views = 9
+views = 12
 ids = [2296]
 +++
 
