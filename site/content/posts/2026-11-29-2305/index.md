@@ -14,7 +14,7 @@ tg_url = "https://t.me/vitaly_zdanevich_chan/2305"
 prev_id = 2304
 prev_title = ""
 prev_body = "#ai\n#aiimages\n#timetraveler\nBy kadrianenyia, source"
-views = 1
+views = 3
 ids = [2305]
 
 [[extra.related]]

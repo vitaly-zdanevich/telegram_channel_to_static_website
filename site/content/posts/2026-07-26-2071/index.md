@@ -12,7 +12,6 @@ discussions_html = "<section class='discussions' aria-labelledby='comments-headi
 id = 2071
 day = "2026-07-26"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2071"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2071-5418053862284795573-x-564x755-72967.jpg"
 next_id = 2072
 next_title = ""
 next_body = "#beige\n#headphones\n#love\n#bear\nSource"
@@ -54,5 +53,3 @@ date = "2026-04-28"
 {{ tag(t="blueberry") }}
 
 {{ pinterest(url="https://www.pinterest.com/pin/96475617015276655/") }}
-
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2071-5418053862284795573-x-564x755-72967.jpg") }}

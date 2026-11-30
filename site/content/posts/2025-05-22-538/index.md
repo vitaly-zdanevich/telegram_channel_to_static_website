@@ -65,7 +65,7 @@ date = "2026-02-05"
 
 <https://commons.wikimedia.org/wiki/Commons:Upload_tools>  
 
-Мой тикет про segmentation fault [https://github.com/darktable-org/darktable/issues/18819](<https://github.com/darktable-org/darktable/issues/18819> "darktable is an open source photography workflow application and raw developer · 13527 stars · Languages: C 87%, Lua 5%, C++ 3% · 48813 commits · 1536 forks · 638 open issues/PRs · GPL-3.0 · last push 2026-11-29")  
+Мой тикет про segmentation fault [https://github.com/darktable-org/darktable/issues/18819](<https://github.com/darktable-org/darktable/issues/18819> "darktable is an open source photography workflow application and raw developer · 13536 stars · Languages: C 87%, Lua 5%, C++ 3% · 48828 commits · 1539 forks · 637 open issues/PRs · GPL-3.0 · last push 2026-11-30")  
 
 Моя тема для Darktable <https://gitlab.com/vitaly-zdanevich-configs/darktable/-/blob/master/user.css>  
 
