@@ -7,7 +7,6 @@ description = "Годердзи 10 апреля 2025 год"
 days = ["2025-04-13"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/468?comment=0'>Reply on Telegram</a></p></section>"
 id = 468
 day = "2025-04-13"
 tg_url = "https://t.me/vitaly_zdanevich_chan/468"
@@ -21,6 +20,7 @@ prev_body = "Пройти тест, узнай кто ты\n#psy\n#old\n#test\nS
 views = 42
 forwarded_from = "Батумчик 🌴 | Новости Батуми | Западная Грузия"
 forwarded_from_url = "https://t.me/batumchik/59247"
+forwarded_from_title = "Новостной канал о Батуми и западной Грузии на русском. Если тебе есть, что рассказать то пиши @tamari90 https://batumchik.ge · 21 292 subscribers"
 ids = [468]
 +++
 

@@ -7,7 +7,6 @@ description = "Цифровой двойник для сохранения го�
 days = ["2024-12-23"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/223?comment=0'>Reply on Telegram</a></p></section>"
 id = 223
 day = "2024-12-23"
 tg_url = "https://t.me/vitaly_zdanevich_chan/223"
@@ -21,6 +20,7 @@ prev_body = "#youtube"
 views = 47
 forwarded_from = "Национальный цифровой архив"
 forwarded_from_url = "https://t.me/ruarxive/107"
+forwarded_from_title = "Всё о цифровой архивации, спасении digital-born контента, архивации гибнущих сайтов и иных цифровых объектов. Сайт: https://ruarxive.org/ Чат @ruarxivechat Проект Информационной культуры @infoculture Контакт @ibegtin Иван Бегтин · 2 393 subscribers"
 ids = [223]
 +++
 

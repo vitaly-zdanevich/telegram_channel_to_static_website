@@ -8,7 +8,6 @@ days = ["2025-03-27"]
 tags = ["dune", "ussr", "mashup"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/447?comment=0'>Reply on Telegram</a></p></section>"
 id = 447
 day = "2025-03-27"
 tg_url = "https://t.me/vitaly_zdanevich_chan/447"
@@ -55,5 +54,3 @@ date = "2026-08-09"
 I do not know who is the author
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-447-5415638411328479712.jpg") }}
-
-🙏 1

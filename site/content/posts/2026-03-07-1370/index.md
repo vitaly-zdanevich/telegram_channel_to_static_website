@@ -5,13 +5,14 @@ description = "webdesign armenia"
 
 [taxonomies]
 days = ["2026-03-07"]
-tags = ["webdesign", "armenia", "video"]
+tags = ["webdesign", "armenia"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-1721'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/1370?comment=1721'><time datetime='2026-03-08T11:00:34+00:00'>2026-03-08 11:00 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1370?comment=1721'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1370?comment=0'>Reply on Telegram</a></p></section>"
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-1370'><h2 id='comments-heading-1370'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-1721'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/1370?comment=1721'><time datetime='2026-03-08T11:00:34+00:00'>2026-03-08 11:00 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1370?comment=1721'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1370?comment=0'>Reply on Telegram</a></p></section>"
 id = 1370
 day = "2026-03-07"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1370"
+og_image = "01.jpg"
 next_id = 1371
 next_title = ""
 next_body = "#button"
@@ -52,6 +53,6 @@ date = "2025-11-03"
 
 <https://khanofmir.neocities.org/ABOUT%20ME/About%20me>
 
-{{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/1370-01.mp4") }}
+![video](01.jpg)
 
-{{ tag(t="video") }}
+*▶ video — 0:46*

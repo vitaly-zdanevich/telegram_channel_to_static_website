@@ -8,11 +8,11 @@ days = ["2026-03-02"]
 tags = ["church", "horse", "wooden_cart", "belarus", "globustut", "year_2005"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (3)</h2><ol class='discussion-comments'><li id='comment-2033173701-1563'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/1292?comment=1563'><time datetime='2026-03-02T05:10:11+00:00'>2026-03-02 05:10 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1292?comment=1563'>Attachment (not archived)</a></p></li><li id='comment-2033173701-1564'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/1292?comment=1564'><time datetime='2026-03-02T05:10:11+00:00'>2026-03-02 05:10 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1292?comment=1564'>Attachment (not archived)</a></p></li><li id='comment-2033173701-1565'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/1292?comment=1565'><time datetime='2026-03-02T05:10:11+00:00'>2026-03-02 05:10 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1292?comment=1565'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1292?comment=0'>Reply on Telegram</a></p></section>"
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-1292'><h2 id='comments-heading-1292'>Comments (3)</h2><ol class='discussion-comments'><li id='comment-2033173701-1563'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/1292?comment=1563'><time datetime='2026-03-02T05:10:11+00:00'>2026-03-02 05:10 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1292?comment=1563'>Attachment (not archived)</a></p></li><li id='comment-2033173701-1564'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/1292?comment=1564'><time datetime='2026-03-02T05:10:11+00:00'>2026-03-02 05:10 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1292?comment=1564'>Attachment (not archived)</a></p></li><li id='comment-2033173701-1565'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/1292?comment=1565'><time datetime='2026-03-02T05:10:11+00:00'>2026-03-02 05:10 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1292?comment=1565'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1292?comment=0'>Reply on Telegram</a></p></section>"
 id = 1292
 day = "2026-03-02"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1292"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1292-5271994226549920844.jpg"
+og_image = "01.jpg"
 next_id = 1294
 next_title = ""
 next_body = "#abandone\n#castle\n#belarus\n#globustut\n#year2005\nSource"
@@ -57,6 +57,6 @@ date = "2026-02-28"
 
 [Source](https://commons.wikimedia.org/wiki/File:052-209_%D0%91%D0%BE%D1%80%D1%83%D0%BD%D1%8B,_%D1%81%D0%BD%D1%8F%D1%82%D0%BE_7_%D0%BC%D0%B0%D1%8F_2005.jpg)
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1292-5271994226549920844.jpg") }}
+{{ img(src="01.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1293-5271994226549920845.jpg") }}
+{{ img(src="02.jpg") }}

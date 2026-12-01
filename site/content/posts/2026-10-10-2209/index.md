@@ -5,13 +5,13 @@ description = "job jobinterview caffee psy trauma russian By lutchak1, source"
 
 [taxonomies]
 days = ["2026-10-10"]
-tags = ["job", "job_interview", "caffee", "psy", "trauma", "russian", "video"]
+tags = ["job", "job_interview", "caffee", "psy", "trauma", "russian"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2209?comment=0'>Reply on Telegram</a></p></section>"
 id = 2209
 day = "2026-10-10"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2209"
+og_image = "01.jpg"
 next_id = 2210
 next_title = ""
 next_body = "#github\n#webdesign\n#art\n#mascot\n#cat"
@@ -56,8 +56,6 @@ date = "2025-04-25"
 
 By [lutchak1](https://www.instagram.com/lutchak1/), [source](https://www.instagram.com/p/DeT-XSkNQDo/)
 
-{{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/2209-01.mp4") }}
+![video](01.jpg)
 
-😁 1
-
-{{ tag(t="video") }}
+*▶ video — 1:12*

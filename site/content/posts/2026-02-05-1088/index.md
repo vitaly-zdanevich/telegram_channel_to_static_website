@@ -8,7 +8,6 @@ days = ["2026-02-05"]
 tags = ["6февраля2026", "без_оплаты"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1088?comment=0'>Reply on Telegram</a></p></section>"
 id = 1088
 day = "2026-02-05"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1088"
@@ -22,6 +21,7 @@ prev_body = "#fashion\n#boy"
 views = 13
 forwarded_from = "Анонсы Laboratory Bar & Hookah (Batumi)"
 forwarded_from_url = "https://t.me/it_laboratory_batumi/774"
+forwarded_from_title = "Info : https://t.me/it_laboratory_batumi/471 🍔 Menu: https://menu.qrm.ge/laboratory-bar/1 Events in coctail/hookah bar We have private chat @marstut · 358 subscribers"
 ids = [1088]
 
 [[extra.related]]

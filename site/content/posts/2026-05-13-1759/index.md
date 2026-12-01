@@ -8,11 +8,10 @@ days = ["2026-05-13"]
 tags = ["style", "mdn", "screenshot"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1759?comment=0'>Reply on Telegram</a></p></section>"
 id = 1759
 day = "2026-05-13"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1759"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1759-5199865542213309154.jpg"
+og_image = "01.jpg"
 next_id = 1761
 next_title = ""
 next_body = "I love #ci so much that for the first time I depleted free 400 minutes per month, on #gitlab, on my FOSS non-commercial projects."
@@ -54,8 +53,6 @@ Sad that UI customization is rare.
 
 <https://gitlab.com/vitaly-zdanevich-styles/mdn>
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1759-5199865542213309154.jpg") }}
+{{ img(src="01.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1760-5199865542213309155.jpg") }}
-
-👍 1
+{{ img(src="02.jpg") }}

@@ -8,11 +8,10 @@ days = ["2026-01-25"]
 tags = ["aws", "cpu", "scalping", "cooling"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/941?comment=0'>Reply on Telegram</a></p></section>"
 id = 941
 day = "2026-01-25"
 tg_url = "https://t.me/vitaly_zdanevich_chan/941"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-941-5451802121863892626.jpg"
+og_image = "01.jpg"
 next_id = 943
 next_title = ""
 next_body = "#aws\n#cpu\n#memory\n#ram\nFrom"
@@ -54,6 +53,6 @@ date = "2026-06-11"
 
 {{ youtube(id="JeUpUK0nhC0") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-941-5451802121863892626.jpg") }}
+{{ img(src="01.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-942-5451802121863892627.jpg") }}
+{{ img(src="02.jpg") }}

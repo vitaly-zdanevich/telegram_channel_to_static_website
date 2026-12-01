@@ -8,7 +8,6 @@ days = ["2026-10-10"]
 tags = ["diy", "headphone", "china", "3d_print", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2207?comment=0'>Reply on Telegram</a></p></section>"
 id = 2207
 day = "2026-10-10"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2207"
@@ -55,7 +54,5 @@ date = "2026-06-18"
 By [nashallery](https://www.instagram.com/nashallery/), [source](https://www.instagram.com/p/Da6TwEvBn3q/)
 
 {{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/2207-01.mp4") }}
-
-👍 1
 
 {{ tag(t="video") }}

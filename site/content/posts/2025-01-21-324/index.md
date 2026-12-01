@@ -8,7 +8,6 @@ days = ["2025-01-21"]
 tags = ["embeded"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/324?comment=0'>Reply on Telegram</a></p><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/325?comment=0'>Reply on Telegram</a></p></section>"
 id = 324
 day = "2025-01-21"
 tg_url = "https://t.me/vitaly_zdanevich_chan/324"
@@ -20,6 +19,9 @@ prev_id = 322
 prev_title = ""
 prev_body = "#girl"
 views = 43
+forwarded_from = "∏ρØƒuñçτØρ Øπτµç∑ | 👁‍🗨››››"
+forwarded_from_url = "https://t.me/profunctor_io/6912"
+forwarded_from_title = "[профyнктор òптикс] КАНАЛ С ВАКАНСИЯМИ: @profunctor_jobs ПРЕДЛОЖКА: @pfoptix_bot ШАБЛОНЫ: @profunctor_templates «Эпицентр интернет-культуры в данный момент» © · 38 798 subscribers"
 ids = [324, 325]
 +++
 

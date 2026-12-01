@@ -8,7 +8,6 @@ days = ["2025-03-16"]
 tags = ["animal", "flying_squirrel", "love", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/432?comment=0'>Reply on Telegram</a></p></section>"
 id = 432
 day = "2025-03-16"
 tg_url = "https://t.me/vitaly_zdanevich_chan/432"
@@ -22,14 +21,14 @@ views = 37
 ids = [432]
 
 [[extra.related]]
-path = "@/posts/2026-11-28-2301/index.md"
-label = "#animal #rat"
-date = "2026-11-28"
-
-[[extra.related]]
 path = "@/posts/2026-10-08-2197/index.md"
 label = "#animal #navyseal By oh10.23, source"
 date = "2026-10-08"
+
+[[extra.related]]
+path = "@/posts/2026-11-28-2301/index.md"
+label = "#animal #rat \"ПРОХОДИ, ПРИСАЖИВАЙСЯ\" #нагенерыши"
+date = "2026-11-28"
 
 [[extra.related]]
 path = "@/posts/2026-10-13-2227/index.md"

@@ -8,14 +8,13 @@ days = ["2025-10-25"]
 tags = ["wget", "archivation", "games", "website"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/720?comment=0'>Reply on Telegram</a></p></section>"
 id = 720
 day = "2025-10-25"
 tg_url = "https://t.me/vitaly_zdanevich_chan/720"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-720-5472354420839806576.jpg"
-next_id = 721
+next_id = 724
 next_title = ""
-next_body = ""
+next_body = "#game\n#godofwar\n#playstation\n#compare\n🪓 Наглядное сравнение боя Кратоса и Тора из God of War Ragnarök на PS1 и PS5"
 prev_id = 719
 prev_title = ""
 prev_body = "#webdesign\n#games\n#rpg"

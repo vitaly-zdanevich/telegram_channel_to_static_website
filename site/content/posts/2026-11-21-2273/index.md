@@ -8,7 +8,6 @@ days = ["2026-11-21"]
 tags = ["ai", "fire", "computer_vision", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2273?comment=0'>Reply on Telegram</a></p></section>"
 id = 2273
 day = "2026-11-21"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2273"
@@ -18,7 +17,7 @@ next_body = "#cosplay\n#satan\n#christian\n#watch\nBy triune.watch.us, source"
 prev_id = 2272
 prev_title = ""
 prev_body = "#cat\n#ad\n#cafe\n#music\nBy roamwithmelissa, source"
-views = 5
+views = 6
 ids = [2273]
 
 [[extra.related]]
@@ -42,9 +41,9 @@ label = "Video from 2012 about #ai"
 date = "2025-01-10"
 
 [[extra.related]]
-path = "@/posts/2025-01-01-237/index.md"
-label = "#ai"
-date = "2025-01-01"
+path = "@/posts/2024-08-25-128/index.md"
+label = "suno.com is great - the best service for songs generation. Suppo…"
+date = "2024-08-25"
 +++
 
 {{ tag(t="ai") }}  
@@ -54,7 +53,5 @@ date = "2025-01-01"
 By [alarabiya\_eng](https://www.instagram.com/alarabiya_eng/), [source](https://www.instagram.com/p/Df9Yz1fHUW5/)
 
 {{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/2273-01.mp4") }}
-
-😁 2
 
 {{ tag(t="video") }}

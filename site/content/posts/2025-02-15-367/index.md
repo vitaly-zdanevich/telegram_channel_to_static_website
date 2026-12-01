@@ -8,10 +8,10 @@ days = ["2025-02-15"]
 tags = ["turkey", "istanbul", "video", "my"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/367?comment=0'>Reply on Telegram</a></p></section>"
 id = 367
 day = "2025-02-15"
 tg_url = "https://t.me/vitaly_zdanevich_chan/367"
+og_image = "01.jpg"
 next_id = 368
 next_title = ""
 next_body = "#love\n#poop\n#johnnydepp\n#amberheard\nSource"
@@ -54,4 +54,6 @@ date = "2026-08-06"
 
 Animation on building by projectors, love it.
 
-{{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/367-01.mp4") }}
+![video](01.jpg)
+
+*▶ video — 6:14*

@@ -8,7 +8,6 @@ days = ["2026-10-14"]
 tags = ["ad", "health", "hear", "russian", "buildboard"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2228?comment=0'>Reply on Telegram</a></p></section>"
 id = 2228
 day = "2026-10-14"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2228"
@@ -59,5 +58,3 @@ date = "2025-03-13"
 [Source](https://www.threads.com/share/DzBzXdptO/)
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2228-5366329665628349343-y-968x1280-124555.jpg") }}
-
-😁 1

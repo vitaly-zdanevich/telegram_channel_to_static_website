@@ -11,10 +11,13 @@ tags = ["ai", "ai_images", "atarax", "video"]
 id = 2305
 day = "2026-11-29"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2305"
+next_id = 2306
+next_title = ""
+next_body = "Tried #openai #dot - their virtual machine on the cloud: unreliable, because it stops after around 20 minutes of work, so I will continue batch #commons uploading from the local #codex"
 prev_id = 2304
 prev_title = ""
 prev_body = "#ai\n#aiimages\n#timetraveler\nBy kadrianenyia, source"
-views = 3
+views = 5
 ids = [2305]
 
 [[extra.related]]

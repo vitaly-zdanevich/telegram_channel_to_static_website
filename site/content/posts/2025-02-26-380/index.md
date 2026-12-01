@@ -7,7 +7,6 @@ description = "Прывiтаначкi, я пачаў афiцыйны перак�
 days = ["2025-02-26"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/380?comment=0'>Reply on Telegram</a></p></section>"
 id = 380
 day = "2025-02-26"
 tg_url = "https://t.me/vitaly_zdanevich_chan/380"
@@ -21,6 +20,7 @@ prev_body = "#anime\n#music\n#choir\nSource"
 views = 93
 forwarded_from = "Vitaly Zdanevich"
 forwarded_from_url = "https://t.me/vitaly_zdanevich"
+forwarded_from_title = "Software Engineer: Golang, AWS, frontend. https://about.me/zdanevich"
 ids = [380]
 +++
 

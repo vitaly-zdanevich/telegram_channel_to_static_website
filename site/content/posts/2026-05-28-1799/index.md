@@ -8,7 +8,6 @@ days = ["2026-05-28"]
 tags = ["28мая2026", "без_оплаты"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1799?comment=0'>Reply on Telegram</a></p></section>"
 id = 1799
 day = "2026-05-28"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1799"
@@ -21,6 +20,7 @@ prev_body = "Payment -&gt; #crypto -&gt; Select your #wallet\nwoodev.net"
 views = 51
 forwarded_from = "IT Happens Batumi"
 forwarded_from_url = "https://t.me/it_happens_batumi/5"
+forwarded_from_title = "Сходки айтишников в Батуми · 10 subscribers"
 ids = [1799]
 
 [[extra.related]]
@@ -85,5 +85,3 @@ Vitaly Zdanevich — [@vitaly\_zdanevich](https://t.me/vitaly_zdanevich)
 **⏰** 21:00 — до последнего айтиш  
 
 **💬** Все вопросы — можно в личку: [@AMVavilov](https://t.me/AMVavilov)
-
-❤ 1

@@ -8,7 +8,6 @@ days = ["2025-01-21"]
 tags = ["video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/326?comment=0'>Reply on Telegram</a></p><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/327?comment=0'>Reply on Telegram</a></p></section>"
 id = 326
 day = "2025-01-21"
 tg_url = "https://t.me/vitaly_zdanevich_chan/326"
@@ -19,6 +18,9 @@ prev_id = 324
 prev_title = ""
 prev_body = "#embeded разработчики и 100 байт"
 views = 44
+forwarded_from = "Двач"
+forwarded_from_url = "https://t.me/dvachannel/74944"
+forwarded_from_title = "Официальный канал имиджборда 2ch.org Реклама в канале: @botishe Rutube: rutube.ru/u/ru2ch Max: max.ru/dvach Другие каналы: telegra.ph/2ch-11-27 Папка с нашими каналами: t.me/addlist/xRsCRjuZXQQ2YmM6 Предложка: @dvachmeme_bot · 964 824 subscribers"
 ids = [326, 327]
 +++
 

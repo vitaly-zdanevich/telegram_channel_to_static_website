@@ -8,7 +8,6 @@ days = ["2025-10-03"]
 tags = ["journal"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/695?comment=0'>Reply on Telegram</a></p></section>"
 id = 695
 day = "2025-10-03"
 tg_url = "https://t.me/vitaly_zdanevich_chan/695"
@@ -35,5 +34,3 @@ After traveling through multiple countries, I feel that I prefer video games, bo
 Some people love to travel so much...
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-695-5404768918549166216.jpg") }}
-
-💔 1

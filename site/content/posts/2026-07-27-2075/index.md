@@ -8,7 +8,6 @@ days = ["2026-07-27"]
 tags = ["animal", "mouse", "grass", "ground", "watering", "cares"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2075?comment=0'>Reply on Telegram</a></p></section>"
 id = 2075
 day = "2026-07-27"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2075"
@@ -22,14 +21,14 @@ views = 20
 ids = [2075]
 
 [[extra.related]]
-path = "@/posts/2026-11-28-2301/index.md"
-label = "#animal #rat"
-date = "2026-11-28"
-
-[[extra.related]]
 path = "@/posts/2026-10-08-2197/index.md"
 label = "#animal #navyseal By oh10.23, source"
 date = "2026-10-08"
+
+[[extra.related]]
+path = "@/posts/2026-11-28-2301/index.md"
+label = "#animal #rat \"ПРОХОДИ, ПРИСАЖИВАЙСЯ\" #нагенерыши"
+date = "2026-11-28"
 
 [[extra.related]]
 path = "@/posts/2026-07-27-2074/index.md"

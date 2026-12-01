@@ -8,7 +8,6 @@ days = ["2025-04-04"]
 tags = ["games", "igromania"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/460?comment=0'>Reply on Telegram</a></p></section>"
 id = 460
 day = "2025-04-04"
 tg_url = "https://t.me/vitaly_zdanevich_chan/460"
@@ -56,5 +55,3 @@ date = "2025-08-09"
 [Source](https://vk.com/feed?z=photo-160168013_457515889%2F7054f886579f71b39a)
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-460-5440653838458679407.jpg") }}
-
-👎 1

@@ -8,7 +8,6 @@ days = ["2025-11-19"]
 tags = ["webdesign", "webdesign_game"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/785?comment=0'>Reply on Telegram</a></p></section>"
 id = 785
 day = "2025-11-19"
 tg_url = "https://t.me/vitaly_zdanevich_chan/785"
@@ -54,5 +53,3 @@ date = "2025-11-03"
 <https://www.allods.gipat.ru/index.php?p=news&id=476>
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-785-5256072907337698864.jpg") }}
-
-🔥 1

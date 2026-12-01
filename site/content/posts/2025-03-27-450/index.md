@@ -8,11 +8,10 @@ days = ["2025-03-27"]
 tags = ["phone", "psy"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/450?comment=0'>Reply on Telegram</a></p></section>"
 id = 450
 day = "2025-03-27"
 tg_url = "https://t.me/vitaly_zdanevich_chan/450"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-450-5415638411328479714.jpg"
+og_image = "01.jpg"
 next_id = 452
 next_title = ""
 next_body = "#games\n#history\n#cds\n#shop\nFrom"
@@ -51,6 +50,6 @@ date = "2025-04-09"
 {{ tag(t="phone") }}  
 {{ tag(t="psy") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-450-5415638411328479714.jpg") }}
+{{ img(src="01.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-451-5415638411328479715.jpg") }}
+{{ img(src="02.jpg") }}

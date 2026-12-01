@@ -8,11 +8,10 @@ days = ["2026-04-10"]
 tags = ["icq", "offline", "abandone", "sony_ericsson"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1600?comment=0'>Reply on Telegram</a></p></section>"
 id = 1600
 day = "2026-04-10"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1600"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1600-5388711466057275369.jpg"
+og_image = "01.jpg"
 next_id = 1602
 next_title = ""
 next_body = "#typography\n#russianempire\n#century18\nSource"
@@ -55,6 +54,6 @@ date = "2026-03-16"
 
 [Source](https://www.threads.com/@icsarus_ads/post/DW9J4DxDdla?xmt=AQF064j_UZL_Ksxn4mDm5YNIc_R--YS95mC9huyt7BqmDg)
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1600-5388711466057275369.jpg") }}
+{{ img(src="01.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1601-5388711466057275370.jpg") }}
+{{ img(src="02.jpg") }}

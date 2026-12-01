@@ -8,7 +8,6 @@ days = ["2026-03-31"]
 tags = ["music", "multitrack", "parody", "voice", "unknown_source", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1563?comment=0'>Reply on Telegram</a></p></section>"
 id = 1563
 day = "2026-03-31"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1563"
@@ -27,6 +26,11 @@ label = "#nfs #music #nfsu2 #ai #parody By austinandcolin, source"
 date = "2026-11-21"
 
 [[extra.related]]
+path = "@/posts/2026-04-16-1641/index.md"
+label = "#podcast #my #health #startup #geogorgiladze Георгий Горгиладзе:…"
+date = "2026-04-16"
+
+[[extra.related]]
 path = "@/posts/2025-06-02-546/index.md"
 label = "PromoDJ #music genres"
 date = "2025-06-02"
@@ -40,11 +44,6 @@ date = "2025-05-11"
 path = "@/posts/2025-01-25-330/index.md"
 label = "#music"
 date = "2025-01-25"
-
-[[extra.related]]
-path = "@/posts/2024-11-24-198/index.md"
-label = "#music"
-date = "2024-11-24"
 +++
 
 {{ tag(t="music") }}  

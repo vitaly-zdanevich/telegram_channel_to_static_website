@@ -8,7 +8,6 @@ days = ["2026-09-19"]
 tags = ["contactee", "podzorova", "silbet"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2165?comment=0'>Reply on Telegram</a></p></section>"
 id = 2165
 day = "2026-09-19"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2165"
@@ -38,5 +37,3 @@ date = "2026-10-28"
 [Source](<https://www.youtube.com/watch?v=SWfmi2RI_7c> "#294 Воинствующая оппозиция в галактике - рептилоид с планеты Хорика через контактёра Василия.")
 
 {{ youtube(id="SWfmi2RI_7c") }}
-
-❤ 1

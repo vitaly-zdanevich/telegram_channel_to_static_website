@@ -8,7 +8,6 @@ days = ["2026-11-21"]
 tags = ["furry", "cyberdefense", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2283?comment=0'>Reply on Telegram</a></p></section>"
 id = 2283
 day = "2026-11-21"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2283"
@@ -18,7 +17,7 @@ next_body = "#marriage\n#ring\n#foodcourt\n#music\nBy m3tr0mb, source"
 prev_id = 2282
 prev_title = ""
 prev_body = "#elephant\n#music\n#russia\n#bycicle\n#prank\nBy antiqitaly, source"
-views = 6
+views = 7
 ids = [2283]
 +++
 

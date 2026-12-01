@@ -5,10 +5,10 @@ description = "podcast my health startup geogorgiladze Георгий Горги
 
 [taxonomies]
 days = ["2026-04-16"]
-tags = ["podcast", "my", "health", "startup", "geo_gorgiladze", "north_korea", "голос_кореи"]
+tags = ["podcast", "my", "health", "startup", "geo_gorgiladze", "north_korea", "голос_кореи", "music", "rap", "parody"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (3)</h2><ol class='discussion-comments'><li id='comment-2033173701-2033'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/1641?comment=2033'><time datetime='2026-04-16T01:31:02+00:00'>2026-04-16 01:31 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1641?comment=2033'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1641?comment=0'>Reply on Telegram</a></p><ol class='discussion-comments'><li id='comment-2033173701-2040'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/1643?comment=2040'><time datetime='2026-04-16T17:11:12+00:00'>2026-04-16 17:11 +00:00</time></a></div><div class='comment-body'>#music\n#rap\n#parody\n\nFrom <a href='https://soundcloud.com/unicast/owpnvuwo4rgz' rel='nofollow ugc'>https://soundcloud.com/unicast/owpnvuwo4rgz</a></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1643?comment=2040'>Attachment (not archived)</a></p></li><li id='comment-2033173701-2041'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/1643?comment=2041'><time datetime='2026-04-16T17:12:36+00:00'>2026-04-16 17:12 +00:00</time></a></div><div class='comment-body'>#music\n#rap\n#parody\n\nFrom <a href='https://www.youtube.com/watch?v=gQQKeEwh0d8' rel='nofollow ugc'>https://www.youtube.com/watch?v=gQQKeEwh0d8</a></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1643?comment=2041'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1643?comment=0'>Reply on Telegram</a></p></section>"
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-1641'><h2 id='comments-heading-1641'>Comments (3)</h2><ol class='discussion-comments'><li id='comment-2033173701-2033'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/1641?comment=2033'><time datetime='2026-04-16T01:31:02+00:00'>2026-04-16 01:31 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1641?comment=2033'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1641?comment=0'>Reply on Telegram</a></p><ol class='discussion-comments'><li id='comment-2033173701-2040'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/1643?comment=2040'><time datetime='2026-04-16T17:11:12+00:00'>2026-04-16 17:11 +00:00</time></a></div><div class='comment-body'>#music\n#rap\n#parody\n\nFrom <a href='https://soundcloud.com/unicast/owpnvuwo4rgz' rel='nofollow ugc'>https://soundcloud.com/unicast/owpnvuwo4rgz</a></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1643?comment=2040'>Attachment (not archived)</a></p></li><li id='comment-2033173701-2041'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/1643?comment=2041'><time datetime='2026-04-16T17:12:36+00:00'>2026-04-16 17:12 +00:00</time></a></div><div class='comment-body'>#music\n#rap\n#parody\n\nFrom <a href='https://www.youtube.com/watch?v=gQQKeEwh0d8' rel='nofollow ugc'>https://www.youtube.com/watch?v=gQQKeEwh0d8</a></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1643?comment=2041'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1643?comment=0'>Reply on Telegram</a></p></section>"
 id = 1641
 day = "2026-04-16"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1641"
@@ -27,24 +27,24 @@ label = "#webdesign #northkorea #radio #podcast"
 date = "2026-04-16"
 
 [[extra.related]]
-path = "@/posts/2025-04-19-475/index.md"
-label = "#podcast 004 З Уладзімерам Русаковічам: стварыў 1740 артыкулаў у…"
-date = "2025-04-19"
+path = "@/posts/2026-11-21-2280/index.md"
+label = "#nfs #music #nfsu2 #ai #parody By austinandcolin, source"
+date = "2026-11-21"
 
 [[extra.related]]
-path = "@/posts/2022-03-02-5/index.md"
-label = "#podcast Не влазит в сообщение с подкастом выше. Про информацион…"
-date = "2022-03-02"
+path = "@/posts/2026-03-31-1563/index.md"
+label = "#music #multitrack #parody #voice #unknownsource Rice and peace."
+date = "2026-03-31"
 
 [[extra.related]]
-path = "@/posts/2025-05-08-509/index.md"
-label = "#health #science"
-date = "2025-05-08"
+path = "@/posts/2025-07-23-607/index.md"
+label = "#music #rap #babushka #russia #pain"
+date = "2025-07-23"
 
 [[extra.related]]
-path = "@/posts/2025-03-13-407/index.md"
-label = "#health #food"
-date = "2025-03-13"
+path = "@/posts/2025-11-05-739/index.md"
+label = "#music #musicrussian #rap #raprussian #musichumor #нтр"
+date = "2025-11-05"
 +++
 
 {{ tag(t="podcast") }}  
@@ -73,3 +73,5 @@ date = "2025-03-13"
 From <http://golos-korei.podfm.ru/northk/277/>
 
 {{ apple_podcast(url="https://embed.podcasts.apple.com/us/podcast/%D0%B3%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D0%B9-%D0%B3%D0%BE%D1%80%D0%B3%D0%B8%D0%BB%D0%B0%D0%B4%D0%B7%D0%B5-%D0%BE%D1%82-%D1%82%D1%8F%D0%B6%D0%B5%D0%BB%D1%8B%D1%85-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%B5%D0%B9-%D0%BA-%D0%B2%D1%8B%D0%B7%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8E/id1612721807?i=1000761704822") }}
+
+{{ tag(t="music") }} {{ tag(t="rap") }} {{ tag(t="parody") }}

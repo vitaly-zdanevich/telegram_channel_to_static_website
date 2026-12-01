@@ -8,7 +8,6 @@ days = ["2025-03-14"]
 tags = ["art"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/410?comment=0'>Reply on Telegram</a></p></section>"
 id = 410
 day = "2025-03-14"
 tg_url = "https://t.me/vitaly_zdanevich_chan/410"
@@ -53,5 +52,3 @@ Girl with a Pearl Earring
 *Artwork by Olga Pavolga Shot by Thatch John Yuyi “Will We Be Safer” by Glen Wexler Painting by Nigel Van Wieck Photography by Sebastian Sellner*
 
 {{ pinterest(url="https://www.pinterest.com/pin/321796335878643329/") }}
-
-❤ 1

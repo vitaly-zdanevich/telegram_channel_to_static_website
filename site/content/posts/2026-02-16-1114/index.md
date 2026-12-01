@@ -8,7 +8,6 @@ days = ["2026-02-16"]
 tags = ["python", "dot"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1114?comment=0'>Reply on Telegram</a></p></section>"
 id = 1114
 day = "2026-02-16"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1114"
@@ -42,9 +41,9 @@ label = "New small project: #python script for #gthumb or other software,…"
 date = "2025-06-04"
 
 [[extra.related]]
-path = "@/posts/2026-02-20-1118/index.md"
-label = "#python My #geeknote #evernote #cli now available on PyPI"
-date = "2026-02-20"
+path = "@/posts/2026-12-01-2306/index.md"
+label = "Tried #openai #dot - their virtual machine on the cloud: unrelia…"
+date = "2026-12-01"
 +++
 
 {{ tag(t="python") }}  

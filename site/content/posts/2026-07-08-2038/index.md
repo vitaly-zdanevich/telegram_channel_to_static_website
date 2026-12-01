@@ -8,7 +8,6 @@ days = ["2026-07-08"]
 tags = ["parody", "success", "пихатров", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2038?comment=0'>Reply on Telegram</a></p></section>"
 id = 2038
 day = "2026-07-08"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2038"
@@ -40,6 +39,11 @@ date = "2026-03-31"
 path = "@/posts/2025-10-01-694/index.md"
 label = "#psy #success #pain #cry #secret"
 date = "2025-10-01"
+
+[[extra.related]]
+path = "@/posts/2026-04-16-1641/index.md"
+label = "#podcast #my #health #startup #geogorgiladze Георгий Горгиладзе:…"
+date = "2026-04-16"
 +++
 
 {{ tag(t="parody") }}  

@@ -7,7 +7,6 @@ description = "Теперь в Яндекс Карты можно добавля
 days = ["2026-03-08"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1411?comment=0'>Reply on Telegram</a></p></section>"
 id = 1411
 day = "2026-03-08"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1411"
@@ -21,6 +20,7 @@ prev_body = "Разработчица искала идеальный файло
 views = 15
 forwarded_from = "Daniilak — Канал"
 forwarded_from_url = "https://t.me/daniilak/1433"
+forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 9 219 subscribers"
 ids = [1411]
 +++
 

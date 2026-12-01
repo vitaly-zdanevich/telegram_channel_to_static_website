@@ -8,11 +8,10 @@ days = ["2026-03-08"]
 tags = ["video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1406?comment=0'>Reply on Telegram</a></p></section>"
 id = 1406
 day = "2026-03-08"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1406"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1407-5193036535618992259.jpg"
+og_image = "01.jpg"
 next_id = 1408
 next_title = ""
 next_body = "Энтузиасты собрали ИИ-пайплайн, который из хаотичного потока данных мыши восстанавливает речь с точностью на тестах 42–61% (пример в конце видео)\nПричина в том, что сенсоры современных мышей (20k+ DPI) фиксируют микровибрации от голоса через стол. Достаточно, чтобы программа, запрашивающая высокочастотный доступ к мыши (например игра) получила поток, и после может незаметно собирать эти данные"
@@ -22,6 +21,7 @@ prev_body = ""
 views = 15
 forwarded_from = "Daniilak — Канал"
 forwarded_from_url = "https://t.me/daniilak/1555"
+forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 9 219 subscribers"
 ids = [1406, 1407]
 +++
 
@@ -31,10 +31,8 @@ ids = [1406, 1407]
 
 Если я его куплю, он сможет устроиться вместо меня на работу или выполнять другую деятельность?
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1407-5193036535618992259.jpg") }}
+{{ img(src="01.jpg") }}
 
 {{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/1406-02.mp4") }}
-
-❤ 1
 
 {{ tag(t="video") }}

@@ -8,17 +8,19 @@ days = ["2025-10-25"]
 tags = ["game", "god_of_war", "playstation", "compare", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/724?comment=0'>Reply on Telegram</a></p><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/725?comment=0'>Reply on Telegram</a></p></section>"
 id = 724
 day = "2025-10-25"
 tg_url = "https://t.me/vitaly_zdanevich_chan/724"
 next_id = 726
 next_title = ""
 next_body = "#logo\n#homm3\n#newworldcomputing\nFrom the YouTube commend:\nQuite possibly the most stylish and badass game company intros\n\"New World Computing (2002)\")\nSource\") \"New World Computing (2002)\")"
-prev_id = 721
+prev_id = 720
 prev_title = ""
-prev_body = ""
+prev_body = "Downloaded by #wget a dying website indiegamewebsite.com\nThe command:\nwget --mirror --convert-links --adjust-extension --page-requisites --no-parent --no-host-directories\nTelegram limit is 4GB, to extract:\ncat indiegamewebsite.part.tar.xz. indiegamewebsite.tar.xz\ntar -xvJf indiegamewebsite.tar.xz\nAlso published to and\n#archivation\n#games\n#website"
 views = 34
+forwarded_from = "Игромания"
+forwarded_from_url = "https://t.me/igromania/80802"
+forwarded_from_title = "Официальный канал «Игромании» Купить журналы: https://clck.ru/3Vaipx Наш чат: https://t.me/+W16us31sMxU3OWMy Смотри нас на Youtube: https://www.youtube.com/@igromaniaMAIN Наше радио: https://dfm.ru/online/61-igromaniq/stream Реестр РКН: ht… · 59 027 subscribers"
 ids = [724, 725]
 
 [[extra.related]]

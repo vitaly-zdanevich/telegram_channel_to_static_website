@@ -8,7 +8,6 @@ days = ["2026-03-08"]
 tags = ["сервисы@daniilak", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1399?comment=0'>Reply on Telegram</a></p></section>"
 id = 1399
 day = "2026-03-08"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1399"
@@ -21,6 +20,7 @@ prev_body = "Заметил интересный тренд: после выхо
 views = 13
 forwarded_from = "Daniilak — Канал"
 forwarded_from_url = "https://t.me/daniilak/1724"
+forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 9 219 subscribers"
 ids = [1399]
 
 [[extra.related]]

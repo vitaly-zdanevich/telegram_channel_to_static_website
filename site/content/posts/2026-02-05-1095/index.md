@@ -8,11 +8,10 @@ days = ["2026-02-05"]
 tags = ["ai", "firefox", "google_translate"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1095?comment=0'>Reply on Telegram</a></p></section>"
 id = 1095
 day = "2026-02-05"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1095"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1095-5199841215518544564.jpg"
+og_image = "01.jpg"
 next_id = 1097
 next_title = ""
 next_body = "I love #display aspect ratio 16x10 because I have the special space for #youtube #ui, when most videos are 16x9"
@@ -43,9 +42,9 @@ label = "Video from 2012 about #ai"
 date = "2025-01-10"
 
 [[extra.related]]
-path = "@/posts/2025-01-01-237/index.md"
-label = "#ai"
-date = "2025-01-01"
+path = "@/posts/2024-08-25-128/index.md"
+label = "suno.com is great - the best service for songs generation. Suppo…"
+date = "2024-08-25"
 +++
 
 {{ tag(t="ai") }} ai ai ai ai but looks like even text translation with not very big languages is so bad :(  
@@ -54,6 +53,6 @@ Checked in {{ tag(t="firefox") }} and {{ tag(t="google_translate") }}
 
 <https://hrej.cz/article/zakon-pouste>
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1095-5199841215518544564.jpg") }}
+{{ img(src="01.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1096-5199841215518544565.jpg") }}
+{{ img(src="02.jpg") }}

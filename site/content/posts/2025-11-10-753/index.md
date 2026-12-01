@@ -8,7 +8,6 @@ days = ["2025-11-10"]
 tags = ["design", "webdesign", "webdesign_old", "xbox"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/753?comment=0'>Reply on Telegram</a></p></section>"
 id = 753
 day = "2025-11-10"
 tg_url = "https://t.me/vitaly_zdanevich_chan/753"
@@ -56,5 +55,3 @@ date = "2025-11-11"
 <https://www.xboxexclusive.com/reviews/Blood_Wake>
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-753-5229215222705359666.jpg") }}
-
-🔥 1

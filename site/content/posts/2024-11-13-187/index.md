@@ -7,7 +7,6 @@ description = "He is trying to improve Armies of Exigo, without the source code"
 days = ["2024-11-13"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/187?comment=0'>Reply on Telegram</a></p></section>"
 id = 187
 day = "2024-11-13"
 tg_url = "https://t.me/vitaly_zdanevich_chan/187"
@@ -22,5 +21,3 @@ ids = [187]
 +++
 
 He is trying to improve Armies of Exigo, without the source code <https://www.moddb.com/mods/armies-of-exigo-the-third-prophecy/news/the-roadmap/#8882958>
-
-🙏 1

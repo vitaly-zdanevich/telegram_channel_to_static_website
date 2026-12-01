@@ -8,7 +8,7 @@ days = ["2026-11-16"]
 tags = ["webdesign", "toc"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-2734'><div class='comment-meta'><span class='comment-author'>Egor Shulakov</span> · <a href='https://t.me/vitaly_zdanevich_chan/2260?comment=2734'><time datetime='2026-11-16T15:13:10+00:00'>2026-11-16 15:13 +00:00</time></a></div><div class='comment-body'>Красиво</div></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2260?comment=0'>Reply on Telegram</a></p></section>"
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-2260'><h2 id='comments-heading-2260'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-2734'><div class='comment-meta'><span class='comment-author'>Egor Shulakov</span> · <a href='https://t.me/vitaly_zdanevich_chan/2260?comment=2734'><time datetime='2026-11-16T15:13:10+00:00'>2026-11-16 15:13 +00:00</time></a></div><div class='comment-body'>Красиво</div></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2260?comment=0'>Reply on Telegram</a></p></section>"
 id = 2260
 day = "2026-11-16"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2260"
@@ -19,7 +19,7 @@ next_body = "#webdesign\n#luck\nxhuman.com"
 prev_id = 2259
 prev_title = ""
 prev_body = "#ram\n#altman\n#ussr\n#parody\nКрестьянин! Отдавай свою оперативную память красноармейцам, она нужна в дата центрах!"
-views = 12
+views = 13
 ids = [2260]
 
 [[extra.related]]

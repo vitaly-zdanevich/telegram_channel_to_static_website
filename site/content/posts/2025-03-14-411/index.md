@@ -6,7 +6,6 @@ date = 2025-03-14T14:47:35+00:00
 days = ["2025-03-14"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/411?comment=0'>Reply on Telegram</a></p></section>"
 id = 411
 day = "2025-03-14"
 tg_url = "https://t.me/vitaly_zdanevich_chan/411"
@@ -22,5 +21,3 @@ ids = [411]
 +++
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-411-5379612612196694002.jpg") }}
-
-😁 3

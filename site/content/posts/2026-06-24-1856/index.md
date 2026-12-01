@@ -8,7 +8,6 @@ days = ["2026-06-24"]
 tags = ["armies_of_exigo", "tool"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1856?comment=0'>Reply on Telegram</a></p><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1857?comment=0'>Reply on Telegram</a></p></section>"
 id = 1856
 day = "2026-06-24"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1856"
@@ -19,6 +18,7 @@ prev_id = 1855
 prev_title = ""
 prev_body = "#armiesofexigo it own by #electronicarts\nТвёрдо и чётко."
 views = 19
+forwarded_from = "Corrupt"
 ids = [1856, 1857, 1858, 1859]
 
 [[extra.related]]
@@ -73,4 +73,4 @@ sound\\beasts\\bwkr\_select01.ogg
 6. в папке с игрой появится файл DataX.ork переименовываем его в Data3.ork  
 7. все
 
-[📎 Armies of Exigo.7z](Armies_of_Exigo.7z)
+📎 Armies of Exigo.7z *(not archived)*

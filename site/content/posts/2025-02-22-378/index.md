@@ -8,7 +8,6 @@ days = ["2025-02-22"]
 tags = ["ai", "vacuum_cleaner", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/378?comment=0'>Reply on Telegram</a></p></section>"
 id = 378
 day = "2025-02-22"
 tg_url = "https://t.me/vitaly_zdanevich_chan/378"
@@ -42,9 +41,9 @@ label = "Video from 2012 about #ai"
 date = "2025-01-10"
 
 [[extra.related]]
-path = "@/posts/2025-01-01-237/index.md"
-label = "#ai"
-date = "2025-01-01"
+path = "@/posts/2024-08-25-128/index.md"
+label = "suno.com is great - the best service for songs generation. Suppo…"
+date = "2024-08-25"
 +++
 
 {{ tag(t="ai") }}  
@@ -53,7 +52,5 @@ date = "2025-01-01"
 [Source](https://www.instagram.com/p/DGK0dcxM4IJ)
 
 {{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/378-01.mp4") }}
-
-❤ 1
 
 {{ tag(t="video") }}

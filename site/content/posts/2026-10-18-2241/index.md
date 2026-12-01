@@ -5,13 +5,13 @@ description = "ai spirit By bennettreloaded, source"
 
 [taxonomies]
 days = ["2026-10-18"]
-tags = ["ai", "spirit", "video"]
+tags = ["ai", "spirit"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2241?comment=0'>Reply on Telegram</a></p></section>"
 id = 2241
 day = "2026-10-18"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2241"
+og_image = "01.jpg"
 next_id = 2242
 next_title = ""
 next_body = "#eso\n#spirit\n#life\n#death\nBy bennettreloaded, source"
@@ -42,9 +42,9 @@ label = "Video from 2012 about #ai"
 date = "2025-01-10"
 
 [[extra.related]]
-path = "@/posts/2025-01-01-237/index.md"
-label = "#ai"
-date = "2025-01-01"
+path = "@/posts/2024-08-25-128/index.md"
+label = "suno.com is great - the best service for songs generation. Suppo…"
+date = "2024-08-25"
 +++
 
 {{ tag(t="ai") }}  
@@ -52,8 +52,6 @@ date = "2025-01-01"
 
 By [bennettreloaded](https://www.instagram.com/bennettreloaded/), [source](https://www.instagram.com/p/DeX6aNaJpcw/)
 
-{{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/2241-01.mp4") }}
+![video](01.jpg)
 
-❤ 1
-
-{{ tag(t="video") }}
+*▶ video — 2:55*

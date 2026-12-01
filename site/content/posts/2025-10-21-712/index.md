@@ -8,7 +8,6 @@ days = ["2025-10-21"]
 tags = ["webdesign", "games"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/712?comment=0'>Reply on Telegram</a></p></section>"
 id = 712
 day = "2025-10-21"
 tg_url = "https://t.me/vitaly_zdanevich_chan/712"
@@ -57,5 +56,3 @@ Working from 2001
 {{ tag(t="games") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-712-5458701707648303030.jpg") }}
-
-🔥 1

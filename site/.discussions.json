@@ -1325,23 +1325,6 @@
         "comments": []
       }
     ],
-    "238": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 232,
-        "post_id": 238,
-        "comments": [
-          {
-            "id": 233,
-            "author": "Катюша",
-            "date": "2025-01-03T14:13:23+00:00",
-            "body_html": "Офигеть, айсикью 120 это уровень аспиранта?? У меня 137 в универе было, госпаде, скоро даже чайник умнее меня будет😐",
-            "reply_to": 232,
-            "has_media": false
-          }
-        ]
-      }
-    ],
     "239": [
       {
         "peer_id": 2033173701,
@@ -7995,11 +7978,12 @@
         "comments": [
           {
             "id": 1144,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T04:08:06+00:00",
             "body_html": "",
             "reply_to": 1143,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -8084,11 +8068,12 @@
         "comments": [
           {
             "id": 1159,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-25T21:10:34+00:00",
             "body_html": "",
             "reply_to": 1158,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -8101,11 +8086,12 @@
         "comments": [
           {
             "id": 1161,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-25T22:11:15+00:00",
             "body_html": "<a href='https://docs.aws.amazon.com/lambda/latest/dg/durable-functions.html'>https://docs.aws.amazon.com/lambda/latest/dg/durable-functions.html</a>",
             "reply_to": 1160,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           }
         ]
       }
@@ -8138,7 +8124,8 @@
             "date": "2026-01-26T21:53:20+00:00",
             "body_html": "color: light<s>green</s>blue",
             "reply_to": 1165,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
       }
@@ -8167,11 +8154,12 @@
         "comments": [
           {
             "id": 1172,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-28T05:46:08+00:00",
             "body_html": "",
             "reply_to": 1171,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -8200,19 +8188,21 @@
         "comments": [
           {
             "id": 1176,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-28T06:55:13+00:00",
             "body_html": "",
             "reply_to": 1175,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1177,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-28T06:55:13+00:00",
             "body_html": "",
             "reply_to": 1175,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -8225,11 +8215,12 @@
         "comments": [
           {
             "id": 1179,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-28T07:48:16+00:00",
             "body_html": "",
             "reply_to": 1178,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -8242,11 +8233,12 @@
         "comments": [
           {
             "id": 1181,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-28T07:50:10+00:00",
             "body_html": "",
             "reply_to": 1180,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -8267,19 +8259,21 @@
         "comments": [
           {
             "id": 1184,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-28T07:53:04+00:00",
             "body_html": "",
             "reply_to": 1183,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1185,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-28T07:53:04+00:00",
             "body_html": "",
             "reply_to": 1183,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -8300,27 +8294,30 @@
         "comments": [
           {
             "id": 1188,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-29T05:04:42+00:00",
             "body_html": "",
             "reply_to": 1187,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1189,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-29T05:04:56+00:00",
             "body_html": "",
             "reply_to": 1187,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1190,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-29T05:04:56+00:00",
             "body_html": "",
             "reply_to": 1187,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -8333,11 +8330,12 @@
         "comments": [
           {
             "id": 1197,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-29T06:02:23+00:00",
             "body_html": "",
             "reply_to": 1191,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -8350,11 +8348,12 @@
         "comments": [
           {
             "id": 1205,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-29T06:04:52+00:00",
             "body_html": "",
             "reply_to": 1198,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -8391,19 +8390,21 @@
         "comments": [
           {
             "id": 1219,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-29T06:15:04+00:00",
             "body_html": "",
             "reply_to": 1217,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1220,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-29T06:15:49+00:00",
             "body_html": "",
             "reply_to": 1217,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -8608,11 +8609,12 @@
         "comments": [
           {
             "id": 1307,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-02T07:16:32+00:00",
             "body_html": "",
             "reply_to": 1305,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -8625,11 +8627,12 @@
         "comments": [
           {
             "id": 1312,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-03T04:13:01+00:00",
             "body_html": "",
             "reply_to": 1308,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -8658,11 +8661,12 @@
         "comments": [
           {
             "id": 1314,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-03T04:16:18+00:00",
             "body_html": "",
             "reply_to": 1313,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -8691,11 +8695,12 @@
         "comments": [
           {
             "id": 1318,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-04T08:41:20+00:00",
             "body_html": "",
             "reply_to": 1317,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -8828,11 +8833,12 @@
         "comments": [
           {
             "id": 1338,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-08T09:08:28+00:00",
             "body_html": "",
             "reply_to": 1336,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -8857,15 +8863,17 @@
             "date": "2026-02-10T19:00:47+00:00",
             "body_html": "What&#39;s a use case?",
             "reply_to": 1340,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           },
           {
             "id": 1342,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-10T19:31:11+00:00",
             "body_html": "To simplify\n\n<pre>cd ..\nls -l\n&lt;thinking looking for the next folder name&gt;\ncd &lt;that next folder name&gt;</pre>",
             "reply_to": 1340,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           },
           {
             "id": 1344,
@@ -8873,7 +8881,8 @@
             "date": "2026-02-10T20:02:51+00:00",
             "body_html": "I got the flow but didn&#39;t figure out what one can use it for. I&#39;m curious because Bash aliases are one of my favorite tools",
             "reply_to": 1340,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
       }
@@ -8910,75 +8919,84 @@
         "comments": [
           {
             "id": 1348,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-11T12:41:08+00:00",
             "body_html": "",
             "reply_to": 1347,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1349,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-11T12:42:45+00:00",
             "body_html": "",
             "reply_to": 1347,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1350,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-11T12:44:43+00:00",
             "body_html": "",
             "reply_to": 1347,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1351,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-11T12:46:46+00:00",
             "body_html": "",
             "reply_to": 1347,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1353,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-11T12:49:27+00:00",
             "body_html": "",
             "reply_to": 1347,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1354,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-11T12:50:07+00:00",
             "body_html": "",
             "reply_to": 1347,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1355,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-11T12:50:47+00:00",
             "body_html": "",
             "reply_to": 1347,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1356,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-11T12:51:19+00:00",
             "body_html": "",
             "reply_to": 1347,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1357,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-11T12:52:28+00:00",
             "body_html": "",
             "reply_to": 1347,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -8999,11 +9017,12 @@
         "comments": [
           {
             "id": 1360,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-11T16:49:41+00:00",
             "body_html": "",
             "reply_to": 1359,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -9144,19 +9163,21 @@
         "comments": [
           {
             "id": 1378,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-22T17:22:04+00:00",
             "body_html": "<a href='https://commons.wikimedia.org/wiki/File:2015-06-11_Internet_Archive_04.jpg'>https://commons.wikimedia.org/wiki/File:2015-06-11_Internet_Archive_04.jpg</a>",
             "reply_to": 1377,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1379,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-22T17:22:44+00:00",
             "body_html": "<a href='https://commons.wikimedia.org/wiki/File:ST3000DM001_as_external_hard_drives_in_retail_packaging_at_the_Internet_Archive.jpg'>https://commons.wikimedia.org/wiki/File:ST3000DM001_as_external_hard_drives_in_retail_packaging_at_the_Internet_Archive.jpg</a>",
             "reply_to": 1377,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -9257,27 +9278,30 @@
         "comments": [
           {
             "id": 1433,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-25T20:48:52+00:00",
             "body_html": "",
             "reply_to": 1432,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1434,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-25T20:48:52+00:00",
             "body_html": "",
             "reply_to": 1432,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1435,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-25T20:48:52+00:00",
             "body_html": "",
             "reply_to": 1432,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -9338,11 +9362,12 @@
         "comments": [
           {
             "id": 1462,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-25T23:16:58+00:00",
             "body_html": "",
             "reply_to": 1460,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -9447,7 +9472,8 @@
             "date": "2026-03-01T12:59:00+00:00",
             "body_html": "Судя по фотографиям, это военное кладбище, здесь похоронены солдаты, погибшие в этих местах в 1914-1918 годах...",
             "reply_to": 1478,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
       }
@@ -9476,19 +9502,21 @@
         "comments": [
           {
             "id": 1502,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-28T01:48:33+00:00",
             "body_html": "",
             "reply_to": 1492,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1503,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-02-28T01:48:33+00:00",
             "body_html": "",
             "reply_to": 1492,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -9645,27 +9673,30 @@
         "comments": [
           {
             "id": 1563,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-02T05:10:11+00:00",
             "body_html": "",
             "reply_to": 1561,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1564,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-02T05:10:11+00:00",
             "body_html": "",
             "reply_to": 1561,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1565,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-02T05:10:11+00:00",
             "body_html": "",
             "reply_to": 1561,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -9806,27 +9837,30 @@
         "comments": [
           {
             "id": 1610,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-07T10:06:31+00:00",
             "body_html": "",
             "reply_to": 1609,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1611,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-07T10:07:05+00:00",
             "body_html": "",
             "reply_to": 1609,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1612,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-07T10:07:10+00:00",
             "body_html": "",
             "reply_to": 1609,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -9887,27 +9921,30 @@
         "comments": [
           {
             "id": 1633,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-07T17:49:05+00:00",
             "body_html": "",
             "reply_to": 1632,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1634,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-07T17:49:33+00:00",
             "body_html": "",
             "reply_to": 1632,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1635,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-07T17:49:40+00:00",
             "body_html": "",
             "reply_to": 1632,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -9920,11 +9957,12 @@
         "comments": [
           {
             "id": 1637,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-07T17:56:34+00:00",
             "body_html": "",
             "reply_to": 1636,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -9977,19 +10015,21 @@
         "comments": [
           {
             "id": 1644,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-07T19:31:07+00:00",
             "body_html": "",
             "reply_to": 1643,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1676,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T07:59:12+00:00",
             "body_html": "",
             "reply_to": 1643,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -10002,11 +10042,12 @@
         "comments": [
           {
             "id": 1646,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-07T19:37:42+00:00",
             "body_html": "",
             "reply_to": 1645,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -10051,11 +10092,12 @@
         "comments": [
           {
             "id": 1721,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T11:00:34+00:00",
             "body_html": "",
             "reply_to": 1651,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -10068,67 +10110,75 @@
         "comments": [
           {
             "id": 1653,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T07:25:48+00:00",
             "body_html": "",
             "reply_to": 1652,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1654,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T07:26:22+00:00",
             "body_html": "",
             "reply_to": 1652,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1655,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T07:26:28+00:00",
             "body_html": "",
             "reply_to": 1652,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1656,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T07:26:34+00:00",
             "body_html": "",
             "reply_to": 1652,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1657,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T07:26:38+00:00",
             "body_html": "",
             "reply_to": 1652,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1658,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T07:26:42+00:00",
             "body_html": "",
             "reply_to": 1652,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1659,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T07:26:45+00:00",
             "body_html": "",
             "reply_to": 1652,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1660,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T07:28:25+00:00",
             "body_html": "",
             "reply_to": 1652,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -10141,43 +10191,48 @@
         "comments": [
           {
             "id": 1662,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T07:51:46+00:00",
             "body_html": "",
             "reply_to": 1661,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1663,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T07:53:56+00:00",
             "body_html": "",
             "reply_to": 1661,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1664,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T07:53:57+00:00",
             "body_html": "",
             "reply_to": 1661,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1665,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T07:53:57+00:00",
             "body_html": "",
             "reply_to": 1661,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1666,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T07:53:57+00:00",
             "body_html": "",
             "reply_to": 1661,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -10190,131 +10245,147 @@
         "comments": [
           {
             "id": 1677,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:05:09+00:00",
             "body_html": "",
             "reply_to": 1667,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1678,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:05:09+00:00",
             "body_html": "",
             "reply_to": 1667,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1679,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:05:09+00:00",
             "body_html": "",
             "reply_to": 1667,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1680,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:05:09+00:00",
             "body_html": "",
             "reply_to": 1667,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1681,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:05:09+00:00",
             "body_html": "",
             "reply_to": 1667,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1682,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:05:09+00:00",
             "body_html": "",
             "reply_to": 1667,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1683,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:05:09+00:00",
             "body_html": "",
             "reply_to": 1667,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1684,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:05:09+00:00",
             "body_html": "",
             "reply_to": 1667,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1685,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:05:09+00:00",
             "body_html": "",
             "reply_to": 1667,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1686,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:05:09+00:00",
             "body_html": "",
             "reply_to": 1667,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1687,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:05:09+00:00",
             "body_html": "",
             "reply_to": 1667,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1688,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:07:16+00:00",
             "body_html": "",
             "reply_to": 1667,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1689,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:07:16+00:00",
             "body_html": "",
             "reply_to": 1667,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1690,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:07:16+00:00",
             "body_html": "",
             "reply_to": 1667,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1691,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:07:16+00:00",
             "body_html": "",
             "reply_to": 1667,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1692,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:07:16+00:00",
             "body_html": "",
             "reply_to": 1667,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -10327,115 +10398,129 @@
         "comments": [
           {
             "id": 1694,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:09:13+00:00",
             "body_html": "",
             "reply_to": 1693,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1695,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:09:13+00:00",
             "body_html": "",
             "reply_to": 1693,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1696,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:09:13+00:00",
             "body_html": "",
             "reply_to": 1693,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1699,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:19:59+00:00",
             "body_html": "",
             "reply_to": 1693,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1700,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:19:59+00:00",
             "body_html": "",
             "reply_to": 1693,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1701,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:19:59+00:00",
             "body_html": "",
             "reply_to": 1693,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1702,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:19:59+00:00",
             "body_html": "",
             "reply_to": 1693,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1703,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:19:59+00:00",
             "body_html": "",
             "reply_to": 1693,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1704,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:22:33+00:00",
             "body_html": "",
             "reply_to": 1693,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1705,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:22:40+00:00",
             "body_html": "",
             "reply_to": 1693,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1708,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:27:18+00:00",
             "body_html": "",
             "reply_to": 1693,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1709,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:27:18+00:00",
             "body_html": "",
             "reply_to": 1693,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1710,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:27:19+00:00",
             "body_html": "",
             "reply_to": 1693,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1711,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:27:19+00:00",
             "body_html": "",
             "reply_to": 1693,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -10448,11 +10533,12 @@
         "comments": [
           {
             "id": 1698,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:16:01+00:00",
             "body_html": "",
             "reply_to": 1697,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -10473,11 +10559,12 @@
         "comments": [
           {
             "id": 1712,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:28:23+00:00",
             "body_html": "",
             "reply_to": 1707,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -10498,11 +10585,12 @@
         "comments": [
           {
             "id": 1715,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:32:50+00:00",
             "body_html": "",
             "reply_to": 1714,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -10515,11 +10603,12 @@
         "comments": [
           {
             "id": 1717,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T08:34:53+00:00",
             "body_html": "",
             "reply_to": 1716,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -10556,35 +10645,39 @@
         "comments": [
           {
             "id": 1724,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T11:24:58+00:00",
             "body_html": "",
             "reply_to": 1723,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1725,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T11:26:25+00:00",
             "body_html": "",
             "reply_to": 1723,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1726,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T11:26:38+00:00",
             "body_html": "",
             "reply_to": 1723,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1727,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T11:26:47+00:00",
             "body_html": "",
             "reply_to": 1723,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -10645,11 +10738,12 @@
         "comments": [
           {
             "id": 1747,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-08T19:09:25+00:00",
             "body_html": "#webdesign\n#webgl",
             "reply_to": 1734,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -10830,67 +10924,75 @@
         "comments": [
           {
             "id": 1771,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-12T12:16:05+00:00",
             "body_html": "",
             "reply_to": 1761,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1772,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-12T12:16:05+00:00",
             "body_html": "",
             "reply_to": 1761,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1773,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-12T12:16:05+00:00",
             "body_html": "",
             "reply_to": 1761,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1774,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-12T12:16:05+00:00",
             "body_html": "",
             "reply_to": 1761,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1775,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-12T12:16:05+00:00",
             "body_html": "",
             "reply_to": 1761,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1776,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-12T12:17:48+00:00",
             "body_html": "",
             "reply_to": 1761,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1777,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-12T12:17:48+00:00",
             "body_html": "",
             "reply_to": 1761,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1778,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-12T12:17:48+00:00",
             "body_html": "",
             "reply_to": 1761,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -10935,11 +11037,12 @@
         "comments": [
           {
             "id": 1788,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-15T23:51:42+00:00",
             "body_html": "",
             "reply_to": 1786,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -10984,147 +11087,165 @@
         "comments": [
           {
             "id": 1819,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:10:20+00:00",
             "body_html": "",
             "reply_to": 1809,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1820,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:10:20+00:00",
             "body_html": "",
             "reply_to": 1809,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1821,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:10:20+00:00",
             "body_html": "",
             "reply_to": 1809,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1822,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:10:20+00:00",
             "body_html": "",
             "reply_to": 1809,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1823,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:10:20+00:00",
             "body_html": "",
             "reply_to": 1809,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1824,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:10:20+00:00",
             "body_html": "",
             "reply_to": 1809,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1825,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:10:20+00:00",
             "body_html": "",
             "reply_to": 1809,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1826,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:10:20+00:00",
             "body_html": "",
             "reply_to": 1809,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1827,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:10:20+00:00",
             "body_html": "",
             "reply_to": 1809,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1828,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:10:20+00:00",
             "body_html": "",
             "reply_to": 1809,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1829,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:10:20+00:00",
             "body_html": "",
             "reply_to": 1809,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1830,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:10:20+00:00",
             "body_html": "",
             "reply_to": 1809,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1831,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:10:20+00:00",
             "body_html": "",
             "reply_to": 1809,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1832,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:10:20+00:00",
             "body_html": "",
             "reply_to": 1809,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1833,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:10:20+00:00",
             "body_html": "",
             "reply_to": 1809,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1834,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:10:20+00:00",
             "body_html": "",
             "reply_to": 1809,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1835,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:10:20+00:00",
             "body_html": "",
             "reply_to": 1809,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1836,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:10:20+00:00",
             "body_html": "",
             "reply_to": 1809,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -11145,43 +11266,48 @@
         "comments": [
           {
             "id": 1853,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:15:50+00:00",
             "body_html": "",
             "reply_to": 1843,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1854,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:15:50+00:00",
             "body_html": "",
             "reply_to": 1843,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1855,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:15:50+00:00",
             "body_html": "",
             "reply_to": 1843,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1856,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:15:50+00:00",
             "body_html": "",
             "reply_to": 1843,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1857,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-16T00:15:50+00:00",
             "body_html": "",
             "reply_to": 1843,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -11226,27 +11352,30 @@
         "comments": [
           {
             "id": 1864,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-22T02:54:30+00:00",
             "body_html": "",
             "reply_to": 1863,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1865,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-22T02:55:08+00:00",
             "body_html": "",
             "reply_to": 1863,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1866,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-22T02:55:08+00:00",
             "body_html": "",
             "reply_to": 1863,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -11259,43 +11388,48 @@
         "comments": [
           {
             "id": 1869,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-22T03:07:05+00:00",
             "body_html": "<a href='https://www.idealo.de/preisvergleich/OffersOfProduct/200038660_-poppy-i-disagree-vinyl.html'>https://www.idealo.de/preisvergleich/OffersOfProduct/200038660_-poppy-i-disagree-vinyl.html</a>",
             "reply_to": 1867,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1870,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-22T03:07:05+00:00",
             "body_html": "",
             "reply_to": 1867,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1871,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-22T03:16:58+00:00",
             "body_html": "<a href='https://genius.com/Poppy-i-disagree-lyrics'>https://genius.com/Poppy-i-disagree-lyrics</a>\n\n<blockquote>[Intro]\nWatashi wa anata ni dōi shimasen\nWatashi wa anata ni dōi shimasen\nWatashi wa anata ni dōi shimasen\n\n[Verse 1]\nI disagree, everything you believe is a tragedy\nI disagree with the way you keep preaching insanity\nI disagree with all of the reasons you&#39;re mad at me\nI disagree, everything in your life is a tragedy\n\n[Chorus]\nDown, let it all burn down\nBurn it to the ground\nWe&#39;ll be safe and sound\nWhen it all burns down\nLet it all burn down\nBurn it to the ground\nWe&#39;ll be safe and sound\nWhen it all burns down\n\n[Verse 2]\nI disagree with the way you continue to pressure me\nI disagree with the way you are failing to pleasure me\nI disagree, everything is going how it&#39;s meant to be\nI disagree with the way you continue to pressure me\n\n[Chorus]\nDown, let it all burn down\nBurn it to the ground\nWe&#39;ll be safe and sound\nWhen it all burns down\nLet it all burn down\nBurn it to the ground\nWe&#39;ll be safe and sound\nWhen it all burns down\n\n[Bridge]\nIf only all of you could see the world I see\nThen maybe everyone could live in harmony\nWatashi wa anata ni dōi shimasen\nWatashi wa anata ni dōi shimasen\nWatashi wa anata ni dōi shimasen\nWatashi wa anata ni dōi shimasen\n\n[Chorus]\nDown, let it all burn down\nBurn it to the ground\nWe&#39;ll be safe and sound\nWhen it all burns down\nLet it all burn down\nBurn it to the ground\nWe&#39;ll be safe and sound\nWhen it all burns down</blockquote>",
             "reply_to": 1867,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           },
           {
             "id": 1872,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-22T03:21:52+00:00",
             "body_html": "#music\n\n<a href='https://www.facebook.com/Poppy'>https://www.facebook.com/Poppy</a>\n\n<a href='https://impoppy.com/'>https://impoppy.com/</a>",
             "reply_to": 1867,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1873,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-22T03:39:25+00:00",
             "body_html": "<a href='https://shop.revolvermag.com/products/poppy-oversized-tote-bag'>https://shop.revolvermag.com/products/poppy-oversized-tote-bag</a>",
             "reply_to": 1867,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -11324,27 +11458,30 @@
         "comments": [
           {
             "id": 1877,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-24T00:27:03+00:00",
             "body_html": "<a href='https://batollo.ru/eg-empire-beta'>https://batollo.ru/eg-empire-beta</a>",
             "reply_to": 1876,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1878,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-24T00:30:25+00:00",
             "body_html": "Official <a href='https://vk.com/empire_4000'>https://vk.com/empire_4000</a>",
             "reply_to": 1876,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           },
           {
             "id": 1879,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-24T00:43:36+00:00",
             "body_html": "",
             "reply_to": 1876,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -11477,11 +11614,12 @@
         "comments": [
           {
             "id": 1932,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-03-29T13:49:57+00:00",
             "body_html": "",
             "reply_to": 1924,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -11506,7 +11644,8 @@
             "date": "2026-03-31T03:56:55+00:00",
             "body_html": "Красивое фото... \nИ композиция \nИ цвет\nЛюди интересные и Стили",
             "reply_to": 1941,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
       }
@@ -11551,11 +11690,12 @@
         "comments": [
           {
             "id": 1948,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-02T12:49:29+00:00",
             "body_html": "",
             "reply_to": 1947,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -11584,11 +11724,12 @@
         "comments": [
           {
             "id": 1952,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-05T11:17:26+00:00",
             "body_html": "",
             "reply_to": 1951,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -11621,15 +11762,17 @@
             "date": "2026-04-06T18:38:35+00:00",
             "body_html": "способны машины такое транскрибировать, или еще пока сложно?",
             "reply_to": 1972,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           },
           {
             "id": 1979,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-07T06:46:21+00:00",
             "body_html": "Я не пробовал, предполагаю что на 96% уже могут, с дообучением",
             "reply_to": 1972,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           }
         ]
       }
@@ -11642,19 +11785,21 @@
         "comments": [
           {
             "id": 1984,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-09T09:41:08+00:00",
             "body_html": "<a href='https://www.youtube.com/watch?v=w_O-HByRZ7Q'>https://www.youtube.com/watch?v=w_O-HByRZ7Q</a>",
             "reply_to": 1980,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           },
           {
             "id": 1985,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-09T09:44:14+00:00",
             "body_html": "<blockquote>Согласно Metacritic, игра получила «в основном положительные» отзывы от критиков[12]. По данным OpenCritic, её рекомендуют 73 % рецензентов[13]. 24 мая издатель 11 Bit Studios сообщила, что продажи игры оправдали ожидании издателя[24].\n\nВ своём обзоре критики iXBT назвали игру претенциозной «пустышкой» с намёком на глубину[25].\n\nТакже Indika критиковали за фактически отсутствующую игровую систему (набор очков веры идёт сам ради себя, не влияя на прохождение игры), отсутствие логики в сюжете, избыточно длинные вставки катсцен, характеризовали как скучный симулятор ходьбы[25][26]. В то же время большинство критиков отмечало качественно сделанную графику и вставные мини-игры[25][26].\n\nСам Светлов в своём интервью отмечал, что сознательно, вопреки мнению издателя, затянул начальные квесты, сделав их скучными и скомкал финал игры, оставив его открытым и непонятным, разочаровывающим игрока[8].\n\nПо утверждению ряда православных критиков и общественников, игра создана в сознательно антиправославном и русофобском виде, оскорбляет чувства верующих и нарушает законодательство РФ[27].\n\nIndika стала номинантом на «лучшую инди игру» Golden Joystick Awards 2024[28].\n\nIndika стала номинантом в категории «Наибольшее социальное влияние» на The Game Awards 2024[29]. </blockquote>\n<a href='https://ru.wikipedia.org/wiki/Indika'>https://ru.wikipedia.org/wiki/Indika</a>",
             "reply_to": 1980,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           }
         ]
       }
@@ -11667,11 +11812,12 @@
         "comments": [
           {
             "id": 1987,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-09T11:15:11+00:00",
             "body_html": "",
             "reply_to": 1986,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -11716,11 +11862,12 @@
         "comments": [
           {
             "id": 2011,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-11T23:14:55+00:00",
             "body_html": "bilibili <a href='https://www.bilibili.com/video/BV1waD1BdEW6/'>https://www.bilibili.com/video/BV1waD1BdEW6/</a>",
             "reply_to": 2010,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -11773,11 +11920,12 @@
         "comments": [
           {
             "id": 2030,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-15T13:05:17+00:00",
             "body_html": "",
             "reply_to": 2029,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -11790,11 +11938,12 @@
         "comments": [
           {
             "id": 2033,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-16T01:31:02+00:00",
             "body_html": "",
             "reply_to": 2031,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       },
@@ -11805,19 +11954,21 @@
         "comments": [
           {
             "id": 2040,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-16T17:11:12+00:00",
             "body_html": "#music\n#rap\n#parody\n\nFrom <a href='https://soundcloud.com/unicast/owpnvuwo4rgz'>https://soundcloud.com/unicast/owpnvuwo4rgz</a>",
             "reply_to": 2034,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2041,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-16T17:12:36+00:00",
             "body_html": "#music\n#rap\n#parody\n\nFrom <a href='https://www.youtube.com/watch?v=gQQKeEwh0d8'>https://www.youtube.com/watch?v=gQQKeEwh0d8</a>",
             "reply_to": 2034,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -11902,83 +12053,93 @@
         "comments": [
           {
             "id": 2068,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-22T13:16:39+00:00",
             "body_html": "",
             "reply_to": 2064,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2069,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-22T13:18:12+00:00",
             "body_html": "",
             "reply_to": 2064,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2071,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-22T13:21:57+00:00",
             "body_html": "",
             "reply_to": 2064,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2072,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-22T13:29:47+00:00",
             "body_html": "<a href='https://youtu.be/RWdOtMP6hA0'>https://youtu.be/RWdOtMP6hA0</a>",
             "reply_to": 2064,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           },
           {
             "id": 2073,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-22T14:31:12+00:00",
             "body_html": "",
             "reply_to": 2064,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2074,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-22T14:33:55+00:00",
             "body_html": "<a href='https://www.youtube.com/watch?v=LCd_ij90NV4'>https://www.youtube.com/watch?v=LCd_ij90NV4</a>",
             "reply_to": 2064,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2075,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-22T14:33:55+00:00",
             "body_html": "",
             "reply_to": 2064,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2076,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-22T14:33:56+00:00",
             "body_html": "",
             "reply_to": 2064,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2077,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-22T14:33:57+00:00",
             "body_html": "",
             "reply_to": 2064,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2078,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-22T14:33:59+00:00",
             "body_html": "",
             "reply_to": 2064,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -12023,11 +12184,12 @@
         "comments": [
           {
             "id": 2088,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-24T22:02:18+00:00",
             "body_html": "<a href='https://archive.org/details/ajc02301_archersofloaf1993-11-24/archersofloaf1993-11-24t01.flac'>https://archive.org/details/ajc02301_archersofloaf1993-11-24/archersofloaf1993-11-24t01.flac</a>",
             "reply_to": 2087,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -12144,11 +12306,12 @@
         "comments": [
           {
             "id": 2138,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-04-30T05:28:36+00:00",
             "body_html": "<a href='https://habr.com/en/posts/1029870/'>https://habr.com/en/posts/1029870/</a>",
             "reply_to": 2137,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           }
         ]
       }
@@ -12185,11 +12348,12 @@
         "comments": [
           {
             "id": 2143,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-05-04T19:11:33+00:00",
             "body_html": "",
             "reply_to": 2142,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -12282,11 +12446,12 @@
         "comments": [
           {
             "id": 2157,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-05-06T14:27:44+00:00",
             "body_html": "",
             "reply_to": 2156,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -12299,11 +12464,12 @@
         "comments": [
           {
             "id": 2161,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-05-06T19:44:56+00:00",
             "body_html": "Rerun the same code and got 96% for RAM",
             "reply_to": 2158,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -12530,27 +12696,30 @@
         "comments": [
           {
             "id": 2216,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-05-31T16:40:14+00:00",
             "body_html": "And camera range expanded.",
             "reply_to": 2214,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2219,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-06-05T19:59:03+00:00",
             "body_html": "Posted to <a href='https://www.moddb.com/games/armies-of-exigo/downloads/exigo1920x1200'>https://www.moddb.com/games/armies-of-exigo/downloads/exigo1920x1200</a>",
             "reply_to": 2214,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           },
           {
             "id": 2220,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-06-05T19:59:13+00:00",
             "body_html": "Posted to <a href='https://www.playground.ru/armies_of_exigo/file/armies_of_exigo_widescreen_fix_shirokoformatnoe_razreshenie_ekrana_rus-1220959'>https://www.playground.ru/armies_of_exigo/file/armies_of_exigo_widescreen_fix_shirokoformatnoe_razreshenie_ekrana_rus-1220959</a>",
             "reply_to": 2214,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           },
           {
             "id": 2719,
@@ -12558,7 +12727,8 @@
             "date": "2026-11-01T15:39:15+00:00",
             "body_html": "Привет! Мод просто топ, должен сказать. Свобода отдаляться и приближать камеру просто поражает!\n\nНо у меня возникла одна проблема в игре. Когда я нажимаю на нижнюю панель меню, где выбираются постройки или юниты, у меня пропадает возможность перемещать камеру мышью вниз. Вверх, влево и вправо камера перемещается без каких-либо проблем.",
             "reply_to": 2219,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           },
           {
             "id": 2720,
@@ -12566,7 +12736,8 @@
             "date": "2026-11-01T15:39:20+00:00",
             "body_html": "Hi! First of all, I have to say that the mod is amazing. The freedom to move around and explore is impressive.\n\nHowever, I&#39;ve encountered a problem in the game. When I click on the bottom menu bar, where I can select buildings or units, I lose the ability to move the camera down with my mouse. I can still move the camera up, left, and right without any problems, but moving it down stops working.\n\nI hope this helps you identify the issue. Thanks for your great work!",
             "reply_to": 2220,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           },
           {
             "id": 2721,
@@ -12574,7 +12745,8 @@
             "date": "2026-11-01T15:41:24+00:00",
             "body_html": "У меня немецкая версия",
             "reply_to": 2214,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           },
           {
             "id": 2722,
@@ -12582,7 +12754,8 @@
             "date": "2026-11-01T15:44:37+00:00",
             "body_html": "",
             "reply_to": 2214,
-            "has_media": true
+            "has_media": true,
+            "by_channel": false
           },
           {
             "id": 2723,
@@ -12590,15 +12763,17 @@
             "date": "2026-11-01T15:48:50+00:00",
             "body_html": "Мой архив",
             "reply_to": 2214,
-            "has_media": true
+            "has_media": true,
+            "by_channel": false
           },
           {
             "id": 2725,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-11-01T16:44:37+00:00",
             "body_html": "Приветик, пока нету на это времени - можешь сам попробовать через топовый codex/claude, пришли потом мне - я заменю exe. Просто скажи им проблему - они чтото сделают - и проверяй результат.",
             "reply_to": 2719,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           }
         ]
       }
@@ -12635,11 +12810,12 @@
         "comments": [
           {
             "id": 2232,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-06-10T17:56:09+00:00",
             "body_html": "So I can automatically highlight different words to different colors",
             "reply_to": 2222,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -12780,19 +12956,21 @@
         "comments": [
           {
             "id": 2255,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-06-15T22:11:05+00:00",
             "body_html": "From <a href='https://www.pinterest.com/pin/96475617015148882/'>https://www.pinterest.com/pin/96475617015148882/</a>",
             "reply_to": 2252,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2256,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-06-15T22:11:33+00:00",
             "body_html": "#blue\n\nFrom <a href='https://www.pinterest.com/pin/96475617015148895/'>https://www.pinterest.com/pin/96475617015148895/</a>",
             "reply_to": 2252,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -12893,11 +13071,12 @@
         "comments": [
           {
             "id": 2267,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-06-20T15:33:19+00:00",
             "body_html": "From <a href='https://www.youtube.com/watch?v=qD3gWhl66Ng'>https://www.youtube.com/watch?v=qD3gWhl66Ng</a>",
             "reply_to": 2266,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -12940,51 +13119,57 @@
         "comments": [
           {
             "id": 2273,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-06-24T00:44:24+00:00",
             "body_html": "",
             "reply_to": 2272,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2274,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-06-24T00:45:22+00:00",
             "body_html": "",
             "reply_to": 2272,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2275,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-06-24T00:45:30+00:00",
             "body_html": "",
             "reply_to": 2272,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2276,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-06-24T00:45:44+00:00",
             "body_html": "",
             "reply_to": 2272,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2277,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-06-24T00:45:58+00:00",
             "body_html": "",
             "reply_to": 2272,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2279,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-06-24T00:46:32+00:00",
             "body_html": "",
             "reply_to": 2272,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -13063,15 +13248,17 @@
             "date": "2026-06-24T21:31:25+00:00",
             "body_html": "What do you think of other shells like zsh, fish, other?",
             "reply_to": 2291,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           },
           {
             "id": 2293,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-06-24T21:32:46+00:00",
             "body_html": "Did not try, looks like they have something good.",
             "reply_to": 2291,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           }
         ]
       }
@@ -13084,19 +13271,21 @@
         "comments": [
           {
             "id": 2296,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-06-25T16:34:27+00:00",
             "body_html": "",
             "reply_to": 2294,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2297,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-06-25T16:34:27+00:00",
             "body_html": "",
             "reply_to": 2294,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -13189,11 +13378,12 @@
         "comments": [
           {
             "id": 2311,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-07-01T03:38:17+00:00",
             "body_html": "",
             "reply_to": 2310,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -13254,51 +13444,57 @@
         "comments": [
           {
             "id": 2346,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-07-04T05:41:39+00:00",
             "body_html": "",
             "reply_to": 2336,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2347,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-07-04T05:42:42+00:00",
             "body_html": "",
             "reply_to": 2336,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2348,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-07-04T05:42:42+00:00",
             "body_html": "",
             "reply_to": 2336,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2349,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-07-04T05:42:42+00:00",
             "body_html": "",
             "reply_to": 2336,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2350,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-07-04T05:42:42+00:00",
             "body_html": "",
             "reply_to": 2336,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2351,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-07-04T05:42:42+00:00",
             "body_html": "",
             "reply_to": 2336,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -13335,27 +13531,30 @@
         "comments": [
           {
             "id": 2378,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-07-05T08:37:04+00:00",
             "body_html": "",
             "reply_to": 2368,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2379,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-07-05T08:37:04+00:00",
             "body_html": "",
             "reply_to": 2368,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2380,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-07-05T08:37:04+00:00",
             "body_html": "",
             "reply_to": 2368,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -14112,11 +14311,12 @@
         "comments": [
           {
             "id": 2595,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-09-11T16:57:37+00:00",
             "body_html": "Wrote <a href='https://habr.com/en/posts/1081424/'>https://habr.com/en/posts/1081424/</a>",
             "reply_to": 2580,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           }
         ]
       }
@@ -14141,7 +14341,8 @@
             "date": "2026-09-08T18:14:29+00:00",
             "body_html": "their design and applications are absolutely atrocious",
             "reply_to": 2582,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           },
           {
             "id": 2584,
@@ -14149,7 +14350,8 @@
             "date": "2026-09-08T18:15:08+00:00",
             "body_html": "very clunky and slow",
             "reply_to": 2582,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           },
           {
             "id": 2585,
@@ -14157,15 +14359,17 @@
             "date": "2026-09-08T18:16:11+00:00",
             "body_html": "but there is linux app image if you want their desktop app \n\nI&#39;ve had it on nixos \n\n<pre>nix-shell -p wechat</pre>",
             "reply_to": 2582,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           },
           {
             "id": 2586,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-09-08T18:16:48+00:00",
             "body_html": "Thanks, I tried their AppImage - but I am on X\n\n<blockquote>$ ./WeChatLinux_x86_64.AppImage \nWayland stub: dlopen(libwayland-client.so.0) failed: libwayland-client.so.0: cannot open shared object file: No such file or directory\nWayland stub: initialization failed\n[0908/221423.385123:ERROR:elf_dynamic_array_reader.h(64)] tag not found\n[0908/221423.387996:WARNING:process_reader_linux.cc(146)] no stack mapping\n[0908/221424.759352:ERROR:directory_reader_posix.cc(42)] opendir /home/vitaly/.xwechat/crashinfo/attachments/05aca9dd-9d3e-4c6d-96d2-ff747176fac8: No such file or directory (2)\nAborted                    ./WeChatLinux_x86_64.AppImage</blockquote>",
             "reply_to": 2582,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           },
           {
             "id": 2587,
@@ -14173,23 +14377,26 @@
             "date": "2026-09-08T18:16:50+00:00",
             "body_html": "<a href='https://web.archive.org/web/20260818044436if_/https://dldir1v6.qq.com/weixin/Universal/Linux/WeChatLinux_x86_64.AppImage'>https://web.archive.org/web/20260818044436if_/https://dldir1v6.qq.com/weixin/Universal/Linux/WeChatLinux_x86_64.AppImage</a>",
             "reply_to": 2582,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           },
           {
             "id": 2588,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-09-08T18:17:40+00:00",
             "body_html": "Why WebArchive?",
             "reply_to": 2582,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           },
           {
             "id": 2589,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-09-08T18:17:47+00:00",
             "body_html": "I downloaded from <a href='https://linux.weixin.qq.com/en'>https://linux.weixin.qq.com/en</a>",
             "reply_to": 2582,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           },
           {
             "id": 2590,
@@ -14197,7 +14404,8 @@
             "date": "2026-09-08T18:17:47+00:00",
             "body_html": "yeah on nixos it does work, based on how everything is packaged they just work",
             "reply_to": 2586,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           },
           {
             "id": 2591,
@@ -14205,15 +14413,17 @@
             "date": "2026-09-08T18:18:39+00:00",
             "body_html": "this is what nin pkgs use for packaging\n\n<a href='https://github.com/NixOS/nixpkgs/blob/nixos-unstable/pkgs/by-name/we/wechat/package.nix#L13'>https://github.com/NixOS/nixpkgs/blob/nixos-unstable/pkgs/by-name/we/wechat/package.nix#L13</a>",
             "reply_to": 2589,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           },
           {
             "id": 2592,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-09-08T18:18:53+00:00",
             "body_html": "Thanks, I will try to create the ebuild...",
             "reply_to": 2582,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           },
           {
             "id": 2593,
@@ -14221,15 +14431,17 @@
             "date": "2026-09-08T18:23:29+00:00",
             "body_html": "are you still on Gentoo?",
             "reply_to": 2582,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           },
           {
             "id": 2594,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-09-08T18:52:24+00:00",
             "body_html": "yes",
             "reply_to": 2582,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           }
         ]
       }
@@ -14490,11 +14702,12 @@
         "comments": [
           {
             "id": 2630,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-09-21T09:29:45+00:00",
             "body_html": "By <a href='https://www.instagram.com/aleka.s/'>aleka.s</a>, <a href='https://www.instagram.com/p/Db5B0uzMfhC/'>source</a>",
             "reply_to": 2629,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -14539,11 +14752,12 @@
         "comments": [
           {
             "id": 2637,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-10-07T14:34:55+00:00",
             "body_html": "",
             "reply_to": 2635,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -14708,11 +14922,12 @@
         "comments": [
           {
             "id": 2730,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-11-04T06:06:28+00:00",
             "body_html": "#game\n#counter_strike\n#warcraft3",
             "reply_to": 2656,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           }
         ]
       }
@@ -14805,11 +15020,12 @@
         "comments": [
           {
             "id": 2672,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-10-12T11:56:15+00:00",
             "body_html": "",
             "reply_to": 2668,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -14838,11 +15054,12 @@
         "comments": [
           {
             "id": 2695,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-10-16T17:19:19+00:00",
             "body_html": "Now even better",
             "reply_to": 2675,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -14943,11 +15160,12 @@
         "comments": [
           {
             "id": 2691,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-10-15T10:28:48+00:00",
             "body_html": "Another side",
             "reply_to": 2690,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -15000,11 +15218,12 @@
         "comments": [
           {
             "id": 2700,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-10-18T23:08:46+00:00",
             "body_html": "",
             "reply_to": 2699,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -15041,19 +15260,21 @@
         "comments": [
           {
             "id": 2707,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-10-19T23:31:46+00:00",
             "body_html": "",
             "reply_to": 2704,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 2713,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-10-20T08:10:59+00:00",
             "body_html": "CityInfo was faster... and it is.\n\n#yandex\n#yandex_map",
             "reply_to": 2704,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -15126,7 +15347,8 @@
             "date": "2026-11-16T15:13:10+00:00",
             "body_html": "Красиво",
             "reply_to": 2733,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
       }
@@ -15151,7 +15373,8 @@
             "date": "2026-11-21T09:55:15+00:00",
             "body_html": "I&#39;ve used same kind of workflow on parents phones, now they are faster with a lot less bloat",
             "reply_to": 2743,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
       }
@@ -15336,11 +15559,13 @@
             "date": "2026-11-22T12:33:39+00:00",
             "body_html": "I think you are talking about the one of the type of “travelling”:\n1) travelling for having the chance to say “i have been there” if someone start talking about some country. Its kinda to get attention.\n2) travelling when you trying to feel what people there feel.",
             "reply_to": 2771,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
       }
     ]
   },
-  "next_post_id": 350
+  "next_post_id": 350,
+  "newest_post_id": 2296
 }

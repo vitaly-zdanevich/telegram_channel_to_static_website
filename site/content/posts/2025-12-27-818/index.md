@@ -8,7 +8,6 @@ days = ["2025-12-27"]
 tags = ["pypi", "donation"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/818?comment=0'>Reply on Telegram</a></p></section>"
 id = 818
 day = "2025-12-27"
 tg_url = "https://t.me/vitaly_zdanevich_chan/818"
@@ -27,5 +26,3 @@ ids = [818]
 {{ tag(t="donation") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-818-5368463830582758361.jpg") }}
-
-😁 1

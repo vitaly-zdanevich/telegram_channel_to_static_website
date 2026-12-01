@@ -8,7 +8,6 @@ days = ["2026-11-22"]
 tags = ["game", "ascii", "sword", "temple", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2293?comment=0'>Reply on Telegram</a></p></section>"
 id = 2293
 day = "2026-11-22"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2293"
@@ -18,7 +17,7 @@ next_body = "#tiktok #irl #girls\nBy qixiangxianggao, source"
 prev_id = 2287
 prev_title = ""
 prev_body = "#scan\n#book\n#design\n#history\n#christianity\nUploading from nlb.by\nSource--BY-NLB-br0000686157--8610261.pdf)"
-views = 8
+views = 9
 ids = [2293]
 
 [[extra.related]]
@@ -55,7 +54,5 @@ date = "2025-02-21"
 By [ztryfu](https://www.instagram.com/ztryfu/), [source](https://www.instagram.com/p/Df_JH2FhK_G/)
 
 {{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/2293-01.mp4") }}
-
-👍 1
 
 {{ tag(t="video") }}

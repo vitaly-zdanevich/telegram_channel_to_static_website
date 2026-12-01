@@ -8,7 +8,6 @@ days = ["2025-11-05"]
 tags = ["music", "music_russian", "rap", "rap_russian", "music_humor", "нтр"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/739?comment=0'>Reply on Telegram</a></p><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/740?comment=0'>Reply on Telegram</a></p></section>"
 id = 739
 day = "2025-11-05"
 tg_url = "https://t.me/vitaly_zdanevich_chan/739"
@@ -38,14 +37,14 @@ label = "#music #rap #babushka #russia #pain"
 date = "2025-07-23"
 
 [[extra.related]]
+path = "@/posts/2026-04-16-1641/index.md"
+label = "#podcast #my #health #startup #geogorgiladze Георгий Горгиладзе:…"
+date = "2026-04-16"
+
+[[extra.related]]
 path = "@/posts/2025-06-02-546/index.md"
 label = "PromoDJ #music genres"
 date = "2025-06-02"
-
-[[extra.related]]
-path = "@/posts/2025-05-11-518/index.md"
-label = "The life was quiet all around A cute little island Nice and non-…"
-date = "2025-05-11"
 +++
 
 {{ tag(t="music") }}  

@@ -8,7 +8,6 @@ days = ["2025-07-23"]
 tags = ["music", "rap", "babushka", "russia", "pain", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/607?comment=0'>Reply on Telegram</a></p></section>"
 id = 607
 day = "2025-07-23"
 tg_url = "https://t.me/vitaly_zdanevich_chan/607"
@@ -42,9 +41,9 @@ label = "#music #musicrussian #rap #raprussian #musichumor #нтр"
 date = "2025-11-05"
 
 [[extra.related]]
-path = "@/posts/2025-06-02-546/index.md"
-label = "PromoDJ #music genres"
-date = "2025-06-02"
+path = "@/posts/2026-03-22-1497/index.md"
+label = "#webdesign #bag #girl #pain #thorns #poppy #disagree"
+date = "2026-03-22"
 +++
 
 {{ tag(t="music") }}  

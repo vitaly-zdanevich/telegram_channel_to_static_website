@@ -8,11 +8,10 @@ days = ["2025-12-12"]
 tags = ["ai", "nano_banana"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/797?comment=0'>Reply on Telegram</a></p></section>"
 id = 797
 day = "2025-12-12"
 tg_url = "https://t.me/vitaly_zdanevich_chan/797"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-797-5323544846398065438.jpg"
+og_image = "01.jpg"
 next_id = 799
 next_title = ""
 next_body = "#preservation\n#games\n#beard\nFrom"
@@ -43,9 +42,9 @@ label = "Video from 2012 about #ai"
 date = "2025-01-10"
 
 [[extra.related]]
-path = "@/posts/2025-01-01-237/index.md"
-label = "#ai"
-date = "2025-01-01"
+path = "@/posts/2024-08-25-128/index.md"
+label = "suno.com is great - the best service for songs generation. Suppo…"
+date = "2024-08-25"
 +++
 
 > С помощью нехитрых приспособлений буханку хлеба можно превратить в троллейбус, но зачем
@@ -55,6 +54,6 @@ date = "2025-01-01"
 
 [Source](https://t.me/it_laboratory_bar/1/11399)
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-797-5323544846398065438.jpg") }}
+{{ img(src="01.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-798-5323544846398065439.jpg") }}
+{{ img(src="02.jpg") }}

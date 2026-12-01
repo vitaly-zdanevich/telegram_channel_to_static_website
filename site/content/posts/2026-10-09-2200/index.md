@@ -5,9 +5,9 @@ description = "Это фанатский мод: от первого лица с
 
 [taxonomies]
 days = ["2026-10-09"]
+tags = ["game", "counter_strike", "warcraft3"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-2730'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/2200?comment=2730'><time datetime='2026-11-04T06:06:28+00:00'>2026-11-04 06:06 +00:00</time></a></div><div class='comment-body'>#game\n#counter_strike\n#warcraft3</div></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2200?comment=0'>Reply on Telegram</a></p></section>"
 id = 2200
 day = "2026-10-09"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2200"
@@ -20,7 +20,33 @@ prev_body = "#golang\n#race\npackage main\nimport \"fmt\"\nfunc main() {\nvar do
 views = 10
 forwarded_from = "FroZi"
 forwarded_from_url = "https://t.me/aiFroZi/1310"
+forwarded_from_title = "Никогда не поздно. @Nyto4no - по всем вопросам https://t.me/FroZiwtf мой шитпост на русском. https://x.com/Fr0oZi образец амбассадора https://www.youtube.com/@FroZi-AI - мой YouTube канал. · 3 708 subscribers"
 ids = [2200]
+
+[[extra.related]]
+path = "@/posts/2024-10-06-158/index.md"
+label = "Night Watch: Special Edition #game"
+date = "2024-10-06"
+
+[[extra.related]]
+path = "@/posts/2026-10-10-2208/index.md"
+label = "#sounddesign #game By lago, source"
+date = "2026-10-10"
+
+[[extra.related]]
+path = "@/posts/2026-10-08-2186/index.md"
+label = "#game #muonline By monarchsea.mu, source"
+date = "2026-10-08"
+
+[[extra.related]]
+path = "@/posts/2026-02-03-1079/index.md"
+label = "#webdesign #game"
+date = "2026-02-03"
+
+[[extra.related]]
+path = "@/posts/2025-02-21-375/index.md"
+label = "#game #armiesofexigo"
+date = "2025-02-21"
 +++
 
 Это фанатский мод: от первого лица с оружием CS ходишь по картам и кампаниям Warcraft III, мир и квесты остаются варкрафтовскими.  
@@ -32,3 +58,5 @@ ids = [2200]
 Видео автора мода: [https://www.youtube.com/watch?v=hW0TytuwpRA](<https://www.youtube.com/watch?v=hW0TytuwpRA> "Playing Counter Strike 1.6 in Warcraft 3 mod")
 
 {{ youtube(id="hW0TytuwpRA") }}
+
+{{ tag(t="game") }} {{ tag(t="counter_strike") }} {{ tag(t="warcraft3") }}

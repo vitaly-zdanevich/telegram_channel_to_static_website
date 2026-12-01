@@ -186,6 +186,7 @@ article.post:only-of-type .post-meta::before {
 /* Readable archived discussions, without constraining long names, URLs or code
    to a fixed width. Native details elements keep spoilers keyboard-accessible. */
 .discussions { margin: 2rem 0; border-top: 1px solid var(--border); }
+.post .discussions { margin: 1.5rem 0 0; }
 .discussions h2 { font-size: 1.1rem; }
 .discussion-comments { list-style: none; padding: 0; }
 .discussion-comments > li { margin: 1rem 0; min-width: 0; overflow-wrap: anywhere; }

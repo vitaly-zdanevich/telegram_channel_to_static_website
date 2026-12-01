@@ -8,7 +8,6 @@ days = ["2026-08-19"]
 tags = ["fun", "document", "secret", "censor", "music", "anime", "bad_apple", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2140?comment=0'>Reply on Telegram</a></p></section>"
 id = 2140
 day = "2026-08-19"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2140"
@@ -58,7 +57,5 @@ date = "2025-02-10"
 [Source](https://www.instagram.com/reels/DbL3ev9JC8z/)
 
 {{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/2140-01.mp4") }}
-
-❤ 1
 
 {{ tag(t="video") }}

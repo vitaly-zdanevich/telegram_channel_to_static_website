@@ -8,7 +8,6 @@ days = ["2025-03-16"]
 tags = ["business_idea", "china", "rave", "health", "fitness", "music", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/424?comment=0'>Reply on Telegram</a></p></section>"
 id = 424
 day = "2025-03-16"
 tg_url = "https://t.me/vitaly_zdanevich_chan/424"
@@ -32,6 +31,11 @@ label = "#music #techno #ritual #religion #islam #rave"
 date = "2025-03-16"
 
 [[extra.related]]
+path = "@/posts/2026-04-16-1641/index.md"
+label = "#podcast #my #health #startup #geogorgiladze Георгий Горгиладзе:…"
+date = "2026-04-16"
+
+[[extra.related]]
 path = "@/posts/2025-06-02-546/index.md"
 label = "PromoDJ #music genres"
 date = "2025-06-02"
@@ -40,11 +44,6 @@ date = "2025-06-02"
 path = "@/posts/2025-05-11-518/index.md"
 label = "The life was quiet all around A cute little island Nice and non-…"
 date = "2025-05-11"
-
-[[extra.related]]
-path = "@/posts/2025-01-25-330/index.md"
-label = "#music"
-date = "2025-01-25"
 +++
 
 {{ tag(t="business_idea") }}  

@@ -8,7 +8,6 @@ days = ["2025-05-14"]
 tags = ["upload", "commons", "darktable"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/530?comment=0'>Reply on Telegram</a></p></section>"
 id = 530
 day = "2025-05-14"
 tg_url = "https://t.me/vitaly_zdanevich_chan/530"
@@ -51,5 +50,3 @@ date = "2026-03-02"
 You can {{ tag(t="upload") }} to {{ tag(t="commons") }} through {{ tag(t="darktable") }} with this [free plugin](<https://github.com/trougnouf/dtMediaWiki> "Wikimedia Commons export plugin for darktable · 15 stars · Languages: Lua 92%, Python 8% · 131 commits · 4 forks · 11 open issues/PRs · GPL-3.0 · last push 2026-10-15")
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-530-5269559087463524741.jpg") }}
-
-🔥 1

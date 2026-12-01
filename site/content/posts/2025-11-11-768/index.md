@@ -8,7 +8,6 @@ days = ["2025-11-11"]
 tags = ["webdesign", "webdesign_old"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/768?comment=0'>Reply on Telegram</a></p></section>"
 id = 768
 day = "2025-11-11"
 tg_url = "https://t.me/vitaly_zdanevich_chan/768"
@@ -54,5 +53,3 @@ date = "2025-11-10"
 <https://web.archive.org/web/20050830072425/http://www.pgnx.net/>
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-768-5231120899694594878.jpg") }}
-
-🔥 1

@@ -7,7 +7,6 @@ description = "So many platforms for a game)"
 days = ["2024-08-27"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/137?comment=0'>Reply on Telegram</a></p></section>"
 id = 137
 day = "2024-08-27"
 tg_url = "https://t.me/vitaly_zdanevich_chan/137"
@@ -15,9 +14,9 @@ og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_websi
 next_id = 138
 next_title = ""
 next_body = "Played yesterday of Moss: Book 2 in Quest 2 - great VR, great game."
-prev_id = 129
+prev_id = 128
 prev_title = ""
-prev_body = ""
+prev_body = "suno.com is great - the best service for songs generation. Supports russian too.\nOriginal song and #ai generated"
 views = 47
 ids = [137]
 +++

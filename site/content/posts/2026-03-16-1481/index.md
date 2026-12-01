@@ -8,11 +8,11 @@ days = ["2026-03-16"]
 tags = ["castle", "коссово", "belarus", "globustut", "year_2005"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (5)</h2><ol class='discussion-comments'><li id='comment-2033173701-1853'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/1481?comment=1853'><time datetime='2026-03-16T00:15:50+00:00'>2026-03-16 00:15 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1481?comment=1853'>Attachment (not archived)</a></p></li><li id='comment-2033173701-1854'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/1481?comment=1854'><time datetime='2026-03-16T00:15:50+00:00'>2026-03-16 00:15 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1481?comment=1854'>Attachment (not archived)</a></p></li><li id='comment-2033173701-1855'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/1481?comment=1855'><time datetime='2026-03-16T00:15:50+00:00'>2026-03-16 00:15 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1481?comment=1855'>Attachment (not archived)</a></p></li><li id='comment-2033173701-1856'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/1481?comment=1856'><time datetime='2026-03-16T00:15:50+00:00'>2026-03-16 00:15 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1481?comment=1856'>Attachment (not archived)</a></p></li><li id='comment-2033173701-1857'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/1481?comment=1857'><time datetime='2026-03-16T00:15:50+00:00'>2026-03-16 00:15 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1481?comment=1857'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1481?comment=0'>Reply on Telegram</a></p></section>"
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-1481'><h2 id='comments-heading-1481'>Comments (5)</h2><ol class='discussion-comments'><li id='comment-2033173701-1853'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/1481?comment=1853'><time datetime='2026-03-16T00:15:50+00:00'>2026-03-16 00:15 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1481?comment=1853'>Attachment (not archived)</a></p></li><li id='comment-2033173701-1854'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/1481?comment=1854'><time datetime='2026-03-16T00:15:50+00:00'>2026-03-16 00:15 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1481?comment=1854'>Attachment (not archived)</a></p></li><li id='comment-2033173701-1855'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/1481?comment=1855'><time datetime='2026-03-16T00:15:50+00:00'>2026-03-16 00:15 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1481?comment=1855'>Attachment (not archived)</a></p></li><li id='comment-2033173701-1856'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/1481?comment=1856'><time datetime='2026-03-16T00:15:50+00:00'>2026-03-16 00:15 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1481?comment=1856'>Attachment (not archived)</a></p></li><li id='comment-2033173701-1857'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/1481?comment=1857'><time datetime='2026-03-16T00:15:50+00:00'>2026-03-16 00:15 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1481?comment=1857'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1481?comment=0'>Reply on Telegram</a></p></section>"
 id = 1481
 day = "2026-03-16"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1481"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1481-5312188123938757196.jpg"
+og_image = "01.jpg"
 next_id = 1491
 next_title = ""
 next_body = "#telegram added a feature request\nAdd option to cache/prefetch all or selected channels\nLike podcasts app can download episodes when Wi-Fi is available.\nWhy: when I have wi-fi at home but mobile network is not working on street."
@@ -56,22 +56,22 @@ date = "2026-03-08"
 
 [Source](https://commons.wikimedia.org/wiki/File:056-681_%D0%9A%D0%BE%D1%81%D1%81%D0%BE%D0%B2%D0%BE,_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86,_%D1%81%D0%BD%D1%8F%D1%82%D0%BE_5_%D0%B8%D1%8E%D0%BD%D1%8F_2005.jpg)
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1481-5312188123938757196.jpg") }}
+{{ img(src="01.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1482-5312188123938757202.jpg") }}
+{{ img(src="02.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1483-5312188123938757197.jpg") }}
+{{ img(src="03.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1484-5312188123938757198.jpg") }}
+{{ img(src="04.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1485-5312188123938757201.jpg") }}
+{{ img(src="05.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1486-5312188123938757199.jpg") }}
+{{ img(src="06.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1487-5312188123938757200.jpg") }}
+{{ img(src="07.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1488-5312188123938757205.jpg") }}
+{{ img(src="08.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1489-5312188123938757204.jpg") }}
+{{ img(src="09.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1490-5312188123938757203.jpg") }}
+{{ img(src="10.jpg") }}

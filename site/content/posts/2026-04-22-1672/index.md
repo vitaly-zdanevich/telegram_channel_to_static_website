@@ -8,11 +8,10 @@ days = ["2026-04-22"]
 tags = ["mediawiki", "fandom", "infobox", "template", "concatenation", "wikidata", "armies_of_exigo"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1672?comment=0'>Reply on Telegram</a></p></section>"
 id = 1672
 day = "2026-04-22"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1672"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1672-5424885523165157236.jpg"
+og_image = "01.jpg"
 next_id = 1674
 next_title = ""
 next_body = "#typography\n#scan\n#preservation\n#russianempire\n#century19\nSource"
@@ -75,6 +74,6 @@ After:
 
 <https://armies-of-exigo.fandom.com/wiki/Template:Campaign_mission?diff=7111&oldid=7110>
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1672-5424885523165157236.jpg") }}
+{{ img(src="01.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1673-5424885523165157237.jpg") }}
+{{ img(src="02.jpg") }}

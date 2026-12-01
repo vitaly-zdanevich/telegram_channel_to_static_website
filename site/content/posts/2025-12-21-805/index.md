@@ -8,7 +8,6 @@ days = ["2025-12-21"]
 tags = ["anime", "logo", "mascon", "design"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/805?comment=0'>Reply on Telegram</a></p></section>"
 id = 805
 day = "2025-12-21"
 tg_url = "https://t.me/vitaly_zdanevich_chan/805"
@@ -53,6 +52,6 @@ date = "2024-04-27"
 {{ tag(t="mascon") }}  
 {{ tag(t="design") }}  
 
-[https://github.com/TecharoHQ/anubis](<https://github.com/TecharoHQ/anubis> "Weighs the soul of incoming HTTP requests to stop AI crawlers · 24519 stars · Languages: Go 83%, TypeScript 5%, Shell 4% · 982 commits · 844 forks · 424 open issues/PRs · MIT · last push 2026-11-30")
+[https://github.com/TecharoHQ/anubis](<https://github.com/TecharoHQ/anubis> "Weighs the soul of incoming HTTP requests to stop AI crawlers · 24547 stars · Languages: Go 83%, TypeScript 5%, Shell 4% · 982 commits · 844 forks · 424 open issues/PRs · MIT · last push 2026-11-30")
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-805-5350719435192339794-y-841x838-73080.jpg") }}

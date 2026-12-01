@@ -8,11 +8,11 @@ days = ["2026-06-25"]
 tags = ["gemini", "logo", "telegram_bot", "wikimedia_commons"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (2)</h2><ol class='discussion-comments'><li id='comment-2033173701-2296'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/1865?comment=2296'><time datetime='2026-06-25T16:34:27+00:00'>2026-06-25 16:34 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1865?comment=2296'>Attachment (not archived)</a></p></li><li id='comment-2033173701-2297'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/1865?comment=2297'><time datetime='2026-06-25T16:34:27+00:00'>2026-06-25 16:34 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1865?comment=2297'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1865?comment=0'>Reply on Telegram</a></p></section>"
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-1865'><h2 id='comments-heading-1865'>Comments (2)</h2><ol class='discussion-comments'><li id='comment-2033173701-2296'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/1865?comment=2296'><time datetime='2026-06-25T16:34:27+00:00'>2026-06-25 16:34 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1865?comment=2296'>Attachment (not archived)</a></p></li><li id='comment-2033173701-2297'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/1865?comment=2297'><time datetime='2026-06-25T16:34:27+00:00'>2026-06-25 16:34 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1865?comment=2297'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1865?comment=0'>Reply on Telegram</a></p></section>"
 id = 1865
 day = "2026-06-25"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1865"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1865-5325634038749928666.jpg"
+og_image = "01.jpg"
 next_id = 1867
 next_title = ""
 next_body = "#movie\n#blackandwhite\n#faust\n#year1926\nВ этом году фильм «Фауст», знаменитый шедевр немецкого экспрессионизма, отмечает свое 100-летие. Основанный на легенде о Фаусте и драме Иоганна Вольфганга фон Гёте, это был один из самых амбициозных фильмов эпохи Веймарской республики. Созданный компанией UFA (режиссер Ф. В. Мурнау) за примерно 2 миллиона марок и снятый в течение шести месяцев, это был один из самых дорогих и технически сложных немецких фильмов своего времени, новаторский в плане визуальных эффектов, которые остаются впечатляющими и спустя столетие.\nSource"
@@ -55,6 +55,6 @@ date = "2026-03-25"
 {{ tag(t="telegram_bot") }}  
 {{ tag(t="wikimedia_commons") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1865-5325634038749928666.jpg") }}
+{{ img(src="01.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1866-5325634038749928667.jpg") }}
+{{ img(src="02.jpg") }}

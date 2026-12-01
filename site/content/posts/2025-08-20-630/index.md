@@ -8,7 +8,6 @@ days = ["2025-08-20"]
 tags = ["cover", "design", "sci_fi", "bluray"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/630?comment=0'>Reply on Telegram</a></p></section>"
 id = 630
 day = "2025-08-20"
 tg_url = "https://t.me/vitaly_zdanevich_chan/630"
@@ -56,5 +55,3 @@ date = "2025-11-10"
 {{ tag(t="bluray") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-630-5271934505025926821.jpg") }}
-
-👍 1

@@ -8,11 +8,10 @@ days = ["2026-07-06"]
 tags = ["belarus", "юровичи", "photo", "abandone", "year_2005", "globustut"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1988?comment=0'>Reply on Telegram</a></p></section>"
 id = 1988
 day = "2026-07-06"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1988"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1988-5357386439911479578.jpg"
+og_image = "01.jpg"
 next_id = 1990
 next_title = ""
 next_body = "#belarus\n#юровичи\n#photo\n#abandone\n#abandonedchurch\n#jesus\n#year2005\n#globustut\nSource"
@@ -57,6 +56,6 @@ date = "2026-07-04"
 
 [Source](https://commons.wikimedia.org/wiki/File:062-1685_%D0%AE%D1%80%D0%BE%D0%B2%D0%B8%D1%87%D0%B8,_%D1%81%D0%BD%D1%8F%D1%82%D0%BE_8_%D0%B8%D1%8E%D0%BB%D1%8F_2005.jpg)
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1988-5357386439911479578.jpg") }}
+{{ img(src="01.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1989-5357386439911479579.jpg") }}
+{{ img(src="02.jpg") }}

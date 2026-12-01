@@ -8,10 +8,10 @@ days = ["2025-08-20"]
 tags = ["datacenter", "yandex", "video", "heat"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/632?comment=0'>Reply on Telegram</a></p></section>"
 id = 632
 day = "2025-08-20"
 tg_url = "https://t.me/vitaly_zdanevich_chan/632"
+og_image = "01.jpg"
 next_id = 633
 next_title = ""
 next_body = "【ORIGINAL SONG АНИМАТИК】「САХАР」 - Planya ch\n#music\n#anime\n#russian\n#sugar\nSource"
@@ -57,4 +57,6 @@ Heating of a city by {{ tag(t="datacenter") }}
 
 [Source](https://www.youtube.com/watch?v=-hE8jkyfqMw)
 
-{{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/632-01.mp4") }}
+![video](01.jpg)
+
+*▶ video — 8:19*

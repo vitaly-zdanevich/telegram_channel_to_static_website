@@ -8,7 +8,6 @@ days = ["2026-10-28"]
 tags = ["contactee", "podzorova"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2254?comment=0'>Reply on Telegram</a></p></section>"
 id = 2254
 day = "2026-10-28"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2254"
@@ -19,7 +18,7 @@ next_body = "#wikimedia\n#wikidata"
 prev_id = 2253
 prev_title = ""
 prev_body = "#http403\n#cat\n#producthunt"
-views = 36
+views = 37
 ids = [2254]
 
 [[extra.related]]
@@ -38,5 +37,3 @@ date = "2026-09-19"
 {{ youtube(id="SZ1Xl1Zn5YY") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2254-5411188288342663607-y-1280x720-210426.jpg") }}
-
-🔥 1 · 😁 1

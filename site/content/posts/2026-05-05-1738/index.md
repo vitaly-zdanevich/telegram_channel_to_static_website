@@ -8,10 +8,10 @@ days = ["2026-05-05"]
 tags = ["webdesign", "video", "bilibili"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1738?comment=0'>Reply on Telegram</a></p></section>"
 id = 1738
 day = "2026-05-05"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1738"
+og_image = "01.jpg"
 next_id = 1739
 next_title = ""
 next_body = "#shotcut is pretty good #foss #videoeditor, #love it"
@@ -51,4 +51,6 @@ date = "2026-05-16"
 {{ tag(t="video") }}  
 {{ tag(t="bilibili") }}
 
-{{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/1738-01.mp4") }}
+![video](01.jpg)
+
+*▶ video — 1:12*

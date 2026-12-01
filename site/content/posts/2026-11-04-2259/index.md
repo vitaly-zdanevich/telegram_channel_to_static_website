@@ -8,7 +8,6 @@ days = ["2026-11-04"]
 tags = ["ram", "altman", "ussr", "parody"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2259?comment=0'>Reply on Telegram</a></p></section>"
 id = 2259
 day = "2026-11-04"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2259"
@@ -19,7 +18,7 @@ next_body = "#webdesign\n#toc\nCloudflare blog"
 prev_id = 2256
 prev_title = ""
 prev_body = "#firefox #scroll: how to increase distance for #up/#down:\nabout:config:\ntoolkit.scrollbox.verticalScrollDistance\nDefault is 3, I set 38 - for the full screen."
-views = 33
+views = 34
 ids = [2259]
 
 [[extra.related]]
@@ -56,5 +55,3 @@ date = "2025-03-27"
 > Крестьянин! Отдавай свою оперативную память красноармейцам, она нужна в дата центрах!
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2259-5429546520459027096-y-895x1280-285530.jpg") }}
-
-😁 1

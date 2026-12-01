@@ -8,7 +8,6 @@ days = ["2024-11-24"]
 tags = ["music"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/198?comment=0'>Reply on Telegram</a></p></section>"
 id = 198
 day = "2024-11-24"
 tg_url = "https://t.me/vitaly_zdanevich_chan/198"
@@ -51,5 +50,3 @@ date = "2026-05-16"
 <https://music.yandex.ru/album/33693735/track/132146839>
 
 {{ yandex_music(url="https://music.yandex.ru/iframe/#track/132146839/33693735") }}
-
-🙏 1

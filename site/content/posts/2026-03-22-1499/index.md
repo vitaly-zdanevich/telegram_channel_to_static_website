@@ -8,7 +8,6 @@ days = ["2026-03-22"]
 tags = ["music", "poppy", "8bit_like"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1499?comment=0'>Reply on Telegram</a></p></section>"
 id = 1499
 day = "2026-03-22"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1499"
@@ -20,6 +19,11 @@ prev_title = ""
 prev_body = "#webdesign\n#bag\n#girl\n#pain\n#thorns\n#poppy\n#disagree"
 views = 23
 ids = [1499]
+
+[[extra.related]]
+path = "@/posts/2026-03-22-1497/index.md"
+label = "#webdesign #bag #girl #pain #thorns #poppy #disagree"
+date = "2026-03-22"
 
 [[extra.related]]
 path = "@/posts/2025-06-02-546/index.md"
@@ -40,11 +44,6 @@ date = "2025-01-25"
 path = "@/posts/2024-11-24-198/index.md"
 label = "#music"
 date = "2024-11-24"
-
-[[extra.related]]
-path = "@/posts/2026-11-21-2279/index.md"
-label = "#music #techno By dharni, source"
-date = "2026-11-21"
 +++
 
 {{ tag(t="music") }}  

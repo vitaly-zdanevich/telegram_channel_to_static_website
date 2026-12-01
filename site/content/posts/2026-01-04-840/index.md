@@ -8,7 +8,6 @@ days = ["2026-01-04"]
 tags = ["game", "gta", "remaster", "preservation", "lost"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/840?comment=0'>Reply on Telegram</a></p></section>"
 id = 840
 day = "2026-01-04"
 tg_url = "https://t.me/vitaly_zdanevich_chan/840"
@@ -27,6 +26,11 @@ label = "The stand-alone expansion Homeworld: Cataclysm was not announced…"
 date = "2024-11-25"
 
 [[extra.related]]
+path = "@/posts/2025-06-09-556/index.md"
+label = "#556"
+date = "2025-06-09"
+
+[[extra.related]]
 path = "@/posts/2026-02-15-1113/index.md"
 label = "#preservation #nival #game #silentstorm Thanks Sergey."
 date = "2026-02-15"
@@ -40,11 +44,6 @@ date = "2025-11-21"
 path = "@/posts/2025-08-16-629/index.md"
 label = "On January 29, 2015, about 15 years after the original release o…"
 date = "2025-08-16"
-
-[[extra.related]]
-path = "@/posts/2024-10-06-158/index.md"
-label = "Night Watch: Special Edition #game"
-date = "2024-10-06"
 +++
 
 {{ tag(t="game") }}  

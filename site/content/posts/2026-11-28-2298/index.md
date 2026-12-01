@@ -18,15 +18,11 @@ next_body = "#нагенерыши\nЯ люблю хмофу."
 prev_id = 2296
 prev_title = ""
 prev_body = "#thought\n#traveling - is looking at mostly ugly things.\nPopular places for travelers - like a plastic without spirit."
-views = 4
+views = 7
 forwarded_from = "нейрофуррятина"
 forwarded_from_url = "https://t.me/neurofurry/1129"
+forwarded_from_title = "Мемы про фуррей (местами сомнительные), нейроарт домашнего производства, немного веб-истории и веб-антропологии. ОСТОРОЖНО, МОГУТ БЫТЬ ТЕМЫ 18+! Тут нет порнографии, но может быть её обсуждение. · 190 subscribers"
 ids = [2298]
-
-[[extra.related]]
-path = "@/posts/2026-11-28-2302/index.md"
-label = "\"ПРОХОДИ, ПРИСАЖИВАЙСЯ\" #нагенерыши"
-date = "2026-11-28"
 
 [[extra.related]]
 path = "@/posts/2026-11-28-2300/index.md"
@@ -36,6 +32,11 @@ date = "2026-11-28"
 [[extra.related]]
 path = "@/posts/2026-11-28-2299/index.md"
 label = "#нагенерыши Я люблю хмофу."
+date = "2026-11-28"
+
+[[extra.related]]
+path = "@/posts/2026-11-28-2301/index.md"
+label = "#animal #rat \"ПРОХОДИ, ПРИСАЖИВАЙСЯ\" #нагенерыши"
 date = "2026-11-28"
 +++
 

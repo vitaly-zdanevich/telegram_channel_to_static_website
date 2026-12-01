@@ -8,7 +8,6 @@ days = ["2025-03-13"]
 tags = ["universe", "consciousness"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/409?comment=0'>Reply on Telegram</a></p></section>"
 id = 409
 day = "2025-03-13"
 tg_url = "https://t.me/vitaly_zdanevich_chan/409"
@@ -34,5 +33,3 @@ date = "2025-10-22"
 [Source](https://x.com/ArseniosMarkos/status/1831799696731599018)
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-409-5375405086139870811.jpg") }}
-
-👍 1

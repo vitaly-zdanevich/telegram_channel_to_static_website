@@ -8,7 +8,6 @@ days = ["2025-11-10"]
 tags = ["painting", "angel", "ship", "gustave_dore"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/762?comment=0'>Reply on Telegram</a></p></section>"
 id = 762
 day = "2025-11-10"
 tg_url = "https://t.me/vitaly_zdanevich_chan/762"
@@ -58,5 +57,3 @@ Engraving by Gustave Doré, representing the departure of Aigues-Mortes of Louis
 [Source](https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9,_le_d%C3%A9part_de_Louis_IX_pour_la_croisade.jpg)
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-762-5229215222705359841.jpg") }}
-
-❤ 1

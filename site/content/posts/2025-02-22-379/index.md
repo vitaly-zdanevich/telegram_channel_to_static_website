@@ -8,7 +8,6 @@ days = ["2025-02-22"]
 tags = ["anime", "music", "choir"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/379?comment=0'>Reply on Telegram</a></p></section>"
 id = 379
 day = "2025-02-22"
 tg_url = "https://t.me/vitaly_zdanevich_chan/379"
@@ -55,5 +54,3 @@ date = "2026-08-19"
 [Source](https://www.pinterest.com/pin/150941025005327412)
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-379-5319003532659125502.jpg") }}
-
-❤ 1

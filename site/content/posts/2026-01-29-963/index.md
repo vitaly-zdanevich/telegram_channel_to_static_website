@@ -8,11 +8,11 @@ days = ["2026-01-29"]
 tags = ["belarus", "nature", "winter", "любча", "year_2005", "globustut"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-1197'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/963?comment=1197'><time datetime='2026-01-29T06:02:23+00:00'>2026-01-29 06:02 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/963?comment=1197'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/963?comment=0'>Reply on Telegram</a></p></section>"
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-963'><h2 id='comments-heading-963'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-1197'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/963?comment=1197'><time datetime='2026-01-29T06:02:23+00:00'>2026-01-29 06:02 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/963?comment=1197'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/963?comment=0'>Reply on Telegram</a></p></section>"
 id = 963
 day = "2026-01-29"
 tg_url = "https://t.me/vitaly_zdanevich_chan/963"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-963-5465427364444572443.jpg"
+og_image = "01.jpg"
 next_id = 969
 next_title = ""
 next_body = "#belarus\n#architecture\n#winter\n#любча\n#year2005\n#globustut\nFrom"
@@ -57,14 +57,14 @@ date = "2026-01-30"
 
 From [https://commons.wikimedia.org/wiki/File:043-178\_Любча,\_снято\_5\_февраля\_2005.jpg](https://commons.wikimedia.org/wiki/File:043-178_%D0%9B%D1%8E%D0%B1%D1%87%D0%B0,_%D1%81%D0%BD%D1%8F%D1%82%D0%BE_5_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F_2005.jpg)
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-963-5465427364444572443.jpg") }}
+{{ img(src="01.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-964-5465427364444572444.jpg") }}
+{{ img(src="02.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-965-5465427364444572445.jpg") }}
+{{ img(src="03.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-966-5465427364444572446.jpg") }}
+{{ img(src="04.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-967-5465427364444572448.jpg") }}
+{{ img(src="05.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-968-5465427364444572447.jpg") }}
+{{ img(src="06.jpg") }}

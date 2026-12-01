@@ -7,14 +7,13 @@ description = "Its real"
 days = ["2024-12-31"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/232?comment=0'>Reply on Telegram</a></p></section>"
 id = 232
 day = "2024-12-31"
 tg_url = "https://t.me/vitaly_zdanevich_chan/232"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-232-5451693721180561443.jpg"
 next_id = 237
 next_title = ""
-next_body = "#ai"
+next_body = "#ai\nЛево-либеральная пропасть стала еще ближе\nВ марте 2023 я опубликовал прогноз неотвратимости полевения мира под влиянием пристрастий ИИ-чатботов. В пользу прогноза тогда были лишь данные одного ChatGPT лишь за 3 месяца работы.\nНо к марту 2024 данных стало много, и точки над i были расставлены: увы, мой прогноз сбылся (о чем был написан лонгрид «Пандемия либерального полевения»)\nОднако время все продолжает ускоряться.\nИ с марта ИИ-чатботы поумнели больше, чем за предыдущую пару лет, подойдя к уровню аспирантов и IQ в районе 120.\nПоэтому есть смысл\n• проверить, как ведет себя глобальный тренд усиления лево-либеральности ИИ-чатботов;\n• сравнить степень их лево-либеральности;\n• и оценить динамику усугубления их политических, экономических и социальных предубеждений.\nРезюме на картинке – все становится только хуже и хуже (подробности здесь).\n✔️ Люди за пару тысяч лет сохранили разнообразие взглядов\n✔️ LLM за пару лет выродились в крайне левых либералов\n#LLM #КогнитивныеИскажения…"
 prev_id = 226
 prev_title = ""
 prev_body = "#webdesign"
@@ -25,5 +24,3 @@ ids = [232]
 Its real
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-232-5451693721180561443.jpg") }}
-
-🙏 1

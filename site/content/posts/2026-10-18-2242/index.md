@@ -5,13 +5,13 @@ description = "eso spirit life death By bennettreloaded, source"
 
 [taxonomies]
 days = ["2026-10-18"]
-tags = ["eso", "spirit", "life", "death", "video"]
+tags = ["eso", "spirit", "life", "death"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2242?comment=0'>Reply on Telegram</a></p></section>"
 id = 2242
 day = "2026-10-18"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2242"
+og_image = "01.jpg"
 next_id = 2243
 next_title = ""
 next_body = "#design\n#map\n#cityinfo\n#minsk\nLooks better than current online maps. Instant performance.\nStill alive website"
@@ -54,8 +54,6 @@ date = "2026-10-18"
 
 By [bennettreloaded](https://www.instagram.com/bennettreloaded/), [source](https://www.instagram.com/p/DeUz5NYOR0P/)
 
-{{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/2242-01.mp4") }}
+![video](01.jpg)
 
-👍 1
-
-{{ tag(t="video") }}
+*▶ video — 2:53*

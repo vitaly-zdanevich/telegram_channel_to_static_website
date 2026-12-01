@@ -19,6 +19,7 @@ prev_body = "#film\n#nightwatch\nLove these episodes from Night Watch (Ночн�
 views = 67
 forwarded_from = "Vitaly Zdanevich"
 forwarded_from_url = "https://t.me/vitaly_zdanevich"
+forwarded_from_title = "Software Engineer: Golang, AWS, frontend. https://about.me/zdanevich"
 ids = [23]
 +++
 

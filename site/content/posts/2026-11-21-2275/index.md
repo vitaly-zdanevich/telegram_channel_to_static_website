@@ -8,7 +8,6 @@ days = ["2026-11-21"]
 tags = ["robot", "ai", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2275?comment=0'>Reply on Telegram</a></p></section>"
 id = 2275
 day = "2026-11-21"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2275"
@@ -18,7 +17,7 @@ next_body = "#psy\n#cat\n#fly\n#mania\n#thailand\n#depression\nBy grebennikova.g
 prev_id = 2274
 prev_title = ""
 prev_body = "#cosplay\n#satan\n#christian\n#watch\nBy triune.watch.us, source"
-views = 5
+views = 6
 ids = [2275]
 
 [[extra.related]]
@@ -53,7 +52,5 @@ date = "2025-01-10"
 By [borys.een](https://www.instagram.com/borys.een/), [source](https://www.instagram.com/p/Dfxn_uLsf5y/)
 
 {{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/2275-01.mp4") }}
-
-😁 1
 
 {{ tag(t="video") }}

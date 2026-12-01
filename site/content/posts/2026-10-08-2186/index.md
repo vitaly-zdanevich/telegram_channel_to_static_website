@@ -5,13 +5,13 @@ description = "game muonline By monarchsea.mu, source"
 
 [taxonomies]
 days = ["2026-10-08"]
-tags = ["game", "mu_online", "video"]
+tags = ["game", "mu_online"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2186?comment=0'>Reply on Telegram</a></p></section>"
 id = 2186
 day = "2026-10-08"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2186"
+og_image = "01.jpg"
 next_id = 2187
 next_title = ""
 next_body = "#llm\n#interior\nBy bennu.estudio, source"
@@ -52,6 +52,6 @@ date = "2025-02-15"
 
 By [monarchsea.mu](https://www.instagram.com/monarchsea.mu/), [source](https://www.instagram.com/p/DS4NhqpjBa1/)
 
-{{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/2186-01.mp4") }}
+![video](01.jpg)
 
-{{ tag(t="video") }}
+*▶ video — 0:32*

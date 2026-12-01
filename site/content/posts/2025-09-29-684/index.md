@@ -8,7 +8,6 @@ days = ["2025-09-29"]
 tags = ["patch", "telegram"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/684?comment=0'>Reply on Telegram</a></p></section>"
 id = 684
 day = "2025-09-29"
 tg_url = "https://t.me/vitaly_zdanevich_chan/684"
@@ -64,6 +63,6 @@ date = "2025-03-24"
  msgNameStyle: semiboldTextStyle;
 ```
 
-[https://github.com/msva/mva-overlay/blob/master/net-im/telegram-desktop/files/patches/0/conditional/tdesktop_patches_wide-baloons/style.patch](<https://github.com/msva/mva-overlay/blob/master/net-im/telegram-desktop/files/patches/0/conditional/tdesktop_patches_wide-baloons/style.patch> "mva's sandbox overlay · 61 stars · Languages: Shell 97%, Lua 1%, Makefile 1% · 3058 commits · 27 forks · 1 open issues/PRs · last push 2026-11-27")
+[https://github.com/msva/mva-overlay/blob/master/net-im/telegram-desktop/files/patches/0/conditional/tdesktop_patches_wide-baloons/style.patch](<https://github.com/msva/mva-overlay/blob/master/net-im/telegram-desktop/files/patches/0/conditional/tdesktop_patches_wide-baloons/style.patch> "mva's sandbox overlay · 61 stars · Languages: Shell 97%, Lua 1%, Makefile 1% · 3059 commits · 27 forks · 1 open issues/PRs · last push 2026-12-01")
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-684-5391335068301129921.jpg") }}

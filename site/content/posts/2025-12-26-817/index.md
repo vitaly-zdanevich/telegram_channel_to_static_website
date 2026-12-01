@@ -8,7 +8,6 @@ days = ["2025-12-26"]
 tags = ["ukraine", "mariupol", "architecture", "building", "war"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/817?comment=0'>Reply on Telegram</a></p></section>"
 id = 817
 day = "2025-12-26"
 tg_url = "https://t.me/vitaly_zdanevich_chan/817"
@@ -57,5 +56,3 @@ date = "2026-07-27"
 [Source](https://www.pinterest.com/pin/109001253476493132)
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-817-5366212030769073340.jpg") }}
-
-😨 2

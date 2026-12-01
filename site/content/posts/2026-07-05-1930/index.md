@@ -8,11 +8,11 @@ days = ["2026-07-05"]
 tags = ["belarus", "демьянки", "photo", "architecture", "abandone", "year_2005", "globustut"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (3)</h2><ol class='discussion-comments'><li id='comment-2033173701-2378'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/1930?comment=2378'><time datetime='2026-07-05T08:37:04+00:00'>2026-07-05 08:37 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1930?comment=2378'>Attachment (not archived)</a></p></li><li id='comment-2033173701-2379'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/1930?comment=2379'><time datetime='2026-07-05T08:37:04+00:00'>2026-07-05 08:37 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1930?comment=2379'>Attachment (not archived)</a></p></li><li id='comment-2033173701-2380'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/1930?comment=2380'><time datetime='2026-07-05T08:37:04+00:00'>2026-07-05 08:37 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1930?comment=2380'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1930?comment=0'>Reply on Telegram</a></p></section>"
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-1930'><h2 id='comments-heading-1930'>Comments (3)</h2><ol class='discussion-comments'><li id='comment-2033173701-2378'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/1930?comment=2378'><time datetime='2026-07-05T08:37:04+00:00'>2026-07-05 08:37 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1930?comment=2378'>Attachment (not archived)</a></p></li><li id='comment-2033173701-2379'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/1930?comment=2379'><time datetime='2026-07-05T08:37:04+00:00'>2026-07-05 08:37 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1930?comment=2379'>Attachment (not archived)</a></p></li><li id='comment-2033173701-2380'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/1930?comment=2380'><time datetime='2026-07-05T08:37:04+00:00'>2026-07-05 08:37 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1930?comment=2380'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1930?comment=0'>Reply on Telegram</a></p></section>"
 id = 1930
 day = "2026-07-05"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1930"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1930-5355134640097794662.jpg"
+og_image = "01.jpg"
 next_id = 1940
 next_title = ""
 next_body = "#belarus\n#хальч\n#photo\n#architecture\n#abandone\n#year2005\n#globustut\nSource"
@@ -58,22 +58,22 @@ date = "2026-07-06"
 
 [Source](https://commons.wikimedia.org/wiki/File:062-0759_%D0%94%D0%B5%D0%BC%D1%8C%D1%8F%D0%BD%D0%BA%D0%B8,_%D1%83%D1%81%D0%B0%D0%B4%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9_%D0%B4%D0%BE%D0%BC,_%D1%81%D0%BD%D1%8F%D1%82%D0%BE_7_%D0%B8%D1%8E%D0%BB%D1%8F_2005.jpg)
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1930-5355134640097794662.jpg") }}
+{{ img(src="01.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1931-5355134640097794663.jpg") }}
+{{ img(src="02.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1932-5355134640097794664.jpg") }}
+{{ img(src="03.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1933-5355134640097794666.jpg") }}
+{{ img(src="04.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1934-5355134640097794665.jpg") }}
+{{ img(src="05.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1935-5355134640097794667.jpg") }}
+{{ img(src="06.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1936-5355134640097794671.jpg") }}
+{{ img(src="07.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1937-5355134640097794668.jpg") }}
+{{ img(src="08.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1938-5355134640097794669.jpg") }}
+{{ img(src="09.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1939-5355134640097794670.jpg") }}
+{{ img(src="10.jpg") }}

@@ -8,7 +8,6 @@ days = ["2026-06-14"]
 tags = ["bus", "architecture"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1826?comment=0'>Reply on Telegram</a></p></section>"
 id = 1826
 day = "2026-06-14"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1826"
@@ -51,5 +50,3 @@ date = "2026-03-10"
 {{ tag(t="architecture") }}
 
 {{ pinterest(url="https://www.pinterest.com/pin/904731012662040112/") }}
-
-🔥 1

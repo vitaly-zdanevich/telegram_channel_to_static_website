@@ -7,11 +7,10 @@ description = "Batumi real estate market"
 days = ["2025-01-25"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/331?comment=0'>Reply on Telegram</a></p></section>"
 id = 331
 day = "2025-01-25"
 tg_url = "https://t.me/vitaly_zdanevich_chan/331"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-331-5235819847315746625.jpg"
+og_image = "01.jpg"
 next_id = 333
 next_title = ""
 next_body = "I built a very powerful PC, liquid cooling, 64 GB of DDR5, but Facebook still SLOW"
@@ -24,6 +23,6 @@ ids = [331, 332]
 
 Batumi real estate market
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-331-5235819847315746625.jpg") }}
+{{ img(src="01.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-332-5235819847315746624.jpg") }}
+{{ img(src="02.jpg") }}

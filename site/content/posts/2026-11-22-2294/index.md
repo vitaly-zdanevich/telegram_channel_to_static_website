@@ -8,7 +8,6 @@ days = ["2026-11-22"]
 tags = ["tiktok", "irl", "girls", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2294?comment=0'>Reply on Telegram</a></p></section>"
 id = 2294
 day = "2026-11-22"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2294"
@@ -18,7 +17,7 @@ next_body = "#tbilisi\n#dayoflife\n#russian\n#art\nBy sergeyprihodko, source"
 prev_id = 2293
 prev_title = ""
 prev_body = "#game\n#ascii\n#sword\n#temple\nBy ztryfu, source"
-views = 11
+views = 12
 ids = [2294]
 
 [[extra.related]]

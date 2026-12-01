@@ -17,7 +17,7 @@ next_body = "#ai\n#aiimages\n#atarax\nМы нейрослопные зайка �
 prev_id = 2303
 prev_title = ""
 prev_body = "I did the #plugin for #audacity: export without reencoding - through #ffmpeg"
-views = 3
+views = 5
 ids = [2304]
 
 [[extra.related]]

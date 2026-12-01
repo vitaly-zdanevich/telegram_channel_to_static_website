@@ -8,7 +8,6 @@ days = ["2026-05-07"]
 tags = ["7мая2026", "без_оплаты"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1751?comment=0'>Reply on Telegram</a></p></section>"
 id = 1751
 day = "2026-05-07"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1751"
@@ -21,6 +20,7 @@ prev_body = "This is how in #go we remove an element from a collection\nfunc rm(
 views = 30
 forwarded_from = "Andrei Vavilov"
 forwarded_from_url = "https://t.me/AMVavilov"
+forwarded_from_title = "Бог создал людей разными, а ИИ уравнял шансы. G24.tech — AI First компания: превращаем идеи в продукты."
 ids = [1751]
 
 [[extra.related]]

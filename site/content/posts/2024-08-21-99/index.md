@@ -6,7 +6,6 @@ date = 2024-08-21T16:42:05+00:00
 days = ["2024-08-21"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/99?comment=0'>Reply on Telegram</a></p><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/100?comment=0'>Reply on Telegram</a></p></section>"
 id = 99
 day = "2024-08-21"
 tg_url = "https://t.me/vitaly_zdanevich_chan/99"
@@ -24,5 +23,3 @@ ids = [99, 100]
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-99-5348070522698719111.jpg") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-100-5348070522698719112.jpg") }}
-
-👍 1

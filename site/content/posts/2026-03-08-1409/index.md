@@ -6,7 +6,6 @@ date = 2026-03-08T17:40:50+00:00
 days = ["2026-03-08"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1409?comment=0'>Reply on Telegram</a></p></section>"
 id = 1409
 day = "2026-03-08"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1409"
@@ -20,6 +19,7 @@ prev_body = "Энтузиасты собрали ИИ-пайплайн, кото
 views = 14
 forwarded_from = "Daniilak — Канал"
 forwarded_from_url = "https://t.me/daniilak/1468"
+forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 9 219 subscribers"
 ids = [1409]
 +++
 

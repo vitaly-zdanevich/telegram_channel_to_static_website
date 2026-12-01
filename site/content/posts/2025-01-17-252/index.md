@@ -8,7 +8,6 @@ days = ["2025-01-17"]
 tags = ["movie", "anime", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/252?comment=0'>Reply on Telegram</a></p></section>"
 id = 252
 day = "2025-01-17"
 tg_url = "https://t.me/vitaly_zdanevich_chan/252"
@@ -53,7 +52,5 @@ date = "2026-04-11"
 <https://coub.com/view/3e8rbc>
 
 {{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/252-01.mp4") }}
-
-🙏 1
 
 {{ tag(t="video") }}

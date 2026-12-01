@@ -8,7 +8,6 @@ days = ["2024-12-23"]
 tags = ["game", "ui", "path_of_exile2"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/224?comment=0'>Reply on Telegram</a></p></section>"
 id = 224
 day = "2024-12-23"
 tg_url = "https://t.me/vitaly_zdanevich_chan/224"
@@ -51,5 +50,3 @@ date = "2025-02-21"
 {{ tag(t="game") }} {{ tag(t="ui") }} {{ tag(t="path_of_exile2") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-224-5427298839515227193.jpg") }}
-
-🙏 1

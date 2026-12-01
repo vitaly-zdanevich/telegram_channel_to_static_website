@@ -8,11 +8,10 @@ days = ["2026-05-12"]
 tags = ["heap", "lt", "leetcode", "patch"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1753?comment=0'>Reply on Telegram</a></p></section>"
 id = 1753
 day = "2026-05-12"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1753"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1753-5197241093857153876.jpg"
+og_image = "01.jpg"
 next_id = 1755
 next_title = ""
 next_body = "#ai\n#screenshot from"
@@ -96,8 +95,6 @@ class Solution:
 
 [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists)
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1753-5197241093857153876.jpg") }}
+{{ img(src="01.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1754-5197241093857153877.jpg") }}
-
-👍 1
+{{ img(src="02.jpg") }}

@@ -8,7 +8,6 @@ days = ["2025-11-11"]
 tags = ["mp3", "hardware", "sandisc"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/769?comment=0'>Reply on Telegram</a></p></section>"
 id = 769
 day = "2025-11-11"
 tg_url = "https://t.me/vitaly_zdanevich_chan/769"
@@ -42,5 +41,3 @@ Sexy Girls Fun Gadgets Stuff Magazine, 256 MB, the year 2008.
 <https://web.archive.org/web/20080726103726/http://www.stuffmagazine.com/index.aspx>
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-769-5231136868383002106.jpg") }}
-
-😁 1

@@ -5,10 +5,10 @@ description = "О боже, только посмотрите на этот са
 
 [taxonomies]
 days = ["2026-03-08"]
-tags = ["video"]
+tags = ["webdesign", "webgl", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-1747'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/1400?comment=1747'><time datetime='2026-03-08T19:09:25+00:00'>2026-03-08 19:09 +00:00</time></a></div><div class='comment-body'>#webdesign\n#webgl</div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1400?comment=1747'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1400?comment=0'>Reply on Telegram</a></p></section>"
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-1400'><h2 id='comments-heading-1400'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-1747'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/1400?comment=1747'><time datetime='2026-03-08T19:09:25+00:00'>2026-03-08 19:09 +00:00</time></a></div><div class='comment-body'>#webdesign\n#webgl</div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1400?comment=1747'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1400?comment=0'>Reply on Telegram</a></p></section>"
 id = 1400
 day = "2026-03-08"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1400"
@@ -21,7 +21,33 @@ prev_body = "Отличная 3D карта общественного тран�
 views = 16
 forwarded_from = "Daniilak — Канал"
 forwarded_from_url = "https://t.me/daniilak/1710"
+forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 9 219 subscribers"
 ids = [1400]
+
+[[extra.related]]
+path = "@/posts/2026-03-08-1413/index.md"
+label = "#webdesign #webgl #shopify"
+date = "2026-03-08"
+
+[[extra.related]]
+path = "@/posts/2026-10-03-2178/index.md"
+label = "#webdesign"
+date = "2026-10-03"
+
+[[extra.related]]
+path = "@/posts/2026-07-03-1890/index.md"
+label = "#webdesign"
+date = "2026-07-03"
+
+[[extra.related]]
+path = "@/posts/2025-12-28-825/index.md"
+label = "#webdesign"
+date = "2025-12-28"
+
+[[extra.related]]
+path = "@/posts/2025-11-03-733/index.md"
+label = "#webdesign"
+date = "2025-11-03"
 +++
 
 О боже, только посмотрите на этот сайт <https://design.cash.app/>!  
@@ -33,4 +59,4 @@ ids = [1400]
 
 {{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/1400-02.mp4") }}
 
-{{ tag(t="video") }}
+{{ tag(t="webdesign") }} {{ tag(t="webgl") }} {{ tag(t="video") }}

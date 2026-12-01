@@ -8,7 +8,6 @@ days = ["2025-01-15"]
 tags = ["game", "man2"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/246?comment=0'>Reply on Telegram</a></p></section>"
 id = 246
 day = "2025-01-15"
 tg_url = "https://t.me/vitaly_zdanevich_chan/246"
@@ -57,5 +56,3 @@ date = "2026-10-08"
 <https://massive-assault-network-2.fandom.com/wiki/Map_Inferno>
 
 📎 massive_assault_network_2_version2_0_270_year2025january_playing.webm *(not archived)*
-
-🙏 1

@@ -14,10 +14,10 @@ tg_url = "https://t.me/vitaly_zdanevich_chan/2303"
 next_id = 2304
 next_title = ""
 next_body = "#ai\n#aiimages\n#timetraveler\nBy kadrianenyia, source"
-prev_id = 2302
+prev_id = 2301
 prev_title = ""
-prev_body = "\"ПРОХОДИ, ПРИСАЖИВАЙСЯ\"\n#нагенерыши"
-views = 3
+prev_body = "#animal\n#rat\n\"ПРОХОДИ, ПРИСАЖИВАЙСЯ\"\n#нагенерыши"
+views = 5
 ids = [2303]
 
 [[extra.related]]

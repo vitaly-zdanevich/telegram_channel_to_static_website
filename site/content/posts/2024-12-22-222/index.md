@@ -8,7 +8,6 @@ days = ["2024-12-22"]
 tags = ["youtube"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/222?comment=0'>Reply on Telegram</a></p></section>"
 id = 222
 day = "2024-12-22"
 tg_url = "https://t.me/vitaly_zdanevich_chan/222"
@@ -51,5 +50,3 @@ date = "2026-04-24"
 {{ tag(t="youtube") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-222-5424929739849720904.jpg") }}
-
-🙏 1

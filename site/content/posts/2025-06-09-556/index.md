@@ -4,10 +4,9 @@ date = 2025-06-09T18:14:53+00:00
 
 [taxonomies]
 days = ["2025-06-09"]
-tags = ["video"]
+tags = ["game", "nfs", "remaster", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-639'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/556?comment=639'><time datetime='2025-08-17T22:01:50+00:00'>2025-08-17 22:01 +00:00</time></a></div><div class='comment-body'>#game\n#nfs\n#remaster</div></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/556?comment=0'>Reply on Telegram</a></p></section>"
 id = 556
 day = "2025-06-09"
 tg_url = "https://t.me/vitaly_zdanevich_chan/556"
@@ -20,11 +19,35 @@ prev_body = ""
 views = 31
 forwarded_from = "Незабытые игры"
 forwarded_from_url = "https://t.me/unforget_games/11511"
+forwarded_from_title = "Канал про лучшую веху в игровой индустрии. В котором публикуются: посты, фотографии, скриншоты, видео и заметки об играх в которые мы играли в период с 91 по 2010 год. По всем вопросам @Jay_gatsbys · 11 387 subscribers"
 ids = [556]
+
+[[extra.related]]
+path = "@/posts/2026-01-04-840/index.md"
+label = "#game #gta #remaster #preservation #lost Rosado claimed \"the art…"
+date = "2026-01-04"
+
+[[extra.related]]
+path = "@/posts/2024-10-06-158/index.md"
+label = "Night Watch: Special Edition #game"
+date = "2024-10-06"
+
+[[extra.related]]
+path = "@/posts/2026-10-10-2208/index.md"
+label = "#sounddesign #game By lago, source"
+date = "2026-10-10"
+
+[[extra.related]]
+path = "@/posts/2026-10-08-2186/index.md"
+label = "#game #muonline By monarchsea.mu, source"
+date = "2026-10-08"
+
+[[extra.related]]
+path = "@/posts/2026-02-03-1079/index.md"
+label = "#webdesign #game"
+date = "2026-02-03"
 +++
 
 {{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/556-01.mp4") }}
 
-🔥 1
-
-{{ tag(t="video") }}
+{{ tag(t="game") }} {{ tag(t="nfs") }} {{ tag(t="remaster") }} {{ tag(t="video") }}

@@ -8,11 +8,10 @@ days = ["2026-03-29"]
 tags = ["monument", "belarus", "globustut", "year_2005"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1509?comment=0'>Reply on Telegram</a></p></section>"
 id = 1509
 day = "2026-03-29"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1509"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1509-5350837636987296229.jpg"
+og_image = "01.jpg"
 next_id = 1511
 next_title = ""
 next_body = "#abandone\n#columns\n#святск\n#belarus\n#globustut\n#year2005\nSource"
@@ -55,6 +54,6 @@ date = "2026-03-29"
 
 [Source](https://commons.wikimedia.org/wiki/File:057-097_%D0%9A%D0%BE%D0%BC%D0%BE%D1%82%D0%BE%D0%B2%D0%BE,_%D1%81%D0%BD%D1%8F%D1%82%D0%BE_12_%D0%B8%D1%8E%D0%BD%D1%8F_2005.jpg)
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1509-5350837636987296229.jpg") }}
+{{ img(src="01.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1510-5350837636987296230.jpg") }}
+{{ img(src="02.jpg") }}

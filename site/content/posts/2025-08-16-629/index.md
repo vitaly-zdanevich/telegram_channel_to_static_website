@@ -8,7 +8,6 @@ days = ["2025-08-16"]
 tags = ["game", "heroes", "archiving", "lost"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/629?comment=0'>Reply on Telegram</a></p></section>"
 id = 629
 day = "2025-08-16"
 tg_url = "https://t.me/vitaly_zdanevich_chan/629"
@@ -55,5 +54,3 @@ date = "2024-10-06"
 {{ tag(t="heroes") }}  
 {{ tag(t="archiving") }}  
 {{ tag(t="lost") }}
-
-🤯 1

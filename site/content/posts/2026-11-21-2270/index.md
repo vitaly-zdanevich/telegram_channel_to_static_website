@@ -8,7 +8,6 @@ days = ["2026-11-21"]
 tags = ["preservation", "commons"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2270?comment=0'>Reply on Telegram</a></p></section>"
 id = 2270
 day = "2026-11-21"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2270"
@@ -19,7 +18,7 @@ next_body = "#aftereffect\n#girl\nBy jessechrisss, source"
 prev_id = 2269
 prev_title = ""
 prev_body = "Asked #llm to remove #bloatware and non-uninstallable apps from my cheap Android phone #xiaomi13c, not rooted - done, now it faster.\nNext step - I told him - monitor for one hour - and we found what else to remove and stop background activities.\nThough #adb\nGood."
-views = 7
+views = 8
 ids = [2270]
 
 [[extra.related]]

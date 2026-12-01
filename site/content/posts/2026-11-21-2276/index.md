@@ -8,7 +8,6 @@ days = ["2026-11-21"]
 tags = ["psy", "cat", "fly", "mania", "thailand", "depression", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2276?comment=0'>Reply on Telegram</a></p></section>"
 id = 2276
 day = "2026-11-21"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2276"
@@ -18,7 +17,7 @@ next_body = "#ad\n#dog\n#light\n#butterfly\nBy theenchantedrobe, source"
 prev_id = 2275
 prev_title = ""
 prev_body = "#robot\n#ai\nBy borys.een, source"
-views = 5
+views = 6
 ids = [2276]
 
 [[extra.related]]

@@ -8,7 +8,6 @@ days = ["2025-03-15"]
 tags = ["gentoo", "logo"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/412?comment=0'>Reply on Telegram</a></p></section>"
 id = 412
 day = "2025-03-15"
 tg_url = "https://t.me/vitaly_zdanevich_chan/412"
@@ -54,5 +53,3 @@ date = "2025-11-10"
 [Source](https://www.reddit.com/r/linuxmasterrace/comments/lyeija/gentowo)
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-412-5382363899527033788.jpg") }}
-
-👍 1

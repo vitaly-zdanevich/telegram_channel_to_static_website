@@ -8,11 +8,10 @@ days = ["2026-02-25"]
 tags = ["ai"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1137?comment=0'>Reply on Telegram</a></p></section>"
 id = 1137
 day = "2026-02-25"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1137"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1137-5258160909983618585.jpg"
+og_image = "01.jpg"
 next_id = 1142
 next_title = ""
 next_body = "#monument\n#airplane\n#belarus\n#globustut\nSource"
@@ -38,26 +37,26 @@ label = "Video from 2012 about #ai"
 date = "2025-01-10"
 
 [[extra.related]]
-path = "@/posts/2025-01-01-237/index.md"
-label = "#ai"
-date = "2025-01-01"
-
-[[extra.related]]
 path = "@/posts/2024-08-25-128/index.md"
 label = "suno.com is great - the best service for songs generation. Suppo…"
 date = "2024-08-25"
+
+[[extra.related]]
+path = "@/posts/2026-11-21-2275/index.md"
+label = "#robot #ai By borys.een, source"
+date = "2026-11-21"
 +++
 
 {{ tag(t="ai") }}  
 
 <https://rentahuman.ai/>
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1137-5258160909983618585.jpg") }}
+{{ img(src="01.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1138-5258160909983618582-y-872x257-12502.jpg") }}
+{{ img(src="02.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1139-5258160909983618581.jpg") }}
+{{ img(src="03.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1140-5258160909983618583.jpg") }}
+{{ img(src="04.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1141-5258160909983618584.jpg") }}
+{{ img(src="05.jpg") }}

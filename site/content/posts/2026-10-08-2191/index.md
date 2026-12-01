@@ -5,13 +5,13 @@ description = "mem ussr dance By sdelano.v.cccr, source"
 
 [taxonomies]
 days = ["2026-10-08"]
-tags = ["mem", "ussr", "dance", "video"]
+tags = ["mem", "ussr", "dance"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2191?comment=0'>Reply on Telegram</a></p></section>"
 id = 2191
 day = "2026-10-08"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2191"
+og_image = "01.jpg"
 next_id = 2192
 next_title = ""
 next_body = "#mem\n#pig\n#eye"
@@ -53,6 +53,6 @@ date = "2026-09-15"
 
 By [sdelano.v.cccr](https://www.instagram.com/sdelano.v.cccr/), [source](https://www.instagram.com/p/DeCKWr5Nmwc/)
 
-{{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/2191-01.mp4") }}
+![video](01.jpg)
 
-{{ tag(t="video") }}
+*▶ video — 2:03*

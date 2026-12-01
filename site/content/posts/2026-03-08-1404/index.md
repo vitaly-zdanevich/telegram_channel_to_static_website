@@ -8,7 +8,6 @@ days = ["2026-03-08"]
 tags = ["video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1404?comment=0'>Reply on Telegram</a></p></section>"
 id = 1404
 day = "2026-03-08"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1404"
@@ -21,6 +20,7 @@ prev_body = "Визуализация того, что находится вну
 views = 16
 forwarded_from = "Daniilak — Канал"
 forwarded_from_url = "https://t.me/daniilak/1671"
+forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 9 219 subscribers"
 ids = [1404]
 +++
 
@@ -37,7 +37,5 @@ ids = [1404]
 Пока без хештега...
 
 {{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/1404-01.mp4") }}
-
-🔥 1
 
 {{ tag(t="video") }}

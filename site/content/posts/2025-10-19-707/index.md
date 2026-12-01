@@ -8,7 +8,6 @@ days = ["2025-10-19"]
 tags = ["archivation", "games", "zim"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/707?comment=0'>Reply on Telegram</a></p></section>"
 id = 707
 day = "2025-10-19"
 tg_url = "https://t.me/vitaly_zdanevich_chan/707"
@@ -51,7 +50,7 @@ date = "2025-10-21"
 {{ tag(t="archivation") }}  
 {{ tag(t="games") }}  
 
-Trying to {{ tag(t="zim") }} it [https://github.com/openzim/zimit](<https://github.com/openzim/zimit> "Make a ZIM file from any Web site and surf offline! · 873 stars · Languages: Python 90%, Dockerfile 10% · 555 commits · 53 forks · 80 open issues/PRs · GPL-3.0 · last push 2026-11-30")  
+Trying to {{ tag(t="zim") }} it [https://github.com/openzim/zimit](<https://github.com/openzim/zimit> "Make a ZIM file from any Web site and surf offline! · 874 stars · Languages: Python 91%, Dockerfile 9% · 559 commits · 53 forks · 80 open issues/PRs · GPL-3.0 · last push 2026-12-01")  
 
 [https://gamechronicles.com](https://gamechronicles.com/)
 

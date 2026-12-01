@@ -8,11 +8,10 @@ days = ["2026-05-19"]
 tags = ["mem", "llm", "depleated"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1781?comment=0'>Reply on Telegram</a></p></section>"
 id = 1781
 day = "2026-05-19"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1781"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1781-5215255359222652315.jpg"
+og_image = "01.jpg"
 next_id = 1784
 next_title = ""
 next_body = "My new project built with #llm #codex #gpt-5.5 xhigh: #bot for #telegram - to search and listen to #youtube"
@@ -52,8 +51,8 @@ date = "2026-10-08"
 {{ tag(t="llm") }}  
 {{ tag(t="depleated") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1781-5215255359222652315.jpg") }}
+{{ img(src="01.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1782-5215255359222652314.jpg") }}
+{{ img(src="02.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1783-5215255359222652316.jpg") }}
+{{ img(src="03.jpg") }}

@@ -8,7 +8,6 @@ days = ["2025-04-25"]
 tags = ["sex", "mouse", "horoscope"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/481?comment=0'>Reply on Telegram</a></p></section>"
 id = 481
 day = "2025-04-25"
 tg_url = "https://t.me/vitaly_zdanevich_chan/481"
@@ -39,5 +38,3 @@ date = "2026-07-27"
 From
 
 {{ pinterest(url="https://www.pinterest.com/pin/7036943162752920/") }}
-
-👎 1 · 🤣 1

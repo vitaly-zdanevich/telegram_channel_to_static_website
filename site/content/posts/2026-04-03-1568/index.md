@@ -8,7 +8,6 @@ days = ["2026-04-03"]
 tags = ["ai", "gemini", "prime_world", "game", "wine", "lutris"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1568?comment=0'>Reply on Telegram</a></p></section>"
 id = 1568
 day = "2026-04-03"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1568"

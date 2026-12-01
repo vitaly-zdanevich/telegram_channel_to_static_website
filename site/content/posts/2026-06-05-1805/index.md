@@ -8,7 +8,6 @@ days = ["2026-06-05"]
 tags = ["llm", "gpt"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1805?comment=0'>Reply on Telegram</a></p></section>"
 id = 1805
 day = "2026-06-05"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1805"
@@ -52,5 +51,3 @@ My yet another project: [@wikipedia\_unofficial\_bot](https://t.me/wikipedia_uno
 Built with {{ tag(t="llm") }} {{ tag(t="gpt") }} 5.5 xhigh  
 
 [https://github.com/vitaly-zdanevich/bot_telegram_wikipedia](<https://github.com/vitaly-zdanevich/bot_telegram_wikipedia> "Telegram bot for Wikipedia search on AWS Lambda · 0 stars · Languages: Rust 95%, Shell 3%, HCL 2% · 44 commits · MIT · last push 2026-06-18")
-
-👍 1

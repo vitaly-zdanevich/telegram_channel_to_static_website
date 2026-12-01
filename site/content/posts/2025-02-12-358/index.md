@@ -8,7 +8,6 @@ days = ["2025-02-12"]
 tags = ["ui", "button", "css", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/358?comment=0'>Reply on Telegram</a></p><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/359?comment=0'>Reply on Telegram</a></p></section>"
 id = 358
 day = "2025-02-12"
 tg_url = "https://t.me/vitaly_zdanevich_chan/358"
@@ -19,6 +18,9 @@ prev_id = 357
 prev_title = ""
 prev_body = "#gui\n#cli"
 views = 43
+forwarded_from = "/g/'s Tech Memes"
+forwarded_from_url = "https://t.me/gentoomemes/15873"
+forwarded_from_title = "28 830 subscribers"
 ids = [358, 359]
 
 [[extra.related]]

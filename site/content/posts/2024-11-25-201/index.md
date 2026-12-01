@@ -8,7 +8,6 @@ days = ["2024-11-25"]
 tags = ["wikipedia"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/201?comment=0'>Reply on Telegram</a></p></section>"
 id = 201
 day = "2024-11-25"
 tg_url = "https://t.me/vitaly_zdanevich_chan/201"
@@ -53,5 +52,3 @@ date = "2026-02-11"
 <https://commons.wikimedia.org/wiki/Category:Magna_Carta_(An_Embroidery)>
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-201-5343870641683687785.jpg") }}
-
-👍 1

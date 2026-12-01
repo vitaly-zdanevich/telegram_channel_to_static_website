@@ -5,13 +5,13 @@ description = "fashion street london Source"
 
 [taxonomies]
 days = ["2026-04-21"]
-tags = ["fashion", "street", "london", "video"]
+tags = ["fashion", "street", "london"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1667?comment=0'>Reply on Telegram</a></p></section>"
 id = 1667
 day = "2026-04-21"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1667"
+og_image = "01.jpg"
 next_id = 1668
 next_title = ""
 next_body = "#anime\n#cover\n#game\n#ps3\n#year2014\nAtelier Shallie Alchemists of the Dusk Sea"
@@ -53,6 +53,6 @@ date = "2026-04-21"
 
 [Source](https://www.instagram.com/p/DWW5BiZCBpa/)
 
-{{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/1667-01.mp4") }}
+![video](01.jpg)
 
-{{ tag(t="video") }}
+*▶ video — 1:15*

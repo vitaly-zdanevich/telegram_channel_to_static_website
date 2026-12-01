@@ -8,7 +8,6 @@ days = ["2026-10-08"]
 tags = ["animal", "navy_seal", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2197?comment=0'>Reply on Telegram</a></p></section>"
 id = 2197
 day = "2026-10-08"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2197"
@@ -23,7 +22,7 @@ ids = [2197]
 
 [[extra.related]]
 path = "@/posts/2026-11-28-2301/index.md"
-label = "#animal #rat"
+label = "#animal #rat \"ПРОХОДИ, ПРИСАЖИВАЙСЯ\" #нагенерыши"
 date = "2026-11-28"
 
 [[extra.related]]

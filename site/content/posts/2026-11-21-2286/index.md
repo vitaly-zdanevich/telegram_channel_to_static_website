@@ -8,7 +8,6 @@ days = ["2026-11-21"]
 tags = ["health", "food", "protein", "eggs", "russian", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2286?comment=0'>Reply on Telegram</a></p></section>"
 id = 2286
 day = "2026-11-21"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2286"
@@ -18,7 +17,7 @@ next_body = "#scan\n#book\n#design\n#history\n#christianity\nUploading from nlb.
 prev_id = 2285
 prev_title = ""
 prev_body = "#cosplay\n#satan\n#christian\n#watch\nBy triune.watch.us, source"
-views = 6
+views = 7
 ids = [2286]
 
 [[extra.related]]

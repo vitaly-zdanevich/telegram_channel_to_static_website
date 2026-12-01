@@ -8,11 +8,10 @@ days = ["2026-07-06"]
 tags = ["belarus", "коссово", "photo", "abandone", "castle", "year_2005", "globustut"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2004?comment=0'>Reply on Telegram</a></p></section>"
 id = 2004
 day = "2026-07-06"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2004"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2004-5357386439911479618.jpg"
+og_image = "01.jpg"
 next_id = 2010
 next_title = ""
 next_body = "#belarus\n#ружаны\n#photo\n#abandone\n#castle\n#year2005\n#globustut\nSource"
@@ -58,14 +57,14 @@ date = "2026-03-08"
 
 [Source](https://commons.wikimedia.org/wiki/File:065-462_%D0%9A%D0%BE%D1%81%D1%81%D0%BE%D0%B2%D0%BE,_%D1%81%D0%BD%D1%8F%D1%82%D0%BE_30_%D0%B8%D1%8E%D0%BB%D1%8F_2005.jpg)
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2004-5357386439911479618.jpg") }}
+{{ img(src="01.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2005-5357386439911479619.jpg") }}
+{{ img(src="02.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2006-5357386439911479620.jpg") }}
+{{ img(src="03.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2007-5357386439911479621.jpg") }}
+{{ img(src="04.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2008-5357386439911479622.jpg") }}
+{{ img(src="05.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2009-5357386439911479623.jpg") }}
+{{ img(src="06.jpg") }}

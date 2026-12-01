@@ -8,7 +8,6 @@ days = ["2026-10-15"]
 tags = ["retro", "software", "songbird", "itunes"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2235?comment=0'>Reply on Telegram</a></p></section>"
 id = 2235
 day = "2026-10-15"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2235"
@@ -43,9 +42,9 @@ label = "#retro #cd #vhs"
 date = "2025-07-25"
 
 [[extra.related]]
-path = "@/posts/2026-06-15-1835/index.md"
-label = "#xbox #gameconsole #tech #retro #green From"
-date = "2026-06-15"
+path = "@/posts/2026-02-27-1203/index.md"
+label = "#design #software #gthumb #scan #preservation"
+date = "2026-02-27"
 +++
 
 {{ tag(t="retro") }}  

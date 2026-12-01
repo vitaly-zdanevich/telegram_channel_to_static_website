@@ -8,7 +8,6 @@ days = ["2024-12-11"]
 tags = ["lutris"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/214?comment=0'>Reply on Telegram</a></p></section>"
 id = 214
 day = "2024-12-11"
 tg_url = "https://t.me/vitaly_zdanevich_chan/214"
@@ -38,5 +37,3 @@ date = "2026-04-03"
 +++
 
 My first {{ tag(t="lutris") }} install script <https://lutris.net/games/armies-of-exigo/>
-
-🙏 1

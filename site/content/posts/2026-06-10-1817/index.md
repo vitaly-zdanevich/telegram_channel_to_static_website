@@ -8,7 +8,6 @@ days = ["2026-06-10"]
 tags = ["logo", "progy", "github"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1817?comment=0'>Reply on Telegram</a></p></section>"
 id = 1817
 day = "2026-06-10"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1817"
@@ -55,5 +54,3 @@ date = "2025-03-15"
 [Source](https://www.linkedin.com/posts/alxsuv_claudecode-aiforengineers-softwareengineering-share-7470087035169714176-72AF/)
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1817-5282991447361658515-y-800x802-98912.jpg") }}
-
-👍 1

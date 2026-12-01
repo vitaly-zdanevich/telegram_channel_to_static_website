@@ -8,7 +8,6 @@ days = ["2026-01-23"]
 tags = ["23января2026", "без_оплаты"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/933?comment=0'>Reply on Telegram</a></p></section>"
 id = 933
 day = "2026-01-23"
 tg_url = "https://t.me/vitaly_zdanevich_chan/933"
@@ -22,6 +21,7 @@ prev_body = "I am on #gentoo because it compiles for my CPU (-march=native and o
 views = 15
 forwarded_from = "Анонсы Laboratory Bar & Hookah (Batumi)"
 forwarded_from_url = "https://t.me/it_laboratory_batumi/771"
+forwarded_from_title = "Info : https://t.me/it_laboratory_batumi/471 🍔 Menu: https://menu.qrm.ge/laboratory-bar/1 Events in coctail/hookah bar We have private chat @marstut · 358 subscribers"
 ids = [933]
 
 [[extra.related]]
@@ -78,5 +78,3 @@ date = "2026-02-05"
 **💬** Все вопросы – в личку: [@marstut](https://t.me/marstut)
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-933-5443033220279636241.jpg") }}
-
-🔥 1

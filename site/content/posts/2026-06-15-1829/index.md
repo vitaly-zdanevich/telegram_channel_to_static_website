@@ -8,7 +8,6 @@ days = ["2026-06-15"]
 tags = ["tech", "psp", "final_fantasy"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1829?comment=0'>Reply on Telegram</a></p></section>"
 id = 1829
 day = "2026-06-15"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1829"
@@ -27,14 +26,14 @@ label = "#psp #vita #game"
 date = "2026-07-26"
 
 [[extra.related]]
-path = "@/posts/2026-06-15-1835/index.md"
-label = "#xbox #gameconsole #tech #retro #green From"
-date = "2026-06-15"
-
-[[extra.related]]
 path = "@/posts/2025-06-01-545/index.md"
 label = "Vector TD: map BEGINNER: SWITCH BACK. Tower defense, playing PSP…"
 date = "2025-06-01"
+
+[[extra.related]]
+path = "@/posts/2026-06-15-1835/index.md"
+label = "#xbox #gameconsole #tech #retro #green From"
+date = "2026-06-15"
 +++
 
 {{ tag(t="tech") }}  

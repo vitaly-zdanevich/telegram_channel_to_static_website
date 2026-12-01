@@ -8,11 +8,10 @@ days = ["2026-04-06"]
 tags = ["typography", "scans", "russian_empire", "kiev", "18th_century"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1580?comment=0'>Reply on Telegram</a></p></section>"
 id = 1580
 day = "2026-04-06"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1580"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1580-5375463111151784980.jpg"
+og_image = "01.jpg"
 next_id = 1590
 next_title = ""
 next_body = "#typography\n#scans\n#russianempire\n#kiev\n#18thcentury"
@@ -56,22 +55,22 @@ date = "2026-04-20"
 
 [https://commons.wikimedia.org/wiki/File:ІР\_НБУВ\_-\_Київська\_духовна\_академія\_1740-1741\_IMG\_5122\_1740.JPG](https://commons.wikimedia.org/wiki/File:%D0%86%D0%A0_%D0%9D%D0%91%D0%A3%D0%92_-_%D0%9A%D0%B8%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B4%D1%83%D1%85%D0%BE%D0%B2%D0%BD%D0%B0_%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%96%D1%8F_1740-1741_IMG_5122_1740.JPG)
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1580-5375463111151784980.jpg") }}
+{{ img(src="01.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1581-5375463111151784981.jpg") }}
+{{ img(src="02.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1582-5375463111151784983.jpg") }}
+{{ img(src="03.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1583-5375463111151784985.jpg") }}
+{{ img(src="04.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1584-5375463111151784982.jpg") }}
+{{ img(src="05.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1585-5375463111151784984.jpg") }}
+{{ img(src="06.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1586-5375463111151784986.jpg") }}
+{{ img(src="07.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1587-5375463111151784987.jpg") }}
+{{ img(src="08.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1588-5375463111151784988.jpg") }}
+{{ img(src="09.jpg") }}
 
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1589-5375463111151784989.jpg") }}
+{{ img(src="10.jpg") }}

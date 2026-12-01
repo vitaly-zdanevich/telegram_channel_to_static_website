@@ -8,7 +8,6 @@ days = ["2026-10-18"]
 tags = ["mem", "design", "night", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>Comments (0)</h2><ol class='discussion-comments'></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2240?comment=0'>Reply on Telegram</a></p></section>"
 id = 2240
 day = "2026-10-18"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2240"
@@ -54,7 +53,5 @@ date = "2026-08-04"
 By [aerodynamicmeme](https://www.instagram.com/aerodynamicmeme/), [source](https://www.instagram.com/p/Dej0PU1Ntbi/)
 
 {{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/2240-01.mp4") }}
-
-😁 1
 
 {{ tag(t="video") }}
