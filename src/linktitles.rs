@@ -1,21 +1,32 @@
-//! Hover tooltips for links. For a Wikipedia / MediaWiki article, a Fandom or
-//! miraheze wiki page, a YouTube video, or a GitHub repository, fetch a short
-//! description or useful metadata at build time and attach it as the link's
-//! `title=` (via a CommonMark link title), so hovering the link shows an intro
-//! without leaving the page. Static — the rendered `title` attribute needs no
-//! JavaScript and survives the offline pass.
+//! Hover tooltips for links and reposted channels. For a Wikipedia / MediaWiki
+//! article, a Fandom or miraheze wiki page, a YouTube video, a GitHub
+//! repository, or a forwarded Telegram channel, fetch a short description or
+//! useful metadata at build time and attach it as the link's `title=` (via a
+//! CommonMark link title or post front matter), so hovering the link shows an
+//! intro without leaving the page. Static — the rendered `title` attribute
+//! needs no JavaScript and survives the offline pass.
 
 use crate::model::Post;
 use futures::StreamExt;
+use once_cell::sync::Lazy;
 use percent_encoding::{percent_decode_str, utf8_percent_encode, NON_ALPHANUMERIC};
+use scraper::node::Node;
+use scraper::{ElementRef, Html, Selector};
 use serde_json::Value as J;
 use std::collections::HashMap;
 
-/// Resolve tooltips for every eligible link across `posts` and splice them into
-/// each post's body. Ordinary links are fetched once per distinct URL, bounded
-/// by `concurrency`. GitHub links are deduplicated by repository and fetched
-/// serially to avoid the API's secondary rate limit.
+static S_TG_TITLE: Lazy<Selector> = Lazy::new(|| Selector::parse(".tgme_page_title").unwrap());
+static S_TG_DESC: Lazy<Selector> = Lazy::new(|| Selector::parse(".tgme_page_description").unwrap());
+static S_TG_EXTRA: Lazy<Selector> = Lazy::new(|| Selector::parse(".tgme_page_extra").unwrap());
+
+/// Resolve tooltips for every eligible link and forwarded Telegram channel
+/// across `posts`. Ordinary links and forwarded channels are fetched once per
+/// distinct URL/username, bounded by `concurrency`. GitHub links are
+/// deduplicated by repository and fetched serially to avoid the API's secondary
+/// rate limit.
 pub async fn enrich(client: &reqwest::Client, posts: &mut [Post], concurrency: usize) {
+    enrich_forwarded_channels(client, posts, concurrency, "https://t.me").await;
+
     let mut urls: Vec<String> = Vec::new();
     let mut github_repos: Vec<(GitHubRepo, Vec<String>)> = Vec::new();
     for p in posts.iter() {
@@ -74,6 +85,178 @@ pub async fn enrich(client: &reqwest::Client, posts: &mut [Post], concurrency: u
             if let Some(t) = titles.get(l) {
                 add_title(&mut p.body_md, l, t);
             }
+        }
+    }
+}
+
+/// Fetch channel description and subscriber count once per unique forwarded
+/// Telegram channel and attach the formatted tooltip to each matching repost.
+async fn enrich_forwarded_channels(
+    client: &reqwest::Client,
+    posts: &mut [Post],
+    concurrency: usize,
+    origin: &str,
+) {
+    let mut usernames: Vec<String> = Vec::new();
+    for p in posts.iter() {
+        let Some(fwd) = p.forwarded_from.as_ref() else {
+            continue;
+        };
+        if fwd.title.is_some() {
+            continue;
+        }
+        if let Some(username) = fwd.url.as_deref().and_then(telegram_channel_username) {
+            if !usernames.contains(&username) {
+                usernames.push(username);
+            }
+        }
+    }
+    if usernames.is_empty() {
+        return;
+    }
+    let titles: HashMap<String, String> =
+        futures::stream::iter(usernames.into_iter().map(|u| async move {
+            let t = fetch_telegram_channel_title(client, origin, &u).await;
+            (u, t)
+        }))
+        .buffer_unordered(concurrency.max(1))
+        .collect::<Vec<_>>()
+        .await
+        .into_iter()
+        .filter_map(|(u, t)| t.map(|t| (u, t)))
+        .collect();
+
+    for p in posts.iter_mut() {
+        let Some(fwd) = p.forwarded_from.as_mut() else {
+            continue;
+        };
+        if fwd.title.is_some() {
+            continue;
+        }
+        if let Some(username) = fwd.url.as_deref().and_then(telegram_channel_username) {
+            if let Some(title) = titles.get(&username) {
+                fwd.title = Some(title.clone());
+            }
+        }
+    }
+}
+
+/// Public Telegram channel/chat username from a `t.me/<username>[/<id>]` or
+/// `t.me/s/<username>[/<id>]` URL, lowercased for deduplication.
+fn telegram_channel_username(url: &str) -> Option<String> {
+    let u = url::Url::parse(url).ok()?;
+    if !matches!(u.scheme(), "http" | "https") {
+        return None;
+    }
+    let host = u.host_str()?;
+    if !host.eq_ignore_ascii_case("t.me")
+        && !host.eq_ignore_ascii_case("telegram.me")
+        && !host.eq_ignore_ascii_case("telegram.dog")
+    {
+        return None;
+    }
+    let mut segments = u.path_segments()?.filter(|s| !s.is_empty());
+    let mut seg = segments.next()?;
+    if seg.eq_ignore_ascii_case("s") {
+        seg = segments.next()?;
+    }
+    let username = seg.trim().to_ascii_lowercase();
+    const NON_CHANNEL_ROUTES: &[&str] = &[
+        "addemoji",
+        "addlist",
+        "addstickers",
+        "addtheme",
+        "bg",
+        "boost",
+        "c",
+        "giftcode",
+        "invoice",
+        "iv",
+        "joinchat",
+        "login",
+        "nft",
+        "proxy",
+        "s",
+        "setlanguage",
+        "share",
+        "socks",
+    ];
+    if username.len() < 3
+        || NON_CHANNEL_ROUTES.contains(&username.as_str())
+        || !username
+            .chars()
+            .all(|c| c.is_ascii_alphanumeric() || c == '_')
+        || !username.chars().any(|c| c.is_ascii_alphabetic())
+    {
+        return None;
+    }
+    Some(username)
+}
+
+async fn fetch_telegram_channel_title(
+    client: &reqwest::Client,
+    origin: &str,
+    username: &str,
+) -> Option<String> {
+    let url = format!("{}/{username}", origin.trim_end_matches('/'));
+    let html = client
+        .get(&url)
+        .send()
+        .await
+        .and_then(|r| r.error_for_status())
+        .ok()?
+        .text()
+        .await
+        .ok()?;
+    parse_telegram_channel_title(&html)
+}
+
+/// Extract "<description> · <subscribers>" from a public `t.me/<username>` page.
+/// Pages without `.tgme_page_title` (nonexistent/deleted usernames) return `None`
+/// so Telegram's generic "If you have Telegram..." fallback is never used.
+fn parse_telegram_channel_title(html: &str) -> Option<String> {
+    let doc = Html::parse_document(html);
+    doc.select(&S_TG_TITLE).next()?;
+
+    let mut parts: Vec<String> = Vec::new();
+    if let Some(desc_el) = doc.select(&S_TG_DESC).next() {
+        let mut raw = String::new();
+        collect_text_with_breaks(desc_el, &mut raw);
+        let desc = raw.split_whitespace().collect::<Vec<_>>().join(" ");
+        if !desc.is_empty() {
+            parts.push(truncate(&desc, 240));
+        }
+    }
+    if let Some(extra_el) = doc.select(&S_TG_EXTRA).next() {
+        let extra = extra_el
+            .text()
+            .collect::<String>()
+            .split_whitespace()
+            .collect::<Vec<_>>()
+            .join(" ");
+        // Strip transient online counters on group pages ("1 234 members, 56 online").
+        let primary = extra.split(',').next().unwrap_or("").trim();
+        let lower = primary.to_ascii_lowercase();
+        if primary.chars().any(|c| c.is_ascii_digit())
+            && (lower.contains("subscriber") || lower.contains("member"))
+        {
+            parts.push(primary.to_owned());
+        }
+    }
+    (!parts.is_empty()).then(|| parts.join(" · "))
+}
+
+fn collect_text_with_breaks(el: ElementRef, out: &mut String) {
+    for child in el.children() {
+        match child.value() {
+            Node::Text(t) => out.push_str(t),
+            Node::Element(e) if e.name() == "br" => out.push(' '),
+            Node::Element(_) => {
+                if let Some(child_el) = ElementRef::wrap(child) {
+                    collect_text_with_breaks(child_el, out);
+                }
+            }
+            _ => {}
         }
     }
 }
@@ -849,6 +1032,146 @@ mod tests {
         assert_eq!(
             inline,
             format!("see [here](<{url}> \"He said \\\"hi\\\"\") ok")
+        );
+    }
+
+    #[test]
+    fn detects_public_telegram_channel_usernames() {
+        assert_eq!(
+            telegram_channel_username("https://t.me/NeuroFurry/1112").as_deref(),
+            Some("neurofurry")
+        );
+        assert_eq!(
+            telegram_channel_username("https://t.me/s/durov/534").as_deref(),
+            Some("durov")
+        );
+        assert_eq!(
+            telegram_channel_username("https://telegram.me/telegram").as_deref(),
+            Some("telegram")
+        );
+        assert_eq!(telegram_channel_username("https://t.me/c/1234567/42"), None);
+        assert_eq!(
+            telegram_channel_username("https://t.me/+invitehash123"),
+            None
+        );
+        assert_eq!(telegram_channel_username("https://t.me/joinchat/abc"), None);
+        assert_eq!(telegram_channel_username("https://example.com/durov"), None);
+    }
+
+    #[test]
+    fn parses_telegram_channel_description_and_subscribers() {
+        let channel = r#"
+            <div class="tgme_page_title"><span dir="auto">Pavel Durov</span></div>
+            <div class="tgme_page_extra">9 830 161 subscribers</div>
+            <div class="tgme_page_description">Founder of Telegram.<br/><br/>Half-part troll.</div>
+        "#;
+        assert_eq!(
+            parse_telegram_channel_title(channel).as_deref(),
+            Some("Founder of Telegram. Half-part troll. · 9 830 161 subscribers")
+        );
+
+        // Group with online suffix strips transient online count.
+        let group = r#"
+            <div class="tgme_page_title"><span dir="auto">Rust Chat</span></div>
+            <div class="tgme_page_extra">1 234 members, 56 online</div>
+        "#;
+        assert_eq!(
+            parse_telegram_channel_title(group).as_deref(),
+            Some("1 234 members")
+        );
+
+        // Bot/personal profile omits "@handle" from extra, keeping only description.
+        let bot = r#"
+            <div class="tgme_page_title"><span dir="auto">BotFather</span></div>
+            <div class="tgme_page_extra">@BotFather</div>
+            <div class="tgme_page_description">Manage your bots.</div>
+        "#;
+        assert_eq!(
+            parse_telegram_channel_title(bot).as_deref(),
+            Some("Manage your bots.")
+        );
+
+        // Missing title (nonexistent handle) ignores Telegram's generic fallback description.
+        let missing = r#"
+            <div class="tgme_page_description">If you have <strong>Telegram</strong>, you can contact @nope right away.</div>
+        "#;
+        assert_eq!(parse_telegram_channel_title(missing), None);
+
+        // Very long descriptions are truncated without losing subscriber counts.
+        let long_desc = "a".repeat(320);
+        let long_html = format!(
+            r#"<div class="tgme_page_title">Ch</div>
+               <div class="tgme_page_extra">190 subscribers</div>
+               <div class="tgme_page_description">{long_desc}</div>"#
+        );
+        let parsed = parse_telegram_channel_title(&long_html).expect("long tooltip");
+        assert!(parsed.ends_with("… · 190 subscribers"), "{parsed:?}");
+    }
+
+    #[tokio::test]
+    async fn enriches_forwarded_channels_once_per_unique_username() {
+        let server = MockServer::start().await;
+        Mock::given(method("GET"))
+            .and(path("/neurofurry"))
+            .respond_with(ResponseTemplate::new(200).set_body_string(
+                r#"
+                <div class="tgme_page_title"><span dir="auto">нейрофуррятина</span></div>
+                <div class="tgme_page_extra">190 subscribers</div>
+                <div class="tgme_page_description">Нейроарт<br/>и мемы.</div>
+                "#,
+            ))
+            .expect(1)
+            .mount(&server)
+            .await;
+
+        let html = r#"
+            <div class="tgme_widget_message_wrap">
+              <div class="tgme_widget_message js-widget_message" data-post="c/1">
+                <a class="tgme_widget_message_forwarded_from_name" href="https://t.me/neurofurry/10">нейрофуррятина</a>
+                <div class="tgme_widget_message_text">one</div>
+                <div class="tgme_widget_message_date"><time datetime="2026-11-28T22:00:00+00:00"></time></div>
+              </div>
+            </div>
+            <div class="tgme_widget_message_wrap">
+              <div class="tgme_widget_message js-widget_message" data-post="c/2">
+                <a class="tgme_widget_message_forwarded_from_name" href="https://t.me/NeuroFurry/20">нейрофуррятина</a>
+                <div class="tgme_widget_message_text">two</div>
+                <div class="tgme_widget_message_date"><time datetime="2026-11-28T22:05:00+00:00"></time></div>
+              </div>
+            </div>
+            <div class="tgme_widget_message_wrap">
+              <div class="tgme_widget_message js-widget_message" data-post="c/3">
+                <span class="tgme_widget_message_forwarded_from_name">Private Source</span>
+                <div class="tgme_widget_message_text">three</div>
+                <div class="tgme_widget_message_date"><time datetime="2026-11-28T22:10:00+00:00"></time></div>
+              </div>
+            </div>
+        "#;
+        let (msgs, _) = crate::parse::parse_page(html, "c").unwrap();
+        let mut posts = crate::group::group(msgs, 1);
+        enrich_forwarded_channels(&reqwest::Client::new(), &mut posts, 4, &server.uri()).await;
+
+        let expected = Some("Нейроарт и мемы. · 190 subscribers");
+        assert_eq!(
+            posts[0]
+                .forwarded_from
+                .as_ref()
+                .and_then(|f| f.title.as_deref()),
+            expected
+        );
+        assert_eq!(
+            posts[1]
+                .forwarded_from
+                .as_ref()
+                .and_then(|f| f.title.as_deref()),
+            expected
+        );
+        assert_eq!(
+            posts[2]
+                .forwarded_from
+                .as_ref()
+                .and_then(|f| f.title.as_deref()),
+            None
         );
     }
 }

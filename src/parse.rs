@@ -138,6 +138,7 @@ fn parse_message(wrap: ElementRef, channel: &str) -> Option<RawMessage> {
     let forwarded_from = wrap.select(&S_FWD).next().map(|e| Forward {
         name: collapse_ws(&e.text().collect::<String>()),
         url: e.value().attr("href").map(|h| h.to_string()),
+        title: None,
     });
 
     let reply = wrap.select(&S_REPLY).next().and_then(|a| {

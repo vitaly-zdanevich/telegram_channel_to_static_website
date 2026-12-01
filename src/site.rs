@@ -1790,7 +1790,7 @@ const INDEX_HTML: &str = r#"{% extends "base.html" %}
       <p class="meta post-meta">
         <a class="day" href="{{ get_url(path='/day/' ~ page.extra.day ~ '/') | safe }}"><time datetime="{{ page.date }}" title="{{ page.date | date(format='%A %H:%M', locale=config.extra.date_locale) }}">{{ page.date | date(format=config.extra.date_format, locale=config.extra.date_locale) }}</time></a>
         {% if page.extra.views %}· 👁 {{ page.extra.views }}{% endif %}
-        {% if page.extra.forwarded_from %}· {{ config.extra.i18n.forwarded_from }} {% if page.extra.forwarded_from_url %}<a href="{{ page.extra.forwarded_from_url }}">{{ page.extra.forwarded_from }}</a>{% else %}{{ page.extra.forwarded_from }}{% endif %}{% endif %}
+        {% if page.extra.forwarded_from %}· {{ config.extra.i18n.forwarded_from }} {% if page.extra.forwarded_from_url %}<a href="{{ page.extra.forwarded_from_url }}"{% if page.extra.forwarded_from_title %} title="{{ page.extra.forwarded_from_title }}"{% endif %}>{{ page.extra.forwarded_from }}</a>{% elif page.extra.forwarded_from_title %}<span title="{{ page.extra.forwarded_from_title }}">{{ page.extra.forwarded_from }}</span>{% else %}{{ page.extra.forwarded_from }}{% endif %}{% endif %}
         {% if not page.title %}· <a class="pid" href="{{ page.permalink | safe }}">{{ page.extra.id }}</a>{% endif %}
       </p>
       <div class="content">{{ page.content | safe }}</div>
@@ -1837,7 +1837,7 @@ const PAGE_HTML: &str = r#"{% extends "base.html" %}
     {% if page.date %}<p class="meta post-meta">
       <a class="day" href="{{ get_url(path='/day/' ~ page.extra.day ~ '/') | safe }}"><time datetime="{{ page.date }}" title="{{ page.date | date(format='%A %H:%M', locale=config.extra.date_locale) }}">{{ page.date | date(format=config.extra.date_format, locale=config.extra.date_locale) }}</time></a>
       {% if page.extra.views %}· 👁 {{ page.extra.views }} {{ config.extra.i18n.views }}{% endif %}
-      {% if page.extra.forwarded_from %}· {{ config.extra.i18n.forwarded_from }} {% if page.extra.forwarded_from_url %}<a href="{{ page.extra.forwarded_from_url }}">{{ page.extra.forwarded_from }}</a>{% else %}{{ page.extra.forwarded_from }}{% endif %}{% endif %}
+      {% if page.extra.forwarded_from %}· {{ config.extra.i18n.forwarded_from }} {% if page.extra.forwarded_from_url %}<a href="{{ page.extra.forwarded_from_url }}"{% if page.extra.forwarded_from_title %} title="{{ page.extra.forwarded_from_title }}"{% endif %}>{{ page.extra.forwarded_from }}</a>{% elif page.extra.forwarded_from_title %}<span title="{{ page.extra.forwarded_from_title }}">{{ page.extra.forwarded_from }}</span>{% else %}{{ page.extra.forwarded_from }}{% endif %}{% endif %}
     </p>{% endif %}
     <div class="content">{{ page.content | safe }}</div>
     {% if config.extra.tags_footer and page.taxonomies.tags %}

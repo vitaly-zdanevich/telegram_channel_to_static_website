@@ -20,6 +20,9 @@ pub struct Forward {
     pub name: String,
     /// Link to the original source (kept as a normal `<a>` in output).
     pub url: Option<String>,
+    /// Hover tooltip (`title=`) for the forwarded channel name: channel
+    /// description and subscriber count fetched at build time.
+    pub title: Option<String>,
 }
 
 /// The message a post replies to (from the `t.me/s/` reply preview).

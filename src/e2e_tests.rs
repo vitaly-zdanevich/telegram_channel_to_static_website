@@ -862,6 +862,11 @@ fn zola_build_produces_expected_html() {
     );
     posts[0].body_md.push_str("\n\n");
     posts[0].body_md.push_str(&quote.md);
+    posts[1].forwarded_from = Some(crate::model::Forward {
+        name: "Pavel Durov".into(),
+        url: Some("https://t.me/durov/534".into()),
+        title: Some("Founder of Telegram · 9 830 161 subscribers".into()),
+    });
     // Auto-tag posts with a playable video #video (mirrors main::run) so the
     // {{ tag(t="video") }} their body emits resolves against the taxonomy.
     for p in &mut posts {
@@ -1033,6 +1038,21 @@ fn zola_build_produces_expected_html() {
             .collect::<String>(),
         "sync.WaitGroup"
     );
+    // Repost channel attribution carries its description + subscriber count in title=.
+    for (label, html) in [("home", &home), ("post 2", &related_post_page)] {
+        let doc = scraper::Html::parse_document(html);
+        let fwd_sel =
+            scraper::Selector::parse(".post-meta a[href='https://t.me/durov/534']").unwrap();
+        let link = doc
+            .select(&fwd_sel)
+            .next()
+            .unwrap_or_else(|| panic!("{label}: forwarded channel link missing"));
+        assert_eq!(
+            link.value().attr("title"),
+            Some("Founder of Telegram · 9 830 161 subscribers"),
+            "{label}: forwarded channel title mismatch"
+        );
+    }
     // The icon-only Telegram link retains its destination and localized name
     // for hover and assistive technology; the SVG itself is decorative.
     let telegram = document

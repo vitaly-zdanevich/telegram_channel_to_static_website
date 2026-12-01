@@ -80,7 +80,9 @@ Written in Rust: a single static binary, easy to run locally or in CI.
   timestamp so clicking its tags shows the reposted content.
 - **Forward attribution** — a public “forwarded from” source links to the exact
   original message (the optional MTProto backend recovers links omitted by the
-  public web preview); hidden/private sources remain plain text.
+  public web preview) and carries the source channel's description and
+  subscriber count in its `title` hover tooltip; hidden/private sources remain
+  plain text.
 - **Self-navigating** — a link to another message in the *same* channel becomes a
   relative link to that post in the blog; links to other channels stay external.
 - **Post keyboard shortcuts** — on full-post listings (the homepage, full tag
@@ -144,8 +146,29 @@ cargo build --release
 # binary at target/release/tg2zola
 ```
 
+### Gentoo and other systems using Portage
+
+Ebuilds are available in [`vitaly-zdanevich-overlay`](https://github.com/vitaly-zdanevich/gentoo-overlay) for both building from source ([`www-apps/tg2zola`](https://github.com/vitaly-zdanevich/gentoo-overlay/tree/main/www-apps/tg2zola), with optional `USE="mtproto"`) and installing the prebuilt static musl binary ([`www-apps/tg2zola-bin`](https://github.com/vitaly-zdanevich/gentoo-overlay/tree/main/www-apps/tg2zola-bin)):
+
+```sh
+# Enable the overlay (once):
+eselect repository enable vitaly-zdanevich-overlay
+emaint sync -r vitaly-zdanevich-overlay
+
+# Install from source (add USE="mtproto" for the optional MTProto backend):
+emerge --ask www-apps/tg2zola
+
+# Or install the prebuilt static binary (amd64 / arm64, default features):
+emerge --ask www-apps/tg2zola-bin
+```
+
+Both packages also install OpenRC and systemd daily regeneration services configured via `/etc/tg2zola/tg2zola.conf`:
+
+- **OpenRC:** `rc-update add tg2zola default && rc-service tg2zola start`
+- **systemd:** `systemctl enable --now tg2zola.timer`
+
 You also need the [`zola`](https://www.getzola.org/documentation/getting-started/installation/)
-binary to turn the generated content into HTML.
+binary (for example `www-apps/zola` from `::guru` on Portage) to turn the generated content into HTML.
 
 ## Usage
 
@@ -370,7 +393,7 @@ These are *variables*, not secrets — all of it is public.
 | `ABOUTME_BOTH_IMAGES` | `--aboutme-both-images` | off | `true` shows **both** the Telegram channel avatar and the about.me photo. By default, when an about.me photo is present the channel avatar is dropped to avoid two portraits |
 | `WIKIDATA` | `--wikidata Q…` | off | a Wikidata item id (e.g. `Q42`) → renders a **statements table** for it on the About page (properties and item values link back to wikidata.org). Independently, any `wikidata.org/wiki/Q…` link **in a post** gets its own table appended. Fetched at build time from the public API — no key |
 | `WIKIDATA_SPOILER` | `--wikidata-spoiler` | off | `true` collapses each **in-post** Wikidata table behind a no-JS 🔎 click-to-expand `<details>`. The About-page table stays expanded |
-| `LINK_TITLES` | `--no-link-titles` | on | attach a hover **tooltip** (`title=`) to links: **Wikipedia / MediaWiki** (e.g. miraheze, fandom) get the article intro, **Wikimedia Commons** files get author + date, **YouTube** gets the video title, **Habr** user pages get their stats, and **GitHub repositories** get description, stars, languages, default-branch commits, forks, open issues/PRs, license, archive state and last push. Fetched at build time; public GitHub repos need no key, while CI uses its built-in token for a higher rate limit. `false` disables |
+| `LINK_TITLES` | `--no-link-titles` | on | attach a hover **tooltip** (`title=`) to links and reposted channels: **Wikipedia / MediaWiki** (e.g. miraheze, fandom) get the article intro, **Wikimedia Commons** files get author + date, **YouTube** gets the video title, **Habr** user pages get their stats, **GitHub repositories** get description, stars, languages, default-branch commits, forks, open issues/PRs, license, archive state and last push, and **forwarded Telegram channels** get their description and subscriber count. Fetched at build time; public GitHub repos need no key, while CI uses its built-in token for a higher rate limit. `false` disables |
 | `PAGESPEED` | `--no-pagespeed` | on | `false` skips fetching Google Lighthouse (mobile) scores for the deployed site. When on, the four category scores are shown on the About page and written as shields.io badge endpoints (`lighthouse-*.json`) for the README. Needs a live `base_url`; measures the previous deploy |
 | `PAGESPEED_API_KEY` (secret) | — | — | Optional [PageSpeed Insights API key](https://developers.google.com/speed/docs/insights/v5/get-started) to raise the rate limit (one call/day works without it) |
 | `PWA` | `--no-pwa` | on | installable **PWA** — a web app manifest (`display: standalone`, so the site can be installed and hides the address bar) plus a service worker that caches pages/media as you browse. On by default; needs JavaScript, built-in templates only |

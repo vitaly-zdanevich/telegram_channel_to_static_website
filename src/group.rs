@@ -359,6 +359,7 @@ mod tests {
         m.forwarded_from = Some(crate::model::Forward {
             name: source.into(),
             url: url.map(String::from),
+            title: None,
         });
         m
     }
@@ -521,6 +522,7 @@ mod tests {
         fwd_lead.forwarded_from = Some(crate::model::Forward {
             name: "Other".into(),
             url: None,
+            title: None,
         });
         assert_eq!(group(vec![fwd_lead, fwd.clone()], 1).len(), 2);
 

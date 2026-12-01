@@ -1159,6 +1159,11 @@ fn front_matter(
                     fm.push_str(&format!("forwarded_from_url = {}\n", toml_str(u)));
                 }
             }
+            if let Some(t) = &f.title {
+                if !t.trim().is_empty() {
+                    fm.push_str(&format!("forwarded_from_title = {}\n", toml_str(t)));
+                }
+            }
         }
     }
     let ids: Vec<String> = post.ids.iter().map(|i| i.to_string()).collect();
@@ -1695,6 +1700,7 @@ mod tests {
         p.forwarded_from = Some(Forward {
             name: "Pavel Durov".into(),
             url: Some("https://t.me/durov/534".into()),
+            title: Some("Founder of Telegram · 9 830 161 subscribers".into()),
         });
         let out = render_post(
             &p,
@@ -1720,6 +1726,9 @@ mod tests {
         assert!(out
             .index_md
             .contains("forwarded_from_url = \"https://t.me/durov/534\""));
+        assert!(out
+            .index_md
+            .contains("forwarded_from_title = \"Founder of Telegram · 9 830 161 subscribers\""));
     }
 
     #[test]
