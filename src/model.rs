@@ -183,6 +183,9 @@ pub struct Post {
     pub poll: Option<Poll>,
     pub body_md: String,
     pub tags: Vec<String>,
+    /// Tags promoted from channel/admin discussion comments (also included in
+    /// `tags`), rendered as clickable `#tag` links in the post body.
+    pub comment_tags: Vec<String>,
     pub media: Vec<Media>,
     pub views: Option<u64>,
     /// True if any constituent message was edited (forces media re-download).

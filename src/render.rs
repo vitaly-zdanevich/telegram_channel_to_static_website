@@ -977,14 +977,31 @@ pub fn render_post(
         body.push_str(&format!("{line}\n\n"));
     }
 
-    // Auto #video tag in the body for posts with a playable video, unless the
-    // author already wrote it (matches the taxonomy tag added in main).
+    // Clickable `#tag` links for tags promoted from channel/admin comments and
+    // auto `#video` tags for playable videos, unless already present in the body
+    // (matches the taxonomy tags added in main).
+    let mut appended_tags: Vec<String> = post
+        .comment_tags
+        .iter()
+        .filter(|t| !body.contains(&format!("tag(t=\"{t}\")")))
+        .cloned()
+        .collect();
     let has_video = post
         .media
         .iter()
         .any(|m| matches!(m, Media::Video { .. } | Media::LocalVideo { .. }));
-    if has_video && !body.contains("tag(t=\"video\")") {
-        body.push_str("{{ tag(t=\"video\") }}\n\n");
+    if has_video
+        && !body.contains("tag(t=\"video\")")
+        && !appended_tags.iter().any(|t| t == "video")
+    {
+        appended_tags.push("video".into());
+    }
+    if !appended_tags.is_empty() {
+        let line: Vec<String> = appended_tags
+            .iter()
+            .map(|t| format!("{{{{ tag(t=\"{t}\") }}}}"))
+            .collect();
+        body.push_str(&format!("{}\n\n", line.join(" ")));
     }
 
     // Genius lyrics widget — only when the post carries no lyrics of its own (no
@@ -1622,6 +1639,7 @@ mod tests {
             poll: None,
             body_md: body.into(),
             tags: vec![],
+            comment_tags: vec![],
             media: vec![],
             views: None,
             edited: false,
@@ -1647,6 +1665,36 @@ mod tests {
             pinterest_live: false,
             genius_song_id: None,
         }
+    }
+
+    #[test]
+    fn promoted_comment_tags_render_as_clickable_links_and_taxonomy_tags() {
+        let mut p = post_with_body("Forwarded post {{ tag(t=\"existing\") }}");
+        p.tags = vec!["existing".into(), "game".into(), "warcraft3".into()];
+        p.comment_tags = vec!["existing".into(), "game".into(), "warcraft3".into()];
+        let ui = crate::i18n::ui("en");
+        let opts = RenderOpts {
+            ui: &ui,
+            title_max: 200,
+            derive_titles: false,
+            strip_title: false,
+            keep_media: false,
+            spotify: false,
+            instagram: false,
+            pinterest: false,
+            pinterest_keep_image: false,
+            video_releases: None,
+            carousel: false,
+        };
+        let rewriter = LinkRewriter::new("c", std::slice::from_ref(&p));
+        let rendered = render_post(&p, &rewriter, false, None, None, &opts);
+        assert!(rendered
+            .index_md
+            .contains(r#"tags = ["existing", "game", "warcraft3"]"#));
+        assert!(rendered
+            .index_md
+            .contains(r#"{{ tag(t="game") }} {{ tag(t="warcraft3") }}"#));
+        assert_eq!(rendered.index_md.matches(r#"tag(t="existing")"#).count(), 1);
     }
 
     #[test]

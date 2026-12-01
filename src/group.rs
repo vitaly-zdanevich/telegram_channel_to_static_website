@@ -176,6 +176,7 @@ fn to_post(m: RawMessage) -> Post {
         poll: m.poll,
         body_md: m.body_md,
         tags: m.tags,
+        comment_tags: Vec::new(),
         media: m.media,
         views: m.views,
         edited: m.edited,

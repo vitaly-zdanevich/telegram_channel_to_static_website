@@ -241,6 +241,7 @@ mod tests {
             poll: None,
             body_md: "body".into(),
             tags: vec![],
+            comment_tags: vec![],
             media,
             views: None,
             edited: false,

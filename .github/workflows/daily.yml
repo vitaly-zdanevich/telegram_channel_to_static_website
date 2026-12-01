@@ -244,8 +244,9 @@ env:
   # this repository *variable* to "false" to hide them.
   REACTIONS: ${{ vars.REACTIONS }}
 
-  # Archive and display public post discussion text by default. The generator
-  # reads this switch directly; "false" disables fetching and cached rendering.
+  # Archive and display public post discussion comments on post pages and
+  # full-post views by default, promoting channel/admin comment hashtags to
+  # post tags. "false" disables fetching, tag promotion, and display.
   DISCUSSIONS: ${{ vars.DISCUSSIONS }}
 
   # If the channel description links to an about.me profile, its bio + social

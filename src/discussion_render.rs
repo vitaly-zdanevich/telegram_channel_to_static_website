@@ -1,22 +1,46 @@
-//! Safe, single-post-only HTML for cached Telegram discussion snapshots.
+//! Safe HTML for cached Telegram discussion snapshots, rendered on individual
+//! post pages and full-post views (home feed, full tag views, and day views).
 
-use crate::discussions::Discussion;
-use crate::discussions::{escape_html as esc, safe_link};
+use crate::discussions::{escape_html as esc, safe_link, visible_comments, Discussion};
 use crate::i18n::Ui;
 use crate::render::RenderedPost;
 use scraper::{ElementRef, Html, Node};
 
 /// Attach a discussion snapshot to a generated post's extra front matter.
-pub fn attach(rendered: &mut RenderedPost, channel: &str, threads: &[Discussion], ui: &Ui) {
-    if threads.is_empty() {
+///
+/// Tags-only comments authored by the channel or linked discussion-group admin
+/// are omitted once their hashtags are promoted to post tags. If no visible
+/// comments remain, the post front matter is left unchanged.
+pub fn attach(
+    rendered: &mut RenderedPost,
+    post_primary_id: u64,
+    channel: &str,
+    threads: &[Discussion],
+    ui: &Ui,
+) {
+    let visible_threads: Vec<(&Discussion, Vec<&crate::discussions::Comment>)> = threads
+        .iter()
+        .filter_map(|thread| {
+            let visible = visible_comments(thread);
+            (!visible.is_empty()).then_some((thread, visible))
+        })
+        .collect();
+    if visible_threads.is_empty() {
         return;
     }
-    let count: usize = threads.iter().map(|thread| thread.comments.len()).sum();
-    let mut html = format!("<section class='discussions' aria-labelledby='comments-heading'><h2 id='comments-heading'>{} ({count})</h2>", esc(ui.comments));
-    for thread in threads {
+    let count: usize = visible_threads
+        .iter()
+        .map(|(_, comments)| comments.len())
+        .sum();
+    let heading_id = format!("comments-heading-{post_primary_id}");
+    let mut html = format!(
+        "<section class='discussions' aria-labelledby='{heading_id}'><h2 id='{heading_id}'>{} ({count})</h2>",
+        esc(ui.comments)
+    );
+    for (thread, comments) in visible_threads {
         let base = format!("https://t.me/{}/{}", esc(channel), thread.post_id);
         html.push_str("<ol class='discussion-comments'>");
-        for comment in &thread.comments {
+        for comment in &comments {
             let id = format!("comment-{}-{}", thread.peer_id, comment.id);
             let link = format!("{base}?comment={}", comment.id);
             let date = chrono::DateTime::parse_from_rfc3339(&comment.date)
@@ -24,7 +48,7 @@ pub fn attach(rendered: &mut RenderedPost, channel: &str, threads: &[Discussion]
                 .unwrap_or_else(|_| comment.date.clone());
             html.push_str(&format!("<li id='{id}'><div class='comment-meta'><span class='comment-author'>{}</span> · <a href='{link}'><time datetime='{}'>{}</time></a></div>", esc(&comment.author), esc(&comment.date), esc(&date)));
             if let Some(parent) = comment.reply_to.filter(|parent| *parent != thread.root_id) {
-                let href = if thread.comments.iter().any(|comment| comment.id == parent) {
+                let href = if comments.iter().any(|visible| visible.id == parent) {
                     format!("#comment-{}-{parent}", thread.peer_id)
                 } else {
                     format!("{base}?comment={parent}")
@@ -160,6 +184,7 @@ mod tests {
                             .into(),
                     reply_to: None,
                     has_media: false,
+                    by_channel: Some(false),
                 },
                 Comment {
                     id: 12,
@@ -168,6 +193,7 @@ mod tests {
                     body_html: "Reply".into(),
                     reply_to: Some(11),
                     has_media: true,
+                    by_channel: Some(false),
                 },
             ],
         }
@@ -196,11 +222,19 @@ mod tests {
     #[test]
     fn attaches_comments_as_extra_without_changing_the_body() {
         let mut post = rendered();
-        attach(&mut post, "testchan", &[thread()], &crate::i18n::ui("en"));
+        attach(
+            &mut post,
+            1,
+            "testchan",
+            &[thread()],
+            &crate::i18n::ui("en"),
+        );
         let html = extra_html(&post);
         let document = Html::parse_fragment(&html);
         let comments = Selector::parse(".discussion-comments > li").unwrap();
         assert_eq!(document.select(&comments).count(), 2);
+        assert!(html.contains("id='comments-heading-1'"));
+        assert!(html.contains("aria-labelledby='comments-heading-1'"));
         assert!(html.contains("href='#comment-77-11'"));
         assert!(html.contains("https://t.me/testchan/1?comment=12"));
         assert!(html.contains("2026-12-31T12:34:00+00:00"));
@@ -219,11 +253,113 @@ mod tests {
     }
 
     #[test]
-    fn no_snapshot_leaves_post_unchanged() {
+    fn no_snapshot_or_empty_thread_leaves_post_unchanged() {
         let mut post = rendered();
         let original = post.index_md.clone();
-        attach(&mut post, "testchan", &[], &crate::i18n::ui("en"));
+        attach(&mut post, 1, "testchan", &[], &crate::i18n::ui("en"));
         assert_eq!(post.index_md, original);
+
+        let empty_thread = Discussion {
+            peer_id: 77,
+            root_id: 10,
+            post_id: 1,
+            comments: vec![],
+        };
+        attach(
+            &mut post,
+            1,
+            "testchan",
+            &[empty_thread],
+            &crate::i18n::ui("en"),
+        );
+        assert_eq!(post.index_md, original);
+    }
+
+    #[test]
+    fn hides_tags_only_owner_comments_and_preserves_other_comments() {
+        let mut post = rendered();
+        let original = post.index_md.clone();
+        let tags_only_thread = Discussion {
+            peer_id: 77,
+            root_id: 10,
+            post_id: 1,
+            comments: vec![Comment {
+                id: 11,
+                author: "Channel Chat".into(),
+                date: "2026-12-31T12:34:00+00:00".into(),
+                body_html: "#game<br>#nfs".into(),
+                reply_to: None,
+                has_media: false,
+                by_channel: Some(true),
+            }],
+        };
+        // When the only comment is a hidden tags-only owner comment, omit section completely.
+        attach(
+            &mut post,
+            1,
+            "testchan",
+            &[tags_only_thread],
+            &crate::i18n::ui("en"),
+        );
+        assert_eq!(post.index_md, original);
+
+        // Mixed thread: hide owner tags-only comment (11), keep reply (12) falling back
+        // to Telegram URL, and keep non-owner tags-only comment (13) + owner prose+tags (14).
+        let mixed = Discussion {
+            peer_id: 77,
+            root_id: 10,
+            post_id: 1,
+            comments: vec![
+                Comment {
+                    id: 11,
+                    author: "Channel Chat".into(),
+                    date: "2026-12-31T12:34:00+00:00".into(),
+                    body_html: "#game #nfs".into(),
+                    reply_to: None,
+                    has_media: false,
+                    by_channel: Some(true),
+                },
+                Comment {
+                    id: 12,
+                    author: "Bob".into(),
+                    date: "2026-12-31T12:35:00+00:00".into(),
+                    body_html: "Reply to hidden tags comment".into(),
+                    reply_to: Some(11),
+                    has_media: false,
+                    by_channel: Some(false),
+                },
+                Comment {
+                    id: 13,
+                    author: "Reader".into(),
+                    date: "2026-12-31T12:36:00+00:00".into(),
+                    body_html: "#reader_tag".into(),
+                    reply_to: None,
+                    has_media: false,
+                    by_channel: Some(false),
+                },
+                Comment {
+                    id: 14,
+                    author: "Channel Chat".into(),
+                    date: "2026-12-31T12:37:00+00:00".into(),
+                    body_html: "Note #music".into(),
+                    reply_to: None,
+                    has_media: false,
+                    by_channel: Some(true),
+                },
+            ],
+        };
+        attach(&mut post, 1, "testchan", &[mixed], &crate::i18n::ui("en"));
+        let html = extra_html(&post);
+        let document = Html::parse_fragment(&html);
+        let items: Vec<_> = document
+            .select(&Selector::parse(".discussion-comments > li").unwrap())
+            .collect();
+        assert_eq!(items.len(), 3);
+        assert!(html.contains("Comments (3)"));
+        assert!(!html.contains("comment-77-11"));
+        assert!(html.contains("href='https://t.me/testchan/1?comment=11'"));
+        assert!(html.contains("#reader_tag"));
+        assert!(html.contains("Note #music"));
     }
 
     /// DEL is forbidden literally in TOML, even though Telegram text can carry
@@ -233,7 +369,7 @@ mod tests {
         let mut thread = thread();
         thread.comments[0].body_html = "control:\u{7f}".into();
         let mut post = rendered();
-        attach(&mut post, "testchan", &[thread], &crate::i18n::ui("en"));
+        attach(&mut post, 1, "testchan", &[thread], &crate::i18n::ui("en"));
         assert!(extra_html(&post).contains("control:\u{7f}"));
     }
 
@@ -251,7 +387,7 @@ mod tests {
             "{{ video(src=\"evil\") }} {% if true %}literal{% endif %}\n+++\n[extra]\n"
         ).into();
         let mut post = rendered();
-        attach(&mut post, "testchan", &[thread], &crate::i18n::ui("en"));
+        attach(&mut post, 1, "testchan", &[thread], &crate::i18n::ui("en"));
         let html = extra_html(&post);
         let document = Html::parse_fragment(&html);
         assert!(document

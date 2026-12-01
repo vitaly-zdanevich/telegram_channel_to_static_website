@@ -1797,6 +1797,7 @@ const INDEX_HTML: &str = r#"{% extends "base.html" %}
       {% if config.extra.tags_footer and page.taxonomies.tags %}
         <p class="tags">{% for t in page.taxonomies.tags %}<a href="{{ get_taxonomy_url(kind='tags', name=t) }}">#{{ t }}</a> {% endfor %}</p>
       {% endif %}
+      {% if page.extra.discussions_html %}{{ page.extra.discussions_html | safe }}{% endif %}
     </article>
   {% endfor %}
   <nav class="pager">
@@ -1858,7 +1859,7 @@ const PAGE_HTML: &str = r#"{% extends "base.html" %}
 	</p>
 	{% endif %}
   </article>
-  {# Discussion snapshots belong only to this post page, not feeds or listings. #}
+  {# Discussion snapshots render on post pages and full-post views, never in feeds or title-only listings. #}
   {% if page.extra.discussions_html %}{{ page.extra.discussions_html | safe }}{% endif %}
   {% if page.extra.related %}
   <nav class="related">
@@ -1931,6 +1932,7 @@ const TAG_FULL_HTML: &str = r#"{% extends "base.html" %}
       {% if p.title %}<h2 class="post-title"><a href="{{ p.permalink | safe }}">{{ p.title }}</a></h2>{% endif %}
       <p class="meta post-meta"><a class="day" href="{{ get_url(path='/day/' ~ p.extra.day ~ '/') | safe }}"><time datetime="{{ p.date }}" title="{{ p.date | date(format='%A %H:%M', locale=config.extra.date_locale) }}">{{ p.date | date(format=config.extra.date_format, locale=config.extra.date_locale) }}</time></a>{% if p.extra.views %} · 👁 {{ p.extra.views }}{% endif %}{% if not p.title %} · <a class="pid" href="{{ p.permalink | safe }}">{{ p.extra.id }}</a>{% endif %}</p>
       <div class="content">{{ p.content | safe }}</div>
+      {% if p.extra.discussions_html %}{{ p.extra.discussions_html | safe }}{% endif %}
     </article>
   {% endfor %}
   {% endif %}{% endfor %}
@@ -1950,6 +1952,7 @@ const DAY_FULL_HTML: &str = r#"{% extends "base.html" %}
       {% if p.title %}<h2 class="post-title"><a href="{{ p.permalink | safe }}">{{ p.title }}</a></h2>{% endif %}
       <p class="meta post-meta"><a class="day" href="{{ get_url(path='/day/' ~ p.extra.day ~ '/') | safe }}"><time datetime="{{ p.date }}" title="{{ p.date | date(format='%A %H:%M', locale=config.extra.date_locale) }}">{{ p.date | date(format=config.extra.date_format, locale=config.extra.date_locale) }}</time></a>{% if p.extra.views %} · 👁 {{ p.extra.views }}{% endif %}{% if not p.title %} · <a class="pid" href="{{ p.permalink | safe }}">{{ p.extra.id }}</a>{% endif %}</p>
       <div class="content">{{ p.content | safe }}</div>
+      {% if p.extra.discussions_html %}{{ p.extra.discussions_html | safe }}{% endif %}
     </article>
   {% endfor %}
   {% endif %}{% endfor %}
@@ -2284,6 +2287,7 @@ __POST_HEADER_LINE__
 /* Readable archived discussions, without constraining long names, URLs or code
    to a fixed width. Native details elements keep spoilers keyboard-accessible. */
 .discussions { margin: 2rem 0; border-top: 1px solid var(--border); }
+.post .discussions { margin: 1.5rem 0 0; }
 .discussions h2 { font-size: 1.1rem; }
 .discussion-comments { list-style: none; padding: 0; }
 .discussion-comments > li { margin: 1rem 0; min-width: 0; overflow-wrap: anywhere; }

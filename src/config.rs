@@ -119,7 +119,8 @@ pub struct FileConfig {
     pub liveness: Option<bool>,
     /// Show per-emoji reaction counts (MTProto backend only). Default on.
     pub reactions: Option<bool>,
-    /// Archive public channel-post discussion text via MTProto (default on).
+    /// Archive and render public channel-post discussions, promoting channel-owner
+    /// comment hashtags to post tags (default on).
     pub discussions: Option<bool>,
     /// Enrich the About page from an about.me link in the channel description. Default on.
     pub about_me: Option<bool>,

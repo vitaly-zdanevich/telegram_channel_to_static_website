@@ -96,12 +96,16 @@ Written in Rust: a single static binary, easy to run locally or in CI.
 - **Threaded replies** — when a post replies to an earlier message, it's shown as
   a quoted **↩ backlink** to that post (an internal link when it's in the archive,
   otherwise the `t.me` link).
-- **Archived discussions** — individual post pages show their public Telegram
-  comment threads with formatted text, authors, dates and reply links. Enabled
-  by default; the first fetch requires the [MTProto backend](#optional-mtproto-backend).
-  Later builds can reuse the last complete snapshot without Telegram access.
-  Comment attachments are linked, not downloaded. See
-  [Archived discussions](#archived-discussions) for controls and retention limits.
+- **Archived discussions** — post pages and full-post views (home feed,
+  `/tags/<tag>/full/`, `/day/<date>/`) show public Telegram comment threads with
+  formatted text, authors, dates and reply links. Enabled by default; fetched
+  automatically via Telegram's public discussion web embed without credentials
+  (or via the [MTProto backend](#optional-mtproto-backend) when configured).
+  Hashtags in comments authored by the channel or linked discussion-group admin
+  are promoted to post tags (and shown as clickable `#tag` links in the post),
+  while tags-only owner comments are hidden. Comment attachments are linked, not
+  downloaded. Disable with `DISCUSSIONS=false` / `--no-discussions` /
+  `discussions = false`. See [Archived discussions](#archived-discussions).
 - **Polls** — rendered as static result bars (question, options with vote shares,
   and voter count) — no JavaScript.
 - **Engagement** — exports per-post **view counts**. (Reactions/likes aren't
@@ -387,7 +391,7 @@ These are *variables*, not secrets — all of it is public.
 | `PINTEREST_SAVE` | `--pinterest-save` | off | `true` adds a Pinterest **"Save" hover button** to the site's own images so visitors can pin them to their boards (opt-in; needs JavaScript, loads pinit.js) |
 | `LIVENESS` | `--no-liveness` | on | `false` skips the liveness checks (YouTube / Apple Podcasts / Yandex / Instagram / Spotify / Pinterest). Otherwise a removed item keeps its local media, or shows the plain link, instead of a dead/broken embed |
 | `REACTIONS` | `--no-reactions` | on | show per-emoji reaction counts (👍 42 · ❤️ 10). Paid "stars" reactions show ⭐; custom emojis show their standard-emoji fallback. **Requires the [MTProto backend](#optional-mtproto-backend)** — `t.me/s/` never exposes reactions. `false` hides them |
-| `DISCUSSIONS` | `--no-discussions` | on | archive public post-linked comment threads and show them on individual post pages. Initial fetching needs the [MTProto backend](#optional-mtproto-backend); existing `site/.discussions.json` snapshots remain usable without it. `false` disables fetching and display; the TOML equivalent is `discussions = false`. Comment attachments are linked, not downloaded |
+| `DISCUSSIONS` | `--no-discussions` | on | archive public post-linked comment threads and show them on post pages and full-post views (home feed, `/tags/<tag>/full/`, `/day/<date>/`), promoting channel/admin comment hashtags to post tags and hiding tags-only owner comments. Works out of the box via Telegram's public discussion web embed (or uses [MTProto](#optional-mtproto-backend) when configured); cached `site/.discussions.json` snapshots also work offline. `false` disables fetching, tag promotion, and display; the TOML equivalent is `discussions = false`. Comment attachments are linked, not downloaded |
 | `ABOUT_ME` | `--no-about-me` | on | if the channel description links to an [about.me](https://about.me) profile, pull its photo, social links and a contact button onto the About page (about.me blocks iframing, so the contact is a link). Telegram links are skipped (the channel is already linked at the top). `false` disables it |
 | `ABOUTME_BIO` | `--aboutme-bio` | off | `true` also copies the about.me **bio text** onto the About page. Off by default so a generic "hire me" blurb isn't mirrored |
 | `ABOUTME_BOTH_IMAGES` | `--aboutme-both-images` | off | `true` shows **both** the Telegram channel avatar and the about.me photo. By default, when an about.me photo is present the channel avatar is dropped to avoid two portraits |
@@ -568,39 +572,53 @@ run keeps it alive indefinitely.
 
 ### Archived discussions
 
-Discussions are **enabled by default**, independently of the optional MTProto
-backend. Fetching them initially requires a build with `--features mtproto`
-and the API credentials/session described above; enabling discussions alone
-does not log in or create credentials. Without working MTProto access, a run
-can still render the last successful `site/.discussions.json` snapshot. With
-neither credentials nor a saved snapshot, there are no comments to show.
+Discussions are **enabled by default** and work without any Telegram credentials.
+When the optional [MTProto backend](#optional-mtproto-backend) is configured,
+discussion snapshots are fetched over MTProto (using batched metadata checks to
+skip zero-comment posts quickly). Otherwise, `tg2zola` fetches public comment
+threads directly from Telegram's public discussion web embed
+(`https://t.me/<channel>/<id>?embed=1&discussion=1`) and paginates older
+comments automatically. Cached `site/.discussions.json` snapshots also remain
+usable offline.
 
 Telegram stores a channel post's comments in a linked discussion thread (see
 the [discussion-group API](https://core.telegram.org/api/discussion) and
 [`messages.getReplies`](https://core.telegram.org/method/messages.getReplies)).
 Only publicly accessible threads linked from channel posts are fetched, not
 unrelated group conversations. The tool never joins a group to gain access.
-Individual post pages show formatted comment text, available author information,
-publication dates and reply links. Media attachments are represented by links
-back to Telegram; their files are not archived by this feature.
+Individual post pages and full-post views (home feed, `/tags/<tag>/full/`, and
+`/day/<date>/`) show formatted comment text, available author information,
+publication dates and reply links (RSS feeds and title-only listings omit
+comments). Media attachments are represented by links back to Telegram; their
+files are not archived by this feature.
+
+Hashtags written in comments authored by the broadcast channel or its linked
+discussion-group admin (anonymous group admin or posting as the channel/group)
+are automatically promoted to post tags — included in Zola's `tags` taxonomy,
+clickable `#tag` links in the post body, `/tags/`, `/calendar/`, related posts,
+and exports. Owner comments whose body consists solely of hashtags (with no
+prose, links, quotes, spoilers, or media) are hidden from the visible comments
+list once their tags are promoted. Third-party reader hashtags are never
+promoted.
 
 Each completely fetched post discussion replaces its prior cached snapshot,
 reflecting edits and deletions in the current site. A failed or incomplete
 fetch keeps the last complete snapshot instead of replacing it with a partial
-thread. Synchronization is bounded to 180 seconds per run, 30 seconds per post,
-and 100 discussion-bearing posts. A saved cursor rotates through older posts
-across builds; large archives can need several builds to capture new comments
+thread. Synchronization is bounded to 180 seconds per run and 100 fetched
+posts, prioritizing newly published posts ahead of rotating through older posts
+across builds; large archives can need several builds to capture older comments
 or reflect edits and deletions. This work is independent of image-backfill limits.
-An API flood wait or request timeout stops further MTProto requests for that run;
-completed snapshots and existing confirmed Release originals remain usable.
+A rate limit, flood wait, or request timeout stops further discussion requests
+for that run while keeping completed snapshots intact.
 Earlier snapshots survive in the `blog` branch only after a successful archive
 commit; see [history-retention limits](#the-blog-branch-archive--cache).
 
 To opt out, set the repository variable/environment variable
 `DISCUSSIONS=false`, pass `--no-discussions`, or set `discussions = false` in
 `tg2zola.toml`. The CLI opt-out wins over the environment; a nonempty recognized
-environment value wins over TOML. This disables fetching and displaying discussions; it does not
-erase comments already recorded in Git history.
+environment value wins over TOML. This disables fetching, comment-tag promotion,
+and displaying discussions; it does not erase comments already recorded in Git
+history.
 
 ## Limitations
 

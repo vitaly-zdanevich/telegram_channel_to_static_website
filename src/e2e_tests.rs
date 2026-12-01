@@ -51,7 +51,8 @@ fn zola_ready() -> bool {
 }
 
 /// Untrusted discussion content must remain inert through TOML, Tera, and the
-/// real HTML-minifying build, while preserving Telegram formatting and replies.
+/// real HTML-minifying build, while preserving Telegram formatting, replies,
+/// and channel-owner hashtag promotion.
 fn mock_discussion() -> crate::discussions::Discussion {
     use crate::discussions::{Comment, Discussion};
 
@@ -78,6 +79,7 @@ fn mock_discussion() -> crate::discussions::Discussion {
                 .into(),
                 reply_to: Some(10),
                 has_media: false,
+                by_channel: Some(false),
             },
             Comment {
                 id: 12,
@@ -86,21 +88,56 @@ fn mock_discussion() -> crate::discussions::Discussion {
                 body_html: "Reply with an attachment".into(),
                 reply_to: Some(11),
                 has_media: true,
+                by_channel: Some(false),
             },
             Comment {
                 id: 13,
                 author: "Bob".into(),
                 date: "2026-10-12T12:36:00+00:00".into(),
-                body_html: "Reply to an unavailable comment".into(),
+                body_html: "Reply to an unavailable comment #reader_ignored".into(),
                 reply_to: Some(9),
                 has_media: false,
+                by_channel: Some(false),
+            },
+            // Tags-only channel-owner comment: promoted to post tags + clickable
+            // link in post body, and hidden from the visible comments list.
+            Comment {
+                id: 14,
+                author: "Test Channel Chat".into(),
+                date: "2026-10-12T12:37:00+00:00".into(),
+                body_html: "#comment_promoted".into(),
+                reply_to: Some(10),
+                has_media: false,
+                by_channel: Some(true),
             },
         ],
     }
 }
 
-/// Discussion snapshots render only on their own post, never in aggregate
-/// pages, feeds, or the public snapshot file, including project-base builds.
+/// Owner tags-only comment on post 3: promotes `#owner_only_tag` and hides the
+/// lone comment so no empty `Comments (0)` section renders on post 3.
+fn mock_owner_tags_only_discussion() -> crate::discussions::Discussion {
+    use crate::discussions::{Comment, Discussion};
+
+    Discussion {
+        peer_id: 77,
+        root_id: 30,
+        post_id: 3,
+        comments: vec![Comment {
+            id: 31,
+            author: "Test Channel Chat".into(),
+            date: "2026-10-12T12:38:00+00:00".into(),
+            body_html: "#owner_only_tag".into(),
+            reply_to: Some(30),
+            has_media: false,
+            by_channel: Some(true),
+        }],
+    }
+}
+
+/// Discussion snapshots render on their own post page and full-post views
+/// (home feed, full tag views, and day views), never in title-only listings,
+/// RSS feeds, or the public snapshot file, including project-base builds.
 fn assert_discussions(public: &std::path::Path) {
     let html = fs::read_to_string(public.join("posts/1/index.html")).unwrap();
     let document = scraper::Html::parse_document(&html);
@@ -122,6 +159,36 @@ fn assert_discussions(public: &std::path::Path) {
         .select(&select(".discussion-comments > li"))
         .collect();
     assert_eq!(comments.len(), 3);
+    assert!(
+        !html.contains("comment-77-14"),
+        "tags-only owner comment should be hidden"
+    );
+    // Promoted tag appears as clickable link in post 1; reader hashtag does not.
+    assert!(
+        document
+            .select(&select("article .content a.tag"))
+            .any(|a| a.text().collect::<String>() == "#comment_promoted"),
+        "promoted owner comment tag missing in post 1 body"
+    );
+    assert!(
+        !public.join("tags/reader-ignored/index.html").exists(),
+        "non-owner comment tag must not create a taxonomy page"
+    );
+    assert!(
+        public.join("tags/comment-promoted/index.html").exists(),
+        "promoted owner comment tag taxonomy page missing"
+    );
+    // Post 3's sole comment was tags-only -> promoted to post tags, no discussions section.
+    let post3_html = fs::read_to_string(public.join("posts/3/index.html")).unwrap();
+    let post3_doc = scraper::Html::parse_document(&post3_html);
+    assert!(post3_doc
+        .select(&select("section.discussions"))
+        .next()
+        .is_none());
+    assert!(post3_doc
+        .select(&select("article .content a.tag"))
+        .any(|a| a.text().collect::<String>() == "#owner_only_tag"));
+    assert!(public.join("tags/owner-only-tag/index.html").exists());
     assert_eq!(comments[0].value().attr("id"), Some("comment-77-11"));
     assert_eq!(
         comments[0]
@@ -238,10 +305,41 @@ fn assert_discussions(public: &std::path::Path) {
         .select(&select("a"))
         .any(|link| link.text().collect::<String>() == "unsafe link"));
 
+    // Full-post views containing post 1 must render its visible discussion comments.
+    let expected_discussion_pages: BTreeSet<PathBuf> = [
+        public.join("posts/1/index.html"),
+        public.join("page/2/index.html"),
+        public.join("day/2023-11-15/index.html"),
+        public.join("tags/greeting/full/index.html"),
+        public.join("tags/photography/full/index.html"),
+        public.join("tags/александровщина/full/index.html"),
+        public.join("tags/comment-promoted/full/index.html"),
+    ]
+    .into_iter()
+    .collect();
+    for page in &expected_discussion_pages {
+        let html = fs::read_to_string(page)
+            .unwrap_or_else(|e| panic!("missing full-post view {}: {e}", page.display()));
+        let document = scraper::Html::parse_document(&html);
+        assert!(
+            document
+                .select(&select("section.discussions"))
+                .next()
+                .is_some(),
+            "discussion missing on full-post view {}",
+            page.display()
+        );
+        assert!(
+            html.contains("Formatted discussion"),
+            "comment body missing on full-post view {}",
+            page.display()
+        );
+    }
+
     let mut pages = Vec::new();
     collect_html(public, &mut pages);
     for page in pages {
-        if page == public.join("posts/1/index.html") {
+        if expected_discussion_pages.contains(&page) {
             continue;
         }
         let html = fs::read_to_string(&page).unwrap();
@@ -315,12 +413,22 @@ fn assert_tag_post_tags(public: &std::path::Path, base: &str) {
         ("greeting", "greeting"),
         ("photography", "photography"),
         ("александровщина", "aleksandrovshchina"),
+        ("comment_promoted", "comment-promoted"),
+        ("owner_only_tag", "owner-only-tag"),
         ("video", "video"),
     ];
     let posts: [(u64, &[&str]); 4] = [
-        (1, &["greeting", "photography", "александровщина"]),
+        (
+            1,
+            &[
+                "greeting",
+                "photography",
+                "александровщина",
+                "comment_promoted",
+            ],
+        ),
         (2, &["greeting", "video"]),
-        (3, &["video"]),
+        (3, &["owner_only_tag", "video"]),
         (4, &["video"]),
     ];
     for (current_tag, slug) in tags {
@@ -760,6 +868,7 @@ fn post(
         poll: None,
         body_md: body.into(),
         tags: tags.iter().map(|t| t.to_string()).collect(),
+        comment_tags: vec![],
         media,
         views: Some(42),
         edited: false,
@@ -868,6 +977,20 @@ fn zola_build_produces_expected_html() {
         url: Some("https://t.me/durov/534".into()),
         title: Some("Founder of Telegram · 9 830 161 subscribers".into()),
     });
+    // Exercise the persisted snapshot boundary, owner comment-tag promotion,
+    // and full-post discussion rendering; the backup stays outside public/.
+    let mut discussions = crate::discussions::Archive::empty(&s.channel);
+    discussions.posts.insert(1, vec![mock_discussion()]);
+    discussions
+        .posts
+        .insert(3, vec![mock_owner_tags_only_discussion()]);
+    discussions
+        .save(&s.site)
+        .expect("save discussion snapshots");
+    let discussions =
+        crate::discussions::Archive::load(&s.site, &s.channel).expect("load discussion snapshots");
+    crate::discussions::promote_owner_tags(&mut posts, &discussions);
+
     // Auto-tag posts with a playable video #video (mirrors main::run) so the
     // {{ tag(t="video") }} their body emits resolves against the taxonomy.
     for p in &mut posts {
@@ -918,10 +1041,10 @@ fn zola_build_produces_expected_html() {
         &s.language,
     );
     site::scaffold(&s, None, &tag_counts, &[], &days, &page_tag_titles).expect("scaffold");
-    let mut rendered: Vec<RenderedPost> = posts
+    let rendered: Vec<RenderedPost> = posts
         .iter()
         .map(|p| {
-            render::render_post(
+            let mut rendered = render::render_post(
                 p,
                 &rewriter,
                 false,
@@ -941,24 +1064,19 @@ fn zola_build_produces_expected_html() {
                     video_releases: None,
                     carousel: false,
                 },
-            )
+            );
+            if let Some(threads) = discussions.posts.get(&p.primary_id) {
+                crate::discussion_render::attach(
+                    &mut rendered,
+                    p.primary_id,
+                    &s.channel,
+                    threads,
+                    &ui,
+                );
+            }
+            rendered
         })
         .collect();
-    // Exercise the persisted snapshot boundary as well as single-post HTML;
-    // the backup stays outside Zola's published static directory.
-    let mut discussions = crate::discussions::Archive::empty(&s.channel);
-    discussions.posts.insert(1, vec![mock_discussion()]);
-    discussions
-        .save(&s.site)
-        .expect("save discussion snapshots");
-    let discussions =
-        crate::discussions::Archive::load(&s.site, &s.channel).expect("load discussion snapshots");
-    crate::discussion_render::attach(
-        &mut rendered[0],
-        &s.channel,
-        discussions.posts.get(&1).unwrap(),
-        &ui,
-    );
     site::write_site(&s, &rendered).expect("write_site");
 
     // The real static-site build.
@@ -1129,13 +1247,15 @@ fn zola_build_produces_expected_html() {
     // multiline, with a blank line separating dates from tags.
     assert!(
         home.contains(
-            "title=\"15 November 2023 - 16 November 2023\n\n#greeting — 2\n#photography — 1\n#video — 1\n#александровщина — 1\""
+            "title=\"15 November 2023 - 16 November 2023\n\n#greeting — 2\n#comment_promoted — 1\n#photography — 1\n#video — 1\n#александровщина — 1\""
         ),
         "Older page tooltip dates or tags are missing or unsorted: {home}"
     );
     let older_page = read("page/2/index.html");
     assert!(
-        older_page.contains("title=\"17 November 2023 - 18 November 2023\n\n#video — 2\""),
+        older_page.contains(
+            "title=\"17 November 2023 - 18 November 2023\n\n#video — 2\n#owner_only_tag — 1\""
+        ),
         "Newer page tooltip dates or tags are missing: {older_page}"
     );
 

@@ -34,6 +34,7 @@ mod scrape;
 mod singlefile;
 mod site;
 mod sqlite;
+mod web_discussions;
 mod wikidata;
 
 #[cfg(test)]
@@ -325,8 +326,8 @@ struct GenerateArgs {
     #[arg(long)]
     no_reactions: bool,
 
-    /// Don't fetch or render public channel-post discussions (default on;
-    /// requires MTProto credentials for new snapshots).
+    /// Don't fetch or render public channel-post discussions, or promote
+    /// channel-owner comment hashtags to post tags (default on).
     #[arg(long)]
     no_discussions: bool,
 
@@ -898,14 +899,6 @@ async fn run(mut s: Settings, init_site: bool) -> Result<()> {
         }
     }
 
-    // Related posts (opt-in): rank each post's neighbours by shared-tag overlap.
-    if s.related {
-        let related = render::compute_related(&posts, 5);
-        for (p, r) in posts.iter_mut().zip(related) {
-            p.related = r;
-        }
-    }
-
     // Check YouTube links for liveness so a *removed* video keeps its local
     // media instead of being replaced by a dead embed (before the MTProto
     // audio-skip + render, which both consult it).
@@ -933,15 +926,50 @@ async fn run(mut s: Settings, init_site: bool) -> Result<()> {
     // web preview omits. Runs before the empty-post filter so an audio-only post
     // survives. No-op without the feature or credentials.
     #[cfg(feature = "mtproto")]
-    let mtproto_used = mtproto::maybe_enrich(&mut posts, &s).await;
+    let (mtproto_used, mtproto_discussions_synced) = {
+        let outcome = mtproto::maybe_enrich(&mut posts, &s).await;
+        (outcome.used, outcome.discussions_synced)
+    };
     #[cfg(not(feature = "mtproto"))]
-    let mtproto_used = false;
+    let (mtproto_used, mtproto_discussions_synced) = (false, false);
 
     // Drop posts with nothing worth showing (e.g. a lone non-downloadable file).
     let before = posts.len();
     posts.retain(|p| !render::is_empty_post(p));
     if before != posts.len() {
         info!("skipped {} empty post(s)", before - posts.len());
+    }
+
+    // Public discussion snapshots: when MTProto didn't sync discussions, fetch
+    // them via Telegram's public discussion web embed (`?embed=1&discussion=1`).
+    // Disabled discussions neither fetch, load, promote tags, nor render text.
+    let discussions = if s.discussions {
+        if !mtproto_discussions_synced {
+            if let Err(error) = web_discussions::sync(&client, &posts, &s).await {
+                tracing::warn!("discussions (web): sync skipped: {error:#}");
+            }
+        }
+        discussions::Archive::load(&s.site, &s.channel).unwrap_or_else(|error| {
+            tracing::warn!("discussion snapshot unavailable: {error:#}");
+            discussions::Archive::empty(&s.channel)
+        })
+    } else {
+        discussions::Archive::empty(&s.channel)
+    };
+
+    // Promote hashtags authored by the channel / discussion-group admin in
+    // comments into post tags before related-post ranking, tag counts,
+    // calendar metadata, scaffolding, and post rendering.
+    if s.discussions {
+        discussions::promote_owner_tags(&mut posts, &discussions);
+    }
+
+    // Related posts (opt-in): rank each post's neighbours by shared-tag overlap.
+    if s.related {
+        let related = render::compute_related(&posts, 5);
+        for (p, r) in posts.iter_mut().zip(related) {
+            p.related = r;
+        }
     }
 
     // Build-time hover tooltips for supported knowledge/media links and GitHub
@@ -1123,17 +1151,6 @@ async fn run(mut s: Settings, init_site: bool) -> Result<()> {
         )?;
     }
 
-    // The same snapshot fallback works without MTProto credentials or even its
-    // Cargo feature. Disabled discussions neither load nor render cached text.
-    let discussions = if s.discussions {
-        discussions::Archive::load(&s.site, &s.channel).unwrap_or_else(|error| {
-            tracing::warn!("discussion snapshot unavailable: {error:#}");
-            discussions::Archive::empty(&s.channel)
-        })
-    } else {
-        discussions::Archive::empty(&s.channel)
-    };
-
     // Posts are id-ascending; neighbour id+title drive the Next/Prev nav.
     let titles: Vec<String> = posts
         .iter()
@@ -1161,7 +1178,7 @@ async fn run(mut s: Settings, init_site: bool) -> Result<()> {
             });
             let mut rendered = render::render_post(p, &rewriter, false, newer, older, &render_opts);
             if let Some(threads) = discussions.posts.get(&p.primary_id) {
-                discussion_render::attach(&mut rendered, &s.channel, threads, &ui);
+                discussion_render::attach(&mut rendered, p.primary_id, &s.channel, threads, &ui);
             }
             rendered
         })

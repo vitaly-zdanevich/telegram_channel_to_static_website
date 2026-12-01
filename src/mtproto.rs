@@ -404,13 +404,25 @@ pub async fn login() -> Result<()> {
     Ok(())
 }
 
+/// Result of optional MTProto enrichment.
+pub struct EnrichOutcome {
+    /// Whether MTProto enriched posts (or reused confirmed Release-backed originals).
+    pub used: bool,
+    /// Whether MTProto attempted discussion syncing during this run (including
+    /// when it stopped early on flood-wait/timeout), so the web fallback won't
+    /// issue duplicate discussion requests.
+    pub discussions_synced: bool,
+}
+
 /// Best-effort enrichment. Skips silently when MTProto isn't configured; logs a
 /// warning (and continues with the web-only result) on any failure — a backup
-/// run must never abort because the optional backend had a problem. Returns
-/// whether MTProto actually enriched the posts (surfaced on the About page).
-pub async fn maybe_enrich(posts: &mut [Post], s: &Settings) -> bool {
+/// run must never abort because the optional backend had a problem.
+pub async fn maybe_enrich(posts: &mut [Post], s: &Settings) -> EnrichOutcome {
     if std::env::var("TG_API_ID").is_err() || std::env::var("TG_API_HASH").is_err() {
-        return reuse_released_images(posts, s) > 0;
+        return EnrichOutcome {
+            used: reuse_released_images(posts, s) > 0,
+            discussions_synced: false,
+        };
     }
     let mut extras = String::new();
     if want_photos() {
@@ -423,11 +435,18 @@ pub async fn maybe_enrich(posts: &mut [Post], s: &Settings) -> bool {
         extras.push_str(" + attachments");
     }
     tracing::info!("MTProto: configured — fetching audio{extras}");
-    match enrich(posts, s).await {
-        Ok(()) => true,
+    let mut discussions_synced = false;
+    match enrich(posts, s, &mut discussions_synced).await {
+        Ok(()) => EnrichOutcome {
+            used: true,
+            discussions_synced,
+        },
         Err(e) => {
             tracing::warn!("MTProto enrichment skipped: {:#}", e);
-            reuse_released_images(posts, s) > 0
+            EnrichOutcome {
+                used: reuse_released_images(posts, s) > 0,
+                discussions_synced,
+            }
         }
     }
 }
@@ -1294,7 +1313,7 @@ fn apply_document_archives(media: &mut Vec<Media>, mut items: Vec<(i32, String, 
     }
 }
 
-async fn enrich(posts: &mut [Post], s: &Settings) -> Result<()> {
+async fn enrich(posts: &mut [Post], s: &Settings, discussions_synced: &mut bool) -> Result<()> {
     let (client, _session) = build_client()?;
     if !client.is_authorized().await? {
         bail!(
@@ -1314,6 +1333,7 @@ async fn enrich(posts: &mut [Post], s: &Settings) -> Result<()> {
     // Discussion snapshots have their own budget and must not stop when the
     // original-image backfill reaches its cap. Optional failures retain cache.
     if s.discussions {
+        *discussions_synced = true;
         if let Err(error) = discussions::sync(&client, &peer, posts, s).await {
             tracing::warn!("MTProto: discussion sync skipped: {error:#}");
             // A timeout can interrupt grammers' automatic flood-wait sleep.

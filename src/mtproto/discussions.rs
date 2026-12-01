@@ -11,7 +11,7 @@ use std::future::Future;
 use std::time::Duration;
 
 use crate::config::Settings;
-use crate::discussions::{escape_html, safe_link, Archive, Comment, Discussion};
+use crate::discussions::{escape_html, is_legacy_thread, safe_link, Archive, Comment, Discussion};
 use crate::model::Post;
 
 /// One reply page with the oldest raw message ID, including service messages.
@@ -191,13 +191,43 @@ pub(super) async fn sync(client: &Client, peer: &Peer, posts: &[Post], s: &Setti
     let original = archive.clone();
     let live: BTreeSet<_> = posts.iter().map(|post| post.primary_id).collect();
     archive.posts.retain(|post, _| live.contains(post));
-    let mut ordered: Vec<_> = posts.iter().collect();
-    ordered.sort_by_key(|post| post.primary_id);
+    let mut ascending: Vec<_> = posts.iter().collect();
+    ascending.sort_by_key(|post| post.primary_id);
     if let Some(next) = archive.next_post_id {
-        let pivot = ordered.partition_point(|post| post.primary_id < next);
-        ordered.rotate_left(pivot);
+        let pivot = ascending.partition_point(|post| post.primary_id < next);
+        ascending.rotate_left(pivot);
+    }
+    let mut seen: BTreeSet<u64> = BTreeSet::new();
+    let mut ordered: Vec<(&Post, bool)> = Vec::with_capacity(posts.len());
+    // 1. Upgrade legacy cached threads (`by_channel == None`) first, newest first.
+    let mut descending: Vec<_> = posts.iter().collect();
+    descending.sort_by_key(|post| std::cmp::Reverse(post.primary_id));
+    for &post in &descending {
+        if archive
+            .posts
+            .get(&post.primary_id)
+            .is_some_and(|threads| is_legacy_thread(threads))
+            && seen.insert(post.primary_id)
+        {
+            ordered.push((post, false));
+        }
+    }
+    // 2. Check newly published posts ahead of older backlog rotation.
+    if let Some(newest) = archive.newest_post_id {
+        for &post in &descending {
+            if post.primary_id > newest && seen.insert(post.primary_id) {
+                ordered.push((post, false));
+            }
+        }
+    }
+    // 3. Rotating pass across the full archive.
+    for post in ascending {
+        if seen.insert(post.primary_id) {
+            ordered.push((post, true));
+        }
     }
     let peer_ref: PeerRef = peer.into();
+    let channel_name = peer.name().map(str::trim).filter(|name| !name.is_empty());
     let deadline = tokio::time::Instant::now() + Duration::from_secs(180);
     let mut attempted = 0;
     let mut completed = 0;
@@ -208,7 +238,7 @@ pub(super) async fn sync(client: &Client, peer: &Peer, posts: &[Post], s: &Setti
         }
         let ids: BTreeSet<i32> = chunk
             .iter()
-            .flat_map(|post| &post.ids)
+            .flat_map(|(post, _)| &post.ids)
             .filter_map(|id| i32::try_from(*id).ok())
             .collect();
         let ids: Vec<_> = ids.into_iter().collect();
@@ -232,7 +262,7 @@ pub(super) async fn sync(client: &Client, peer: &Peer, posts: &[Post], s: &Setti
                 }
             }
         }
-        for post in chunk {
+        for &(post, in_rotation) in chunk {
             if attempted >= 100 || tokio::time::Instant::now() >= deadline {
                 break 'chunks;
             }
@@ -247,12 +277,24 @@ pub(super) async fn sync(client: &Client, peer: &Peer, posts: &[Post], s: &Setti
                 attempted += 1;
             }
             let until = deadline.min(tokio::time::Instant::now() + Duration::from_secs(30));
-            let result =
-                tokio::time::timeout_at(until, fetch_post(client, peer_ref, post, &metadata))
-                    .await
-                    .context("discussion fetch timed out")
-                    .and_then(|result| result);
-            if let Err(error) = apply_snapshot(&mut archive, post.primary_id, result) {
+            let result = tokio::time::timeout_at(
+                until,
+                fetch_post(client, peer_ref, channel_name, post, &metadata),
+            )
+            .await
+            .context("discussion fetch timed out")
+            .and_then(|result| result);
+            let saved_next = archive.next_post_id;
+            let apply_res = apply_snapshot(&mut archive, post.primary_id, result);
+            if !in_rotation {
+                archive.next_post_id = saved_next;
+            }
+            archive.newest_post_id = Some(
+                archive
+                    .newest_post_id
+                    .map_or(post.primary_id, |current| current.max(post.primary_id)),
+            );
+            if let Err(error) = apply_res {
                 tracing::warn!(
                     "MTProto: discussion {} kept previous snapshot: {error:#}",
                     post.primary_id
@@ -289,13 +331,16 @@ pub(super) async fn sync(client: &Client, peer: &Peer, posts: &[Post], s: &Setti
     Ok(())
 }
 
-/// Extract only channel-comment metadata, not ordinary in-channel replies.
+/// Extract channel-comment group metadata only when the post has comments
+/// (not ordinary in-channel replies and not zero-comment threads).
 fn discussion_group(message: &Message) -> Option<i64> {
     let tl::enums::Message::Message(message) = &message.raw else {
         return None;
     };
     let tl::enums::MessageReplies::Replies(replies) = message.replies.as_ref()?;
-    replies.comments.then_some(replies.channel_id).flatten()
+    (replies.comments && replies.replies > 0)
+        .then_some(replies.channel_id)
+        .flatten()
 }
 
 /// Telegram returns the auto-forwarded root last. Validate its group and sender,
@@ -324,10 +369,76 @@ fn discussion_root(
     Ok(root)
 }
 
+/// Resolve display author and whether a discussion-group comment was authored
+/// by the broadcast channel or linked discussion-group admin.
+fn resolve_comment_author(
+    sender_id: Option<PeerId>,
+    sender_peer: Option<&Peer>,
+    post_author: Option<&str>,
+    channel_id: PeerId,
+    group_id: PeerId,
+    channel_name: Option<&str>,
+    group_name: Option<&str>,
+) -> (String, bool) {
+    let by_channel =
+        sender_id.is_none() || sender_id == Some(channel_id) || sender_id == Some(group_id);
+    let trimmed_post_author = post_author.map(str::trim).filter(|s| !s.is_empty());
+    let author = if sender_id.is_none() {
+        // Anonymous discussion-group admin: Telegram omits `from_id`.
+        trimmed_post_author
+            .or(group_name)
+            .or(channel_name)
+            .unwrap_or("Channel")
+            .to_string()
+    } else {
+        match sender_peer {
+            Some(Peer::User(user)) => {
+                let name = user.full_name();
+                if name.is_empty() {
+                    "Deleted account".into()
+                } else {
+                    name
+                }
+            }
+            Some(peer) => peer
+                .name()
+                .map(str::trim)
+                .filter(|s| !s.is_empty())
+                .or_else(|| {
+                    (sender_id == Some(channel_id))
+                        .then_some(channel_name)
+                        .flatten()
+                })
+                .or_else(|| {
+                    (sender_id == Some(group_id))
+                        .then_some(group_name)
+                        .flatten()
+                })
+                .unwrap_or("Unknown author")
+                .to_string(),
+            None => trimmed_post_author
+                .or_else(|| {
+                    (sender_id == Some(channel_id))
+                        .then_some(channel_name)
+                        .flatten()
+                })
+                .or_else(|| {
+                    (sender_id == Some(group_id))
+                        .then_some(group_name)
+                        .flatten()
+                })
+                .unwrap_or("Unknown author")
+                .to_string(),
+        }
+    };
+    (author, by_channel)
+}
+
 /// Fetch all distinct album roots atomically for one generated post.
 async fn fetch_post(
     client: &Client,
     peer: PeerRef,
+    channel_name: Option<&str>,
     post: &Post,
     metadata: &BTreeMap<i32, Option<Message>>,
 ) -> Result<Vec<Discussion>> {
@@ -358,13 +469,31 @@ async fn fetch_post(
             continue;
         }
         let peers = PeerMap::new(discussion.users.clone(), discussion.chats.clone());
-        let group_peer: PeerRef = peers
+        let group_peer_obj = peers
             .get(PeerId::channel(group))
-            .context("missing discussion group access")?
-            .into();
+            .context("missing discussion group access")?;
+        let group_name = group_peer_obj
+            .name()
+            .map(str::trim)
+            .filter(|name| !name.is_empty())
+            .map(str::to_owned);
+        let group_peer: PeerRef = group_peer_obj.into();
         let root_id = root.id;
-        let comments =
-            collect_comments(|offset| fetch_page(client, group_peer, root_id, offset)).await?;
+        let comments = collect_comments(|offset| {
+            fetch_page(
+                client,
+                group_peer,
+                peer.id,
+                channel_name,
+                group_name.as_deref(),
+                root_id,
+                offset,
+            )
+        })
+        .await?;
+        if comments.is_empty() {
+            continue;
+        }
         threads.insert(
             key,
             Discussion {
@@ -379,7 +508,15 @@ async fn fetch_post(
 }
 
 /// One raw API page, filtered to this exact group/thread with no side effects.
-async fn fetch_page(client: &Client, peer: PeerRef, root: i32, offset: i32) -> Result<ReplyPage> {
+async fn fetch_page(
+    client: &Client,
+    peer: PeerRef,
+    channel_id: PeerId,
+    channel_name: Option<&str>,
+    group_name: Option<&str>,
+    root: i32,
+    offset: i32,
+) -> Result<ReplyPage> {
     tokio::time::sleep(Duration::from_millis(150)).await;
     let result = client
         .invoke(&tl::functions::messages::GetReplies {
@@ -429,21 +566,22 @@ async fn fetch_page(client: &Client, peer: PeerRef, root: i32, offset: i32) -> R
             reply.reply_to_top_id.or(reply.reply_to_msg_id) == Some(root),
             "reply belongs to another thread"
         );
-        let author = match message.sender() {
-            Some(Peer::User(user)) => user.full_name(),
-            Some(peer) => peer.name().unwrap_or("Unknown author").to_string(),
-            None => raw
-                .post_author
-                .clone()
-                .unwrap_or_else(|| "Unknown author".into()),
-        };
+        let sender_id = raw
+            .from_id
+            .as_ref()
+            .map(|sender| PeerId::from(sender.clone()));
+        let (author, by_channel) = resolve_comment_author(
+            sender_id,
+            message.sender(),
+            raw.post_author.as_deref(),
+            channel_id,
+            peer.id,
+            channel_name,
+            group_name,
+        );
         comments.push(Comment {
             id: raw.id,
-            author: if author.is_empty() {
-                "Deleted account".into()
-            } else {
-                author
-            },
+            author,
             date: message.date().to_rfc3339(),
             body_html: comment_html(&raw.message, raw.entities.as_deref().unwrap_or(&[])),
             reply_to: reply.reply_to_msg_id,
@@ -453,6 +591,7 @@ async fn fetch_page(client: &Client, peer: PeerRef, root: i32, offset: i32) -> R
                     tl::enums::MessageMedia::Empty | tl::enums::MessageMedia::WebPage(_)
                 )
             }),
+            by_channel: Some(by_channel),
         });
     }
     Ok(ReplyPage {
@@ -629,7 +768,93 @@ mod tests {
             body_html: body.into(),
             reply_to: None,
             has_media: false,
+            by_channel: Some(false),
         }
+    }
+
+    #[test]
+    fn resolve_comment_author_identifies_channel_and_anonymous_admins() {
+        let channel = PeerId::channel(100);
+        let group = PeerId::channel(200);
+        let other_channel = PeerId::channel(300);
+        let user = PeerId::user(400);
+
+        // Anonymous discussion-group admin (`from_id == None`) uses post_author or group name.
+        assert_eq!(
+            resolve_comment_author(
+                None,
+                None,
+                None,
+                channel,
+                group,
+                Some("My Channel"),
+                Some("My Channel Chat"),
+            ),
+            ("My Channel Chat".into(), true)
+        );
+        assert_eq!(
+            resolve_comment_author(
+                None,
+                None,
+                Some("Vitaly"),
+                channel,
+                group,
+                Some("My Channel"),
+                Some("My Channel Chat"),
+            ),
+            ("Vitaly".into(), true)
+        );
+        // Posted as the broadcast channel itself.
+        assert_eq!(
+            resolve_comment_author(
+                Some(channel),
+                None,
+                None,
+                channel,
+                group,
+                Some("My Channel"),
+                Some("My Channel Chat"),
+            ),
+            ("My Channel".into(), true)
+        );
+        // Posted as the linked discussion group.
+        assert_eq!(
+            resolve_comment_author(
+                Some(group),
+                None,
+                None,
+                channel,
+                group,
+                Some("My Channel"),
+                Some("My Channel Chat"),
+            ),
+            ("My Channel Chat".into(), true)
+        );
+        // Third-party Send-As channel and regular user are NOT channel admins.
+        assert_eq!(
+            resolve_comment_author(
+                Some(other_channel),
+                None,
+                None,
+                channel,
+                group,
+                Some("My Channel"),
+                Some("My Channel Chat"),
+            ),
+            ("Unknown author".into(), false)
+        );
+        assert_eq!(
+            resolve_comment_author(
+                Some(user),
+                None,
+                None,
+                channel,
+                group,
+                Some("My Channel"),
+                Some("My Channel Chat"),
+            ),
+            ("Unknown author".into(), false)
+        );
     }
 
     /// Mock pages retain old raw message IDs even when no visible comment exists.
