@@ -168,6 +168,12 @@ pub struct Post {
     pub date: DateTime<FixedOffset>,
     pub author: Option<String>,
     pub forwarded_from: Option<Forward>,
+    /// Constituent Telegram message id that supplied `forwarded_from`, so
+    /// MTProto resolves the forwarded message's source link even when an
+    /// earlier non-forwarded lead message (e.g. a tags-only caption) is
+    /// `primary_id`.
+    #[cfg_attr(not(feature = "mtproto"), allow(dead_code))]
+    pub forwarded_from_id: Option<u64>,
     /// The message this post replies to (rendered as a quoted backlink).
     pub reply: Option<Reply>,
     /// A poll attached to the post (rendered as static result bars).

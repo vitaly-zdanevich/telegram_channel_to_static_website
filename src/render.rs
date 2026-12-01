@@ -1612,6 +1612,7 @@ mod tests {
                 .unwrap(),
             author: None,
             forwarded_from: None,
+            forwarded_from_id: None,
             reply: None,
             poll: None,
             body_md: body.into(),
@@ -1719,6 +1720,62 @@ mod tests {
         assert!(out
             .index_md
             .contains("forwarded_from_url = \"https://t.me/durov/534\""));
+    }
+
+    #[test]
+    fn merged_tags_only_post_and_repost_render_tags_content_and_forward() {
+        let html = r#"
+            <div class="tgme_widget_message_wrap">
+              <div class="tgme_widget_message js-widget_message" data-post="c/2301">
+                <a class="tgme_widget_message_owner_name">My Channel</a>
+                <div class="tgme_widget_message_text"><a href="?q=%23animal">#animal</a><br/><a href="?q=%23rat">#rat</a></div>
+                <div class="tgme_widget_message_date"><time datetime="2026-11-28T22:04:24+00:00"></time></div>
+              </div>
+            </div>
+            <div class="tgme_widget_message_wrap">
+              <div class="tgme_widget_message js-widget_message" data-post="c/2302">
+                <a class="tgme_widget_message_owner_name">My Channel</a>
+                <a class="tgme_widget_message_forwarded_from_name" href="https://t.me/neurofurry/1112">нейрофуррятина</a>
+                <a class="tgme_widget_message_photo_wrap" href="https://t.me/c/2302" style="background-image:url('https://cdn.tg/2302.jpg')"></a>
+                <div class="tgme_widget_message_text"><b>&quot;ПРОХОДИ, ПРИСАЖИВАЙСЯ&quot;</b><br/><a href="?q=%23%D0%BD%D0%B0%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D1%8B%D1%88%D0%B8">#нагенерыши</a></div>
+                <div class="tgme_widget_message_date"><time datetime="2026-11-28T22:04:24+00:00"></time></div>
+              </div>
+            </div>
+        "#;
+        let (msgs, _) = crate::parse::parse_page(html, "c").unwrap();
+        let posts = crate::group::group(msgs, 1);
+        assert_eq!(posts.len(), 1);
+        let rw = LinkRewriter::new("c", &posts);
+        let out = render_post(
+            &posts[0],
+            &rw,
+            false,
+            None,
+            None,
+            &RenderOpts {
+                ui: &crate::i18n::ui("en"),
+                title_max: 200,
+                derive_titles: false,
+                strip_title: false,
+                keep_media: false,
+                spotify: false,
+                instagram: false,
+                pinterest: false,
+                pinterest_keep_image: false,
+                video_releases: None,
+                carousel: false,
+            },
+        );
+        assert!(out
+            .index_md
+            .contains(r#"tags = ["animal", "rat", "нагенерыши"]"#));
+        assert!(out.index_md.contains("ids = [2301, 2302]"));
+        assert!(out.index_md.contains("forwarded_from = \"нейрофуррятина\""));
+        assert!(out
+            .index_md
+            .contains("forwarded_from_url = \"https://t.me/neurofurry/1112\""));
+        assert!(out.index_md.contains("ПРОХОДИ, ПРИСАЖИВАЙСЯ"));
+        assert_eq!(out.downloads.len(), 1);
     }
 
     #[test]

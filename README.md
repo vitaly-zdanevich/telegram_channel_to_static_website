@@ -75,7 +75,9 @@ Written in Rust: a single static binary, easy to run locally or in CI.
   pages show each post's other tags as clickable links beside its title/date,
   wrapping below on narrow screens.
 - **Grouped posts** — albums are one post automatically; bursts of messages
-  posted at the same instant (e.g. forwarding several at once) are merged.
+  posted at the same instant (e.g. forwarding several at once) are merged, and a
+  tags-only post merges with all immediately following reposts sharing its
+  timestamp so clicking its tags shows the reposted content.
 - **Forward attribution** — a public “forwarded from” source links to the exact
   original message (the optional MTProto backend recovers links omitted by the
   public web preview); hidden/private sources remain plain text.

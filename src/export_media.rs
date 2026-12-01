@@ -236,6 +236,7 @@ mod tests {
                 .unwrap(),
             author: None,
             forwarded_from: None,
+            forwarded_from_id: None,
             reply: None,
             poll: None,
             body_md: "body".into(),

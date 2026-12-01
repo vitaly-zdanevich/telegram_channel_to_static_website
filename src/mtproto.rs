@@ -1126,6 +1126,18 @@ fn telegram_post_id(url: &str) -> Option<i32> {
         .ok()
 }
 
+/// True when MTProto should resolve the forwarded source URL from `message_id`
+/// for `post` — matching the constituent forwarded message even when an earlier
+/// non-forwarded lead message (e.g. a tags-only caption) is `primary_id`.
+fn needs_forward_url(post: &Post, message_id: i32) -> bool {
+    let target_id = post.forwarded_from_id.unwrap_or(post.primary_id) as i32;
+    message_id == target_id
+        && post
+            .forwarded_from
+            .as_ref()
+            .is_some_and(|f| f.url.as_deref().and_then(telegram_post_id).is_none())
+}
+
 fn pinterest_photo_is_hidden(
     pinterest_enabled: bool,
     keep_image: bool,
@@ -1384,12 +1396,7 @@ async fn enrich(posts: &mut [Post], s: &Settings) -> Result<()> {
         };
         // The web preview sometimes shows only an unlinked forwarded-from name.
         // MTProto carries the exact source channel + source message id.
-        let needs_forward_url = id == posts[pi].primary_id as i32
-            && posts[pi]
-                .forwarded_from
-                .as_ref()
-                .is_some_and(|f| f.url.as_deref().and_then(telegram_post_id).is_none());
-        if needs_forward_url {
+        if needs_forward_url(&posts[pi], id) {
             if let Some((source_channel_id, source_post_id)) =
                 msg.forward_header().and_then(forwarded_channel_post)
             {
@@ -2407,6 +2414,45 @@ mod tests {
         assert_eq!(forwarded_channel_post(user), None);
         assert_eq!(telegram_post_url("", 534), None);
         assert_eq!(telegram_post_url("durov", 0), None);
+    }
+
+    #[test]
+    fn forward_url_lookup_targets_merged_forwarded_message_id() {
+        let html = r#"
+            <div class="tgme_widget_message_wrap">
+              <div class="tgme_widget_message js-widget_message" data-post="chan/2301">
+                <a class="tgme_widget_message_owner_name">My Channel</a>
+                <div class="tgme_widget_message_text"><a href="?q=%23animal">#animal</a></div>
+                <div class="tgme_widget_message_date"><time datetime="2026-11-28T22:04:24+00:00"></time></div>
+              </div>
+            </div>
+            <div class="tgme_widget_message_wrap">
+              <div class="tgme_widget_message js-widget_message" data-post="chan/2302">
+                <a class="tgme_widget_message_owner_name">My Channel</a>
+                <span class="tgme_widget_message_forwarded_from_name">нейрофуррятина</span>
+                <div class="tgme_widget_message_text">hello</div>
+                <div class="tgme_widget_message_date"><time datetime="2026-11-28T22:04:24+00:00"></time></div>
+              </div>
+            </div>
+        "#;
+        let (msgs, _) = crate::parse::parse_page(html, "chan").unwrap();
+        let mut posts = crate::group::group(msgs, 1);
+        assert_eq!(posts.len(), 1);
+        let post = &mut posts[0];
+        assert_eq!(post.primary_id, 2301);
+        assert_eq!(post.forwarded_from_id, Some(2302));
+        assert!(!needs_forward_url(post, 2301));
+        assert!(needs_forward_url(post, 2302));
+
+        // Once resolved to a concrete Telegram post URL, no further lookup is needed.
+        post.forwarded_from.as_mut().unwrap().url = Some("https://t.me/neurofurry/1112".into());
+        assert!(!needs_forward_url(post, 2302));
+
+        // Fallback to primary_id when forwarded_from_id is unset.
+        post.forwarded_from.as_mut().unwrap().url = None;
+        post.forwarded_from_id = None;
+        assert!(needs_forward_url(post, 2301));
+        assert!(!needs_forward_url(post, 2302));
     }
 
     #[test]
