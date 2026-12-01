@@ -862,7 +862,8 @@ fn zola_build_produces_expected_html() {
     );
     posts[0].body_md.push_str("\n\n");
     posts[0].body_md.push_str(&quote.md);
-    posts[1].forwarded_from = Some(crate::model::Forward {
+    // Post 3 sits on page 1 of the paginated home feed (`posts_per_page = 2`).
+    posts[2].forwarded_from = Some(crate::model::Forward {
         name: "Pavel Durov".into(),
         url: Some("https://t.me/durov/534".into()),
         title: Some("Founder of Telegram · 9 830 161 subscribers".into()),
@@ -1039,7 +1040,8 @@ fn zola_build_produces_expected_html() {
         "sync.WaitGroup"
     );
     // Repost channel attribution carries its description + subscriber count in title=.
-    for (label, html) in [("home", &home), ("post 2", &related_post_page)] {
+    let forwarded_post_page = read("posts/3/index.html");
+    for (label, html) in [("home", &home), ("post 3", &forwarded_post_page)] {
         let doc = scraper::Html::parse_document(html);
         let fwd_sel =
             scraper::Selector::parse(".post-meta a[href='https://t.me/durov/534']").unwrap();
