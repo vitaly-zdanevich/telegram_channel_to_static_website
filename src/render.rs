@@ -30,6 +30,15 @@ pub struct Download {
     pub release: bool,
 }
 
+/// A video already confirmed in the repository's `media` GitHub Release
+/// (reused without re-downloading or re-uploading it).
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct ReleaseVideo {
+    pub url: String,
+    pub filename: String,
+    pub bytes: u64,
+}
+
 pub struct RenderedPost {
     pub slug: String,
     pub title: String,
@@ -38,6 +47,9 @@ pub struct RenderedPost {
     /// URLs stay absolute; bundle images keep their relative filename.
     pub og_image: Option<String>,
     pub downloads: Vec<Download>,
+    /// Reused GitHub Release videos rendered via `video_ext` without a local
+    /// download or staging copy.
+    pub release_videos: Vec<ReleaseVideo>,
 }
 
 /// True if the post's first non-empty line is the lone marker `PAGE` (so it
@@ -517,6 +529,7 @@ pub fn render_post(
     }
 
     let mut downloads = Vec::new();
+    let mut release_videos = Vec::new();
     let mut body = String::new();
     let mut idx = 0usize;
     // Bundle filenames already taken (so original audio names stay unique).
@@ -558,7 +571,10 @@ pub fn render_post(
     let has_video = post.media.iter().any(|m| {
         matches!(
             m,
-            Media::Video { .. } | Media::VideoPoster { .. } | Media::LocalVideo { .. }
+            Media::Video { .. }
+                | Media::VideoPoster { .. }
+                | Media::LocalVideo { .. }
+                | Media::ReleaseVideo { .. }
         )
     });
     // A YouTube link normally *replaces* the attached video. With `keep_media`
@@ -934,6 +950,21 @@ pub fn render_post(
                     body.push_str(&format!("{{{{ video(src=\"{fname}\") }}}}\n\n"));
                 }
             }
+            Media::ReleaseVideo {
+                url,
+                filename,
+                bytes,
+            } => {
+                if drop_videos {
+                    continue;
+                }
+                release_videos.push(ReleaseVideo {
+                    url: url.clone(),
+                    filename: filename.clone(),
+                    bytes: *bytes,
+                });
+                body.push_str(&format!("{{{{ video_ext(url=\"{url}\") }}}}\n\n"));
+            }
             Media::LocalDocument { path, name } => {
                 // Any attachment fetched via MTProto (pdf, zip, …): copy the local
                 // file into the bundle under a safe name and link to it. Large
@@ -986,10 +1017,12 @@ pub fn render_post(
         .filter(|t| !body.contains(&format!("tag(t=\"{t}\")")))
         .cloned()
         .collect();
-    let has_video = post
-        .media
-        .iter()
-        .any(|m| matches!(m, Media::Video { .. } | Media::LocalVideo { .. }));
+    let has_video = post.media.iter().any(|m| {
+        matches!(
+            m,
+            Media::Video { .. } | Media::LocalVideo { .. } | Media::ReleaseVideo { .. }
+        )
+    });
     if has_video
         && !body.contains("tag(t=\"video\")")
         && !appended_tags.iter().any(|t| t == "video")
@@ -1060,6 +1093,7 @@ pub fn render_post(
         index_md,
         og_image,
         downloads,
+        release_videos,
     }
 }
 
@@ -2748,5 +2782,52 @@ mod tests {
             !out.contains("<https://vk.com"),
             "vk autolink not stripped: {out}"
         );
+    }
+
+    #[test]
+    fn release_video_renders_video_ext_without_download_and_respects_embeds() {
+        let rw = LinkRewriter::with_index("c", HashMap::new());
+        let url = "https://github.com/o/r/releases/download/media/2295-01.mp4";
+        let mut p = post_with_body("clip");
+        p.primary_id = 2295;
+        p.media = vec![Media::ReleaseVideo {
+            url: url.into(),
+            filename: "2295-01.mp4".into(),
+            bytes: 18_459_966,
+        }];
+        let ui = crate::i18n::ui("en");
+        let opts = RenderOpts {
+            instagram: false,
+            video_releases: Some("https://github.com/o/r/releases/download/media"),
+            carousel: false,
+            ui: &ui,
+            title_max: 200,
+            derive_titles: false,
+            strip_title: false,
+            keep_media: false,
+            spotify: false,
+            pinterest: false,
+            pinterest_keep_image: false,
+        };
+        let rendered = render_post(&p, &rw, false, None, None, &opts);
+        assert!(rendered.downloads.is_empty());
+        assert_eq!(
+            rendered.release_videos,
+            vec![ReleaseVideo {
+                url: url.into(),
+                filename: "2295-01.mp4".into(),
+                bytes: 18_459_966,
+            }]
+        );
+        assert!(rendered
+            .index_md
+            .contains(&format!("{{{{ video_ext(url=\"{url}\") }}}}")));
+        assert!(rendered.index_md.contains("{{ tag(t=\"video\") }}"));
+
+        // A live YouTube embed drops the reused Release video when keep_media is false.
+        p.youtube = Some("dQw4w9WgXcQ".into());
+        let dropped = render_post(&p, &rw, false, None, None, &opts);
+        assert!(dropped.release_videos.is_empty());
+        assert!(!dropped.index_md.contains("video_ext("));
     }
 }

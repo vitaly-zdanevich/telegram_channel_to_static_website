@@ -171,12 +171,27 @@ fn apply_snapshot(
     Ok(())
 }
 
-/// Timeouts may have interrupted grammers' automatic flood-wait sleep; do not
-/// immediately issue another request, including the subsequent media sync.
-pub(super) fn should_stop_requests(error: &anyhow::Error) -> bool {
+const DISCUSSION_SYNC_BUDGET: Duration = Duration::from_secs(180);
+const DISCUSSION_METADATA_TIMEOUT: Duration = Duration::from_secs(15);
+const DISCUSSION_POST_TIMEOUT: Duration = Duration::from_secs(30);
+
+/// Timeouts may have interrupted grammers' automatic flood-wait sleep; stop
+/// issuing further discussion requests in this sync pass.
+fn should_stop_requests(error: &anyhow::Error) -> bool {
     error.is::<tokio::time::error::Elapsed>()
         || matches!(error.downcast_ref::<grammers_mtsender::InvocationError>(),
             Some(grammers_mtsender::InvocationError::Rpc(error)) if error.code == 420)
+}
+
+/// True when enough of the sync budget remains for a request's full timeout
+/// window, preventing the global deadline from cutting off an in-flight
+/// `FLOOD_WAIT` retry mid-sleep.
+fn has_request_budget(
+    now: tokio::time::Instant,
+    deadline: tokio::time::Instant,
+    required: Duration,
+) -> bool {
+    deadline.saturating_duration_since(now) >= required
 }
 
 /// Fetch comments independently of the image backfill and preserve good snapshots.
@@ -228,7 +243,7 @@ pub(super) async fn sync(client: &Client, peer: &Peer, posts: &[Post], s: &Setti
     }
     let peer_ref: PeerRef = peer.into();
     let channel_name = peer.name().map(str::trim).filter(|name| !name.is_empty());
-    let deadline = tokio::time::Instant::now() + Duration::from_secs(180);
+    let deadline = tokio::time::Instant::now() + DISCUSSION_SYNC_BUDGET;
     let mut attempted = 0;
     let mut completed = 0;
     let mut stopped = None;
@@ -244,11 +259,15 @@ pub(super) async fn sync(client: &Client, peer: &Peer, posts: &[Post], s: &Setti
         let ids: Vec<_> = ids.into_iter().collect();
         let mut metadata = BTreeMap::new();
         for batch in ids.chunks(100) {
+            let now = tokio::time::Instant::now();
+            if !has_request_budget(now, deadline, DISCUSSION_METADATA_TIMEOUT) {
+                break 'chunks;
+            }
             let request = async {
                 tokio::time::sleep(Duration::from_millis(150)).await;
                 client.get_messages_by_id(peer_ref, batch).await
             };
-            let until = deadline.min(tokio::time::Instant::now() + Duration::from_secs(15));
+            let until = now + DISCUSSION_METADATA_TIMEOUT;
             let result = tokio::time::timeout_at(until, request)
                 .await
                 .context("discussion metadata fetch timed out")
@@ -263,7 +282,7 @@ pub(super) async fn sync(client: &Client, peer: &Peer, posts: &[Post], s: &Setti
             }
         }
         for &(post, in_rotation) in chunk {
-            if attempted >= 100 || tokio::time::Instant::now() >= deadline {
+            if attempted >= 100 {
                 break 'chunks;
             }
             let has_thread = post.ids.iter().any(|id| {
@@ -273,10 +292,16 @@ pub(super) async fn sync(client: &Client, peer: &Peer, posts: &[Post], s: &Setti
                     .and_then(Option::as_ref)
                     .is_some_and(|message| discussion_group(message).is_some())
             });
+            let now = tokio::time::Instant::now();
             if has_thread {
+                if !has_request_budget(now, deadline, DISCUSSION_POST_TIMEOUT) {
+                    break 'chunks;
+                }
                 attempted += 1;
+            } else if now >= deadline {
+                break 'chunks;
             }
-            let until = deadline.min(tokio::time::Instant::now() + Duration::from_secs(30));
+            let until = now + DISCUSSION_POST_TIMEOUT;
             let result = tokio::time::timeout_at(
                 until,
                 fetch_post(client, peer_ref, channel_name, post, &metadata),
@@ -1016,5 +1041,27 @@ mod tests {
             .into(),
         ];
         assert_eq!(comment_html("abcd", &crossing), "<b>abc</b>d");
+    }
+
+    #[test]
+    fn request_budget_stops_before_deadline_can_truncate_a_timeout() {
+        let now = tokio::time::Instant::now();
+        let required = DISCUSSION_POST_TIMEOUT;
+        assert!(has_request_budget(
+            now,
+            now + required + Duration::from_secs(1),
+            required
+        ));
+        assert!(has_request_budget(now, now + required, required));
+        assert!(!has_request_budget(
+            now,
+            now + required - Duration::from_secs(1),
+            required
+        ));
+        assert!(!has_request_budget(
+            now + Duration::from_secs(5),
+            now,
+            required
+        ));
     }
 }

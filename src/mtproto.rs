@@ -27,6 +27,9 @@ use grammers_session::storages::TlSession;
 use tokio::io::AsyncWriteExt;
 
 use crate::config::Settings;
+use crate::media::{
+    embed_replaces_video, load_media_release_inventory, video_release_base, want_videos,
+};
 use crate::model::{Media, Post};
 
 mod discussions;
@@ -1078,15 +1081,120 @@ async fn archive_image(
     Ok(ArchivedImage::Local(path))
 }
 
-/// On by default: download the *original video* for posts the web preview shows
-/// only as a poster (no downloadable file), unless a YouTube/Instagram embed
-/// stands in for it. Disable with `MTPROTO_VIDEOS=false` — these can be large, so
-/// a video-heavy channel may want it off to stay within the hosting budget.
-fn want_videos() -> bool {
-    !matches!(
-        std::env::var("MTPROTO_VIDEOS").ok().as_deref(),
-        Some("0") | Some("false") | Some("no") | Some("off")
-    )
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum ArchivedVideo {
+    Local(PathBuf),
+    Release {
+        url: String,
+        filename: String,
+        bytes: u64,
+    },
+}
+
+/// Check whether the `seen_index`-th video document encountered while walking a
+/// post in descending message-ID order already exists in the `media` GitHub
+/// Release with the exact declared byte length.
+fn confirmed_released_video(
+    post: &Post,
+    seen_index: usize,
+    ext: &str,
+    declared_bytes: i64,
+    release_base: &str,
+    media_releases: &BTreeMap<String, u64>,
+) -> Option<(usize, ArchivedVideo)> {
+    let expected_bytes = u64::try_from(declared_bytes).ok().filter(|b| *b > 0)?;
+    if post.media.iter().any(|m| matches!(m, Media::Video { .. })) {
+        return None;
+    }
+    let poster_slots: Vec<usize> = post
+        .media
+        .iter()
+        .enumerate()
+        .filter_map(|(i, m)| matches!(m, Media::VideoPoster { .. }).then_some(i + 1))
+        .collect();
+    let max_slot = *poster_slots.last()?;
+    let has_preceding_audio_ref = post.media[..max_slot - 1].iter().any(|m| {
+        matches!(
+            m,
+            Media::DocumentRef { filename, .. } if crate::media::is_probably_audio_doc(filename)
+        )
+    });
+    if has_preceding_audio_ref {
+        return None;
+    }
+    let slot_index = poster_slots.len().checked_sub(1 + seen_index)?;
+    let slot = poster_slots[slot_index];
+    let filename = format!("{}-{slot:02}.{ext}", post.primary_id);
+    let &remote_bytes = media_releases.get(&filename)?;
+    (remote_bytes == expected_bytes).then(|| {
+        (
+            slot,
+            ArchivedVideo::Release {
+                url: format!("{}/{filename}", release_base.trim_end_matches('/')),
+                filename,
+                bytes: remote_bytes,
+            },
+        )
+    })
+}
+
+/// Replace poster-only video slots with MTProto results. Slot-bound Release
+/// videos land only on their exact slot so an interrupted walk can never shift
+/// a later video into an earlier slot; locally downloaded videos fill remaining
+/// poster slots in ascending message-ID order.
+fn apply_video_archives(media: &mut [Media], mut items: Vec<(i32, Option<usize>, ArchivedVideo)>) {
+    let mut local = Vec::new();
+    for (id, slot, video) in items.drain(..) {
+        match (slot, video) {
+            (
+                Some(slot),
+                ArchivedVideo::Release {
+                    url,
+                    filename,
+                    bytes,
+                },
+            ) => {
+                if let Some(target @ Media::VideoPoster { .. }) =
+                    slot.checked_sub(1).and_then(|i| media.get_mut(i))
+                {
+                    *target = Media::ReleaseVideo {
+                        url,
+                        filename,
+                        bytes,
+                    };
+                }
+            }
+            (_, ArchivedVideo::Local(path)) => local.push((id, path)),
+            (
+                None,
+                ArchivedVideo::Release {
+                    url,
+                    filename,
+                    bytes,
+                },
+            ) => {
+                if let Some(target) = media
+                    .iter_mut()
+                    .find(|m| matches!(m, Media::VideoPoster { .. }))
+                {
+                    *target = Media::ReleaseVideo {
+                        url,
+                        filename,
+                        bytes,
+                    };
+                }
+            }
+        }
+    }
+    local.sort_by_key(|(id, _)| *id);
+    let mut locals = local.into_iter().map(|(_, p)| p);
+    for m in media.iter_mut() {
+        if matches!(m, Media::VideoPoster { .. }) {
+            if let Some(path) = locals.next() {
+                *m = Media::LocalVideo { path };
+            }
+        }
+    }
 }
 
 /// On by default: also download *every other* attachment (pdf, zip, rar, … and
@@ -1313,6 +1421,52 @@ fn apply_document_archives(media: &mut Vec<Media>, mut items: Vec<(i32, String, 
     }
 }
 
+trait EnrichPhases {
+    fn enrich_media(&mut self) -> impl Future<Output = Result<bool>>;
+    fn sync_discussions(&self) -> impl Future<Output = Result<()>>;
+}
+
+/// Run MTProto media enrichment before optional discussion sync so a discussion
+/// rate limit or timeout can never discard fetched media, while still running
+/// discussions when an image backfill reaches its cap.
+async fn run_enrich_phases(
+    phases: &mut impl EnrichPhases,
+    run_discussions: bool,
+    discussions_synced: &mut bool,
+) -> Result<()> {
+    let history_interrupted = phases.enrich_media().await?;
+    if run_discussions {
+        if history_interrupted {
+            tracing::warn!(
+                "MTProto: skipping discussion sync after interrupted channel history walk"
+            );
+        } else {
+            *discussions_synced = true;
+            if let Err(error) = phases.sync_discussions().await {
+                tracing::warn!("MTProto: discussion sync skipped: {error:#}");
+            }
+        }
+    }
+    Ok(())
+}
+
+struct LiveEnrich<'a> {
+    client: &'a Client,
+    peer: &'a Peer,
+    posts: &'a mut [Post],
+    settings: &'a Settings,
+}
+
+impl EnrichPhases for LiveEnrich<'_> {
+    fn enrich_media(&mut self) -> impl Future<Output = Result<bool>> {
+        enrich_media(self.client, self.peer, self.posts, self.settings)
+    }
+
+    fn sync_discussions(&self) -> impl Future<Output = Result<()>> {
+        discussions::sync(self.client, self.peer, self.posts, self.settings)
+    }
+}
+
 async fn enrich(posts: &mut [Post], s: &Settings, discussions_synced: &mut bool) -> Result<()> {
     let (client, _session) = build_client()?;
     if !client.is_authorized().await? {
@@ -1327,23 +1481,24 @@ async fn enrich(posts: &mut [Post], s: &Settings, discussions_synced: &mut bool)
         .await
         .with_context(|| format!("resolving @{}", s.channel))?
         .with_context(|| format!("channel @{} not found", s.channel))?;
-    let archive_peer: PeerRef = (&peer).into();
-    let archive_input_peer: tl::enums::InputPeer = archive_peer.into();
 
-    // Discussion snapshots have their own budget and must not stop when the
-    // original-image backfill reaches its cap. Optional failures retain cache.
-    if s.discussions {
-        *discussions_synced = true;
-        if let Err(error) = discussions::sync(&client, &peer, posts, s).await {
-            tracing::warn!("MTProto: discussion sync skipped: {error:#}");
-            // A timeout can interrupt grammers' automatic flood-wait sleep.
-            // Stop this session instead of immediately starting media requests;
-            // maybe_enrich still restores confirmed Release-backed originals.
-            if discussions::should_stop_requests(&error) {
-                return Err(error);
-            }
-        }
-    }
+    let mut live = LiveEnrich {
+        client: &client,
+        peer: &peer,
+        posts,
+        settings: s,
+    };
+    run_enrich_phases(&mut live, s.discussions, discussions_synced).await
+}
+
+async fn enrich_media(
+    client: &Client,
+    peer: &Peer,
+    posts: &mut [Post],
+    s: &Settings,
+) -> Result<bool> {
+    let archive_peer: PeerRef = peer.into();
+    let archive_input_peer: tl::enums::InputPeer = archive_peer.into();
 
     // message id -> index into `posts` (each post bundles one or more ids).
     let mut id_to_post: HashMap<i32, usize> = HashMap::new();
@@ -1362,6 +1517,11 @@ async fn enrich(posts: &mut [Post], s: &Settings, discussions_synced: &mut bool)
     let mut released_images = release_repo
         .map(|_| load_image_release_manifest(&s.site, &s.channel))
         .unwrap_or_default();
+    let video_release_base = video_release_base(s);
+    let media_releases = video_release_base
+        .as_deref()
+        .map(|_| load_media_release_inventory(&s.site))
+        .unwrap_or_default();
     let mut release_manifest_dirty = false;
     let mut release_downloads_left = IMAGE_RELEASE_BACKFILL_PER_RUN;
     let reactions = s.reactions;
@@ -1373,24 +1533,34 @@ async fn enrich(posts: &mut [Post], s: &Settings, discussions_synced: &mut bool)
     // (cache path, original filename, label) per post.
     let mut audio_for: AudioFor = HashMap::new();
     let mut photo_for: HashMap<usize, Vec<(i32, ArchivedImage)>> = HashMap::new();
-    let mut video_for: HashMap<usize, Vec<(i32, PathBuf)>> = HashMap::new();
+    let mut video_for: HashMap<usize, Vec<(i32, Option<usize>, ArchivedVideo)>> = HashMap::new();
+    let mut video_seen_for: HashMap<usize, usize> = HashMap::new();
     // Pasted images stored as *documents*: original filename + archive location.
     let mut doc_image_for: HashMap<usize, Vec<(i32, String, ArchivedImage)>> = HashMap::new();
     // Any other attachment (pdf/zip/rar/…) to archive as a download: (name, path).
     let mut doc_file_for: HashMap<usize, Vec<(String, PathBuf)>> = HashMap::new();
     // Source channel id -> public username (or None when it cannot be resolved).
     let mut forward_sources: HashMap<i64, Option<String>> = HashMap::new();
-    let (mut n_audio, mut n_photo, mut n_video, mut n_doc_image, mut n_file, mut n_deferred_image) =
-        (0usize, 0usize, 0usize, 0usize, 0usize, 0usize);
+    let (
+        mut n_audio,
+        mut n_photo,
+        mut n_video,
+        mut n_reused_video,
+        mut n_doc_image,
+        mut n_file,
+        mut n_deferred_image,
+    ) = (0usize, 0usize, 0usize, 0usize, 0usize, 0usize, 0usize);
 
-    let mut iter = client.iter_messages(peer);
+    let mut iter = client.iter_messages(archive_peer);
     let mut capped_post_drain: Option<CappedPostDrain> = None;
+    let mut history_interrupted = false;
     loop {
         let msg = match tokio::time::timeout(MESSAGE_ITERATION_TIMEOUT, iter.next()).await {
             Ok(Ok(Some(message))) => message,
             Ok(Ok(None)) => break,
             Ok(Err(error)) => {
                 tracing::warn!("MTProto: stopped walking channel history after an error: {error}");
+                history_interrupted = true;
                 break;
             }
             Err(_) => {
@@ -1398,6 +1568,7 @@ async fn enrich(posts: &mut [Post], s: &Settings, discussions_synced: &mut bool)
                     "MTProto: stopped walking channel history after waiting {} seconds; preserving the completed image batch",
                     MESSAGE_ITERATION_TIMEOUT.as_secs()
                 );
+                history_interrupted = true;
                 break;
             }
         };
@@ -1424,7 +1595,7 @@ async fn enrich(posts: &mut [Post], s: &Settings, discussions_synced: &mut bool)
                     cached.clone()
                 } else {
                     let resolved = resolve_forward_source(
-                        &client,
+                        client,
                         archive_input_peer.clone(),
                         id,
                         source_channel_id,
@@ -1487,8 +1658,7 @@ async fn enrich(posts: &mut [Post], s: &Settings, discussions_synced: &mut bool)
                         continue;
                     }
                     let dest = cache.join(format!("{id}.{}", audio_ext(mime)));
-                    if !download_optional_media_to_cache(&client, &media, &dest, id, "audio").await
-                    {
+                    if !download_optional_media_to_cache(client, &media, &dest, id, "audio").await {
                         continue;
                     }
                     // Original filename + full (untruncated) title/performer.
@@ -1515,22 +1685,50 @@ async fn enrich(posts: &mut [Post], s: &Settings, discussions_synced: &mut bool)
                         // A live YouTube/Instagram embed stands in for the video — skip
                         // the (large) download unless keep_media is set. Instagram only
                         // counts when its embed is enabled (opt-in).
-                        let embed_replaces = !s.keep_media
-                            && ((posts[pi].youtube.is_some() && !posts[pi].youtube_dead)
-                                || (s.instagram
-                                    && posts[pi].instagram.is_some()
-                                    && !posts[pi].instagram_dead));
+                        let embed_replaces =
+                            embed_replaces_video(&posts[pi], s.keep_media, s.instagram);
                         if has_poster && !embed_replaces {
-                            let dest = cache.join(format!("{id}.{}", video_ext(mime)));
-                            if !download_optional_media_to_cache(
-                                &client, &media, &dest, id, "video",
-                            )
-                            .await
+                            let seen_index = {
+                                let count = video_seen_for.entry(pi).or_insert(0);
+                                let current = *count;
+                                *count += 1;
+                                current
+                            };
+                            let ext = video_ext(mime);
+                            if let Some((slot, archived)) =
+                                video_release_base.as_deref().and_then(|base| {
+                                    confirmed_released_video(
+                                        &posts[pi],
+                                        seen_index,
+                                        ext,
+                                        doc.size(),
+                                        base,
+                                        &media_releases,
+                                    )
+                                })
                             {
-                                continue;
+                                video_for
+                                    .entry(pi)
+                                    .or_default()
+                                    .push((id, Some(slot), archived));
+                                n_video += 1;
+                                n_reused_video += 1;
+                            } else {
+                                let dest = cache.join(format!("{id}.{ext}"));
+                                if !download_optional_media_to_cache(
+                                    client, &media, &dest, id, "video",
+                                )
+                                .await
+                                {
+                                    continue;
+                                }
+                                video_for.entry(pi).or_default().push((
+                                    id,
+                                    None,
+                                    ArchivedVideo::Local(dest),
+                                ));
+                                n_video += 1;
                             }
-                            video_for.entry(pi).or_default().push((id, dest));
-                            n_video += 1;
                         }
                     }
                 } else if let Some(image_extension) = photos
@@ -1557,7 +1755,7 @@ async fn enrich(posts: &mut [Post], s: &Settings, discussions_synced: &mut bool)
                         })
                     });
                     let image = match archive_image(
-                        &client,
+                        client,
                         &media,
                         &s.site,
                         &cache,
@@ -1591,7 +1789,7 @@ async fn enrich(posts: &mut [Post], s: &Settings, discussions_synced: &mut bool)
                     // MTPROTO_IMAGES is off — archive it as a downloadable file.
                     let name = doc.name().trim().to_string();
                     let dest = cache.join(format!("{id}.{}", file_ext(&name)));
-                    if !download_optional_media_to_cache(&client, &media, &dest, id, "attachment")
+                    if !download_optional_media_to_cache(client, &media, &dest, id, "attachment")
                         .await
                     {
                         continue;
@@ -1608,7 +1806,7 @@ async fn enrich(posts: &mut [Post], s: &Settings, discussions_synced: &mut bool)
                     continue;
                 }
                 let image = match archive_image(
-                    &client,
+                    client,
                     &media,
                     &s.site,
                     &cache,
@@ -1677,17 +1875,10 @@ async fn enrich(posts: &mut [Post], s: &Settings, discussions_synced: &mut bool)
             &mut release_manifest_dirty,
         );
     }
-    // Replace each poster-only video with the fetched original, in id order.
-    for (pi, mut items) in video_for {
-        items.sort_by_key(|(id, _)| *id);
-        let mut originals = items.into_iter().map(|(_, p)| p);
-        for m in posts[pi].media.iter_mut() {
-            if matches!(m, Media::VideoPoster { .. }) {
-                if let Some(path) = originals.next() {
-                    *m = Media::LocalVideo { path };
-                }
-            }
-        }
+    // Replace each poster-only video with the confirmed Release asset or
+    // freshly downloaded original.
+    for (pi, items) in video_for {
+        apply_video_archives(&mut posts[pi].media, items);
     }
     // Replace each "(not archived)" image document with the fetched original.
     // Message ordering disambiguates duplicate filenames and deferred slots.
@@ -1720,7 +1911,7 @@ async fn enrich(posts: &mut [Post], s: &Settings, discussions_synced: &mut bool)
     }
     // Resolve custom-emoji reactions to their unicode `alt` glyph (one batch),
     // then attach each post's reactions.
-    let alt = resolve_custom_emoji_alts(&client, &mut custom_emoji_ids).await;
+    let alt = resolve_custom_emoji_alts(client, &mut custom_emoji_ids).await;
     let mut n_reactions = 0usize;
     for (pi, raw) in raw_reactions {
         let resolved: Vec<(String, u64)> = raw
@@ -1741,6 +1932,11 @@ async fn enrich(posts: &mut [Post], s: &Settings, discussions_synced: &mut bool)
          {n_doc_image} image file(s), {n_video} video(s), {n_file} attachment(s), \
         {n_reactions} post(s) with reactions"
     );
+    if n_reused_video > 0 {
+        tracing::info!(
+            "MTProto: reused {n_reused_video} video(s) already confirmed in GitHub Releases"
+        );
+    }
     if n_deferred_image > 0 {
         tracing::info!(
             "MTProto: deferred {n_deferred_image} original image(s) to a later backfill run"
@@ -1757,7 +1953,7 @@ async fn enrich(posts: &mut [Post], s: &Settings, discussions_synced: &mut bool)
                 .len()
         );
     }
-    Ok(())
+    Ok(history_interrupted)
 }
 
 /// A label above the player from the audio track's title (+ performer). Used
@@ -2909,5 +3105,359 @@ mod tests {
         assert!(!pinterest_photo_is_hidden(
             true, false, true, true, false, 2
         ));
+    }
+
+    fn video_test_post(id: u64, media: Vec<Media>) -> Post {
+        use chrono::TimeZone;
+        Post {
+            primary_id: id,
+            ids: vec![id],
+            channel: "chan".into(),
+            date: chrono::FixedOffset::east_opt(0)
+                .unwrap()
+                .timestamp_opt(1_700_000_000, 0)
+                .unwrap(),
+            author: None,
+            forwarded_from: None,
+            forwarded_from_id: None,
+            reply: None,
+            poll: None,
+            body_md: String::new(),
+            tags: vec![],
+            comment_tags: vec![],
+            media,
+            views: None,
+            edited: false,
+            reactions: vec![],
+            links: vec![],
+            youtube: None,
+            apple_podcast: None,
+            yandex_music: None,
+            instagram: None,
+            spotify: None,
+            pinterest: None,
+            youtube_dead: false,
+            youtube_watchable: false,
+            apple_dead: false,
+            yandex_dead: false,
+            instagram_dead: false,
+            spotify_dead: false,
+            pinterest_dead: false,
+            pinterest_live: false,
+            genius_song_id: None,
+            bandcamp: None,
+            vk_playlist: None,
+            related: vec![],
+            wikidata_html: vec![],
+        }
+    }
+
+    #[test]
+    fn confirmed_released_video_requires_exact_size_extension_and_slot() {
+        let base = "https://github.com/o/r/releases/download/media";
+        let inv = BTreeMap::from([
+            ("2295-01.mp4".into(), 18_459_966),
+            ("1406-02.mov".into(), 7_510_630),
+            ("500-01.mp4".into(), 1_000),
+            ("500-02.mp4".into(), 2_000),
+        ]);
+
+        let p2295 = video_test_post(
+            2295,
+            vec![Media::VideoPoster {
+                poster: None,
+                duration: Some("1:19".into()),
+            }],
+        );
+        assert_eq!(
+            confirmed_released_video(&p2295, 0, "mp4", 18_459_966, base, &inv),
+            Some((
+                1,
+                ArchivedVideo::Release {
+                    url: format!("{base}/2295-01.mp4"),
+                    filename: "2295-01.mp4".into(),
+                    bytes: 18_459_966,
+                }
+            ))
+        );
+        // Byte-length mismatch (e.g. edited post with replaced video) must re-download.
+        assert_eq!(
+            confirmed_released_video(&p2295, 0, "mp4", 18_459_967, base, &inv),
+            None
+        );
+        // Extension mismatch must re-download.
+        assert_eq!(
+            confirmed_released_video(&p2295, 0, "mov", 18_459_966, base, &inv),
+            None
+        );
+
+        // Video after photo uses slot 2.
+        let p1406 = video_test_post(
+            1406,
+            vec![
+                Media::Photo {
+                    url: "https://cdn/p.jpg".into(),
+                    key: None,
+                },
+                Media::VideoPoster {
+                    poster: None,
+                    duration: None,
+                },
+            ],
+        );
+        assert_eq!(
+            confirmed_released_video(&p1406, 0, "mov", 7_510_630, base, &inv).map(|(slot, _)| slot),
+            Some(2)
+        );
+
+        // Two poster videos walked in descending ID order map seen 0 → slot 2, seen 1 → slot 1.
+        let p500 = video_test_post(
+            500,
+            vec![
+                Media::VideoPoster {
+                    poster: None,
+                    duration: None,
+                },
+                Media::VideoPoster {
+                    poster: None,
+                    duration: None,
+                },
+            ],
+        );
+        assert_eq!(
+            confirmed_released_video(&p500, 0, "mp4", 2_000, base, &inv).map(|(slot, _)| slot),
+            Some(2)
+        );
+        assert_eq!(
+            confirmed_released_video(&p500, 1, "mp4", 1_000, base, &inv).map(|(slot, _)| slot),
+            Some(1)
+        );
+
+        // Mixed web Video + VideoPoster is rejected to avoid slot ambiguity.
+        let mixed = video_test_post(
+            500,
+            vec![
+                Media::Video {
+                    url: "https://cdn/v.mp4".into(),
+                },
+                Media::VideoPoster {
+                    poster: None,
+                    duration: None,
+                },
+            ],
+        );
+        assert_eq!(
+            confirmed_released_video(&mixed, 0, "mp4", 2_000, base, &inv),
+            None
+        );
+
+        // Preceding audio DocumentRef may be removed by audio_for, shifting slots → rejected.
+        let with_audio = video_test_post(
+            1406,
+            vec![
+                Media::DocumentRef {
+                    filename: "track.mp3".into(),
+                    message_id: None,
+                },
+                Media::VideoPoster {
+                    poster: None,
+                    duration: None,
+                },
+            ],
+        );
+        assert_eq!(
+            confirmed_released_video(&with_audio, 0, "mov", 7_510_630, base, &inv),
+            None
+        );
+    }
+
+    #[test]
+    fn apply_video_archives_keeps_slot_alignment_when_interrupted_or_mixed() {
+        let mut interrupted = vec![
+            Media::VideoPoster {
+                poster: None,
+                duration: None,
+            },
+            Media::VideoPoster {
+                poster: None,
+                duration: None,
+            },
+        ];
+        // Only the second video (slot 2) was seen before an interrupted walk.
+        apply_video_archives(
+            &mut interrupted,
+            vec![(
+                501,
+                Some(2),
+                ArchivedVideo::Release {
+                    url: "https://release/500-02.mp4".into(),
+                    filename: "500-02.mp4".into(),
+                    bytes: 2_000,
+                },
+            )],
+        );
+        assert!(matches!(&interrupted[0], Media::VideoPoster { .. }));
+        assert!(matches!(
+            &interrupted[1],
+            Media::ReleaseVideo { filename, bytes, .. }
+                if filename == "500-02.mp4" && *bytes == 2_000
+        ));
+
+        // Mixed: slot 2 reused from Release, slot 1 freshly downloaded locally.
+        let mut mixed = vec![
+            Media::VideoPoster {
+                poster: None,
+                duration: None,
+            },
+            Media::VideoPoster {
+                poster: None,
+                duration: None,
+            },
+        ];
+        apply_video_archives(
+            &mut mixed,
+            vec![
+                (
+                    501,
+                    Some(2),
+                    ArchivedVideo::Release {
+                        url: "https://release/500-02.mp4".into(),
+                        filename: "500-02.mp4".into(),
+                        bytes: 2_000,
+                    },
+                ),
+                (
+                    500,
+                    None,
+                    ArchivedVideo::Local(PathBuf::from("/tmp/500.mp4")),
+                ),
+            ],
+        );
+        assert!(matches!(
+            &mixed[0],
+            Media::LocalVideo { path } if path == Path::new("/tmp/500.mp4")
+        ));
+        assert!(matches!(
+            &mixed[1],
+            Media::ReleaseVideo { filename, .. } if filename == "500-02.mp4"
+        ));
+    }
+
+    #[tokio::test]
+    async fn discussion_timeout_or_flood_wait_never_discards_media_enrichment() {
+        struct FakeEnrich {
+            posts: Vec<Post>,
+            media_result: Option<Result<bool>>,
+            discussion_result: std::sync::Mutex<Option<Result<()>>>,
+            order: std::sync::Mutex<Vec<&'static str>>,
+        }
+
+        impl EnrichPhases for FakeEnrich {
+            async fn enrich_media(&mut self) -> Result<bool> {
+                self.order.lock().unwrap().push("media");
+                let res = self.media_result.take().unwrap();
+                if res.is_ok() {
+                    if let Some(post) = self.posts.first_mut() {
+                        if let Some(first) = post.media.first_mut() {
+                            *first = Media::LocalVideo {
+                                path: PathBuf::from("/tmp/2295.mp4"),
+                            };
+                        }
+                    }
+                }
+                res
+            }
+
+            async fn sync_discussions(&self) -> Result<()> {
+                self.order.lock().unwrap().push("discussions");
+                if let Some(post) = self.posts.first() {
+                    if let Some(first) = post.media.first() {
+                        assert!(matches!(first, Media::LocalVideo { .. }));
+                    }
+                }
+                self.discussion_result.lock().unwrap().take().unwrap()
+            }
+        }
+
+        let timeout_err = tokio::time::timeout(Duration::ZERO, std::future::pending::<()>())
+            .await
+            .unwrap_err();
+        let flood_err = anyhow::Error::from(grammers_mtsender::InvocationError::Rpc(
+            grammers_mtsender::RpcError::from(tl::types::RpcError {
+                error_code: 420,
+                error_message: "FLOOD_WAIT_18".into(),
+            }),
+        ));
+
+        for discussion_err in [
+            anyhow::Error::from(timeout_err).context("discussion fetch timed out"),
+            flood_err,
+        ] {
+            let mut fake = FakeEnrich {
+                posts: vec![video_test_post(
+                    2295,
+                    vec![Media::VideoPoster {
+                        poster: Some("https://cdn/01.jpg".into()),
+                        duration: Some("1:19".into()),
+                    }],
+                )],
+                media_result: Some(Ok(false)),
+                discussion_result: std::sync::Mutex::new(Some(Err(discussion_err))),
+                order: std::sync::Mutex::new(Vec::new()),
+            };
+            let mut synced = false;
+            run_enrich_phases(&mut fake, true, &mut synced)
+                .await
+                .expect("discussion failure must not abort media enrichment");
+
+            assert_eq!(*fake.order.lock().unwrap(), vec!["media", "discussions"]);
+            assert!(synced);
+            assert!(matches!(
+                &fake.posts[0].media[0],
+                Media::LocalVideo { path } if path == Path::new("/tmp/2295.mp4")
+            ));
+        }
+
+        // An interrupted media walk preserves collected media and skips discussions.
+        let mut interrupted = FakeEnrich {
+            posts: vec![video_test_post(2295, vec![])],
+            media_result: Some(Ok(true)),
+            discussion_result: std::sync::Mutex::new(Some(Ok(()))),
+            order: std::sync::Mutex::new(Vec::new()),
+        };
+        let mut synced = false;
+        run_enrich_phases(&mut interrupted, true, &mut synced)
+            .await
+            .unwrap();
+        assert_eq!(*interrupted.order.lock().unwrap(), vec!["media"]);
+        assert!(!synced);
+
+        // Disabled discussions skips discussion sync even after a clean media walk.
+        let mut disabled = FakeEnrich {
+            posts: vec![video_test_post(2295, vec![])],
+            media_result: Some(Ok(false)),
+            discussion_result: std::sync::Mutex::new(Some(Ok(()))),
+            order: std::sync::Mutex::new(Vec::new()),
+        };
+        let mut synced = false;
+        run_enrich_phases(&mut disabled, false, &mut synced)
+            .await
+            .unwrap();
+        assert_eq!(*disabled.order.lock().unwrap(), vec!["media"]);
+        assert!(!synced);
+
+        // A media-phase error propagates without running discussions.
+        let mut failed_media = FakeEnrich {
+            posts: vec![video_test_post(2295, vec![])],
+            media_result: Some(Err(anyhow!("media error"))),
+            discussion_result: std::sync::Mutex::new(Some(Ok(()))),
+            order: std::sync::Mutex::new(Vec::new()),
+        };
+        let mut synced = false;
+        assert!(run_enrich_phases(&mut failed_media, true, &mut synced)
+            .await
+            .is_err());
+        assert_eq!(*failed_media.order.lock().unwrap(), vec!["media"]);
+        assert!(!synced);
     }
 }

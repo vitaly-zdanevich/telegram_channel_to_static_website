@@ -165,6 +165,7 @@ mod tests {
             index_md: "+++\ntitle = 'Post'\n[extra]\nid = 1\n[[extra.related]]\nlabel = 'Other'\n+++\n\nOriginal body\n".into(),
             og_image: None,
             downloads: vec![],
+            release_videos: vec![],
         }
     }
 

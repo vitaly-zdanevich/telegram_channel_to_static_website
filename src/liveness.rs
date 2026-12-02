@@ -348,9 +348,15 @@ fn post_link(base_url: &str, id: u64) -> String {
 
 fn has_video(media: &[crate::model::Media]) -> bool {
     use crate::model::Media;
-    media
-        .iter()
-        .any(|m| matches!(m, Media::Video { .. } | Media::VideoPoster { .. }))
+    media.iter().any(|m| {
+        matches!(
+            m,
+            Media::Video { .. }
+                | Media::VideoPoster { .. }
+                | Media::LocalVideo { .. }
+                | Media::ReleaseVideo { .. }
+        )
+    })
 }
 
 /// Mark posts whose Spotify track/album is removed (oEmbed 404), so the link is

@@ -994,10 +994,12 @@ fn zola_build_produces_expected_html() {
     // Auto-tag posts with a playable video #video (mirrors main::run) so the
     // {{ tag(t="video") }} their body emits resolves against the taxonomy.
     for p in &mut posts {
-        let has_video = p
-            .media
-            .iter()
-            .any(|m| matches!(m, Media::Video { .. } | Media::LocalVideo { .. }));
+        let has_video = p.media.iter().any(|m| {
+            matches!(
+                m,
+                Media::Video { .. } | Media::LocalVideo { .. } | Media::ReleaseVideo { .. }
+            )
+        });
         if has_video && !p.tags.iter().any(|t| t == "video") {
             p.tags.push("video".to_string());
         }
@@ -1644,6 +1646,128 @@ fn about_page_renders_tooltip_and_mtproto_link() {
         about.contains("https://github.com/Lonami/grammers"),
         "MTProto link missing:\n{about}"
     );
+
+    let _ = fs::remove_dir_all(&dir);
+}
+
+#[test]
+fn poster_only_video_reuses_confirmed_release_without_mtproto() {
+    let dir =
+        std::env::temp_dir().join(format!("tg2zola-e2e-release-video-{}", std::process::id()));
+    let _ = fs::remove_dir_all(&dir);
+    fs::create_dir_all(&dir).unwrap();
+    fs::write(
+        dir.join(crate::media::RELEASE_INVENTORY_FILE),
+        "media\t2295-01.mp4\t18459966\n",
+    )
+    .unwrap();
+
+    let mut s = settings(dir.clone());
+    s.repo_url = "https://github.com/o/r".into();
+    s.video_releases = true;
+    s.instagram = false;
+
+    let mut posts = vec![post(
+        2295,
+        "By sergeyprihodko, source",
+        &["art"],
+        vec![Media::VideoPoster {
+            poster: Some("https://cdn.example/01.jpg".into()),
+            duration: Some("1:19".into()),
+        }],
+        None,
+        Some("https://www.instagram.com/p/DeyueN0tucw/"),
+    )];
+
+    let reused = crate::media::reuse_released_videos(&mut posts, &s);
+    assert_eq!(reused, 1);
+
+    for p in &mut posts {
+        let has_video = p.media.iter().any(|m| {
+            matches!(
+                m,
+                Media::Video { .. } | Media::LocalVideo { .. } | Media::ReleaseVideo { .. }
+            )
+        });
+        if has_video && !p.tags.iter().any(|t| t == "video") {
+            p.tags.push("video".to_string());
+        }
+    }
+    assert!(posts[0].tags.iter().any(|t| t == "video"));
+
+    let rewriter = render::LinkRewriter::new(&s.channel, &posts);
+    let ui = crate::i18n::ui(&s.language);
+    let video_release_base = crate::media::video_release_base(&s);
+    let rendered: Vec<RenderedPost> = posts
+        .iter()
+        .map(|p| {
+            render::render_post(
+                p,
+                &rewriter,
+                false,
+                None,
+                None,
+                &render::RenderOpts {
+                    ui: &ui,
+                    title_max: s.title_max_len,
+                    derive_titles: false,
+                    strip_title: false,
+                    keep_media: s.keep_media,
+                    spotify: false,
+                    instagram: s.instagram,
+                    pinterest: false,
+                    pinterest_keep_image: false,
+                    video_releases: video_release_base.as_deref(),
+                    carousel: false,
+                },
+            )
+        })
+        .collect();
+
+    let expected_url = "https://github.com/o/r/releases/download/media/2295-01.mp4";
+    assert!(rendered[0].downloads.is_empty());
+    assert_eq!(rendered[0].release_videos.len(), 1);
+    assert_eq!(rendered[0].release_videos[0].url, expected_url);
+    assert!(rendered[0]
+        .index_md
+        .contains(&format!("{{{{ video_ext(url=\"{expected_url}\") }}}}")));
+    assert!(!rendered[0].index_md.contains("![video]"));
+    assert!(!rendered[0].index_md.contains("▶ video"));
+
+    let tag_counts = vec![("art".to_string(), 1), ("video".to_string(), 1)];
+    let days = vec![DayMeta {
+        day: posts[0].date.format("%Y-%m-%d").to_string(),
+        count: 1,
+        tags: vec!["art".into(), "video".into()],
+    }];
+    site::scaffold(&s, None, &tag_counts, &[], &days, &[]).expect("scaffold");
+    site::write_site(&s, &rendered).expect("write_site");
+    crate::integrity::require_release_media(&s.site, rendered.iter())
+        .expect("confirmed remote video must pass release integrity check");
+
+    let episodes = crate::video_episodes(&posts, &rendered, &s, video_release_base.as_deref());
+    assert_eq!(episodes.len(), 1);
+    assert_eq!(episodes[0].url, expected_url);
+    assert_eq!(episodes[0].length, 18_459_966);
+    assert_eq!(episodes[0].mime, "video/mp4");
+
+    if zola_ready() {
+        let out = Command::new("zola")
+            .arg("--root")
+            .arg(&s.site)
+            .arg("build")
+            .output()
+            .expect("run zola");
+        assert!(
+            out.status.success(),
+            "zola build failed:\n{}",
+            String::from_utf8_lossy(&out.stderr)
+        );
+        let html = fs::read_to_string(s.site.join("public/posts/2295/index.html")).expect("html");
+        assert!(html.contains("<video"), "video element missing:\n{html}");
+        assert!(html.contains(expected_url), "release URL missing:\n{html}");
+        assert!(!html.contains("▶ video"), "poster fallback leaked:\n{html}");
+    }
 
     let _ = fs::remove_dir_all(&dir);
 }

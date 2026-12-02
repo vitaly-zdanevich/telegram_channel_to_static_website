@@ -36,21 +36,27 @@ pub fn require_release_media<'a>(
     let staging = site.join(".video-releases");
     let mut missing = Vec::new();
     for post in posts {
-        for download in post.downloads.iter().filter(|download| download.release) {
-            let staged = staging.join(&download.filename);
+        let filenames = post
+            .downloads
+            .iter()
+            .filter(|download| download.release)
+            .map(|download| download.filename.as_str())
+            .chain(post.release_videos.iter().map(|rv| rv.filename.as_str()));
+        for filename in filenames {
+            let staged = staging.join(filename);
             // Any staged file takes precedence because CI uploads it with
             // --clobber: an empty file must not overwrite a valid remote asset.
             let available = match staged.metadata() {
                 Ok(meta) => meta.is_file() && meta.len() > 0,
                 Err(error) if error.kind() == std::io::ErrorKind::NotFound => {
-                    published.contains(download.filename.as_str())
+                    published.contains(filename)
                 }
                 Err(error) => return Err(error.into()),
             };
             if available {
                 continue;
             }
-            missing.push(format!("{}: {}", post.slug, download.filename));
+            missing.push(format!("{}: {filename}", post.slug));
         }
     }
     anyhow::ensure!(
@@ -161,6 +167,7 @@ mod tests {
                 local: None,
                 release: true,
             }],
+            release_videos: vec![],
         };
         let check = || require_release_media(&dir, [&post]);
         assert!(check().unwrap_err().to_string().contains("2190-01.mp4"));
@@ -190,6 +197,27 @@ mod tests {
             check().is_err(),
             "empty staging would clobber the remote asset"
         );
+        fs::remove_file(&staged).unwrap();
+
+        // Reused release_videos follow the same confirmation check.
+        let reused = crate::render::RenderedPost {
+            slug: "2026-11-22-2295".into(),
+            title: String::new(),
+            index_md: String::new(),
+            og_image: None,
+            downloads: vec![],
+            release_videos: vec![crate::render::ReleaseVideo {
+                url: "https://github.com/o/r/releases/download/media/2295-01.mp4".into(),
+                filename: "2295-01.mp4".into(),
+                bytes: 18_459_966,
+            }],
+        };
+        assert!(require_release_media(&dir, [&reused]).is_err());
+        write(
+            &inventory,
+            "media\t2190-01.mp4\t6464966\nmedia\t2295-01.mp4\t18459966\n",
+        );
+        require_release_media(&dir, [&post, &reused]).unwrap();
         fs::remove_dir_all(&dir).unwrap();
     }
 

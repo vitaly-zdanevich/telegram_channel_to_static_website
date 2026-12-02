@@ -4,8 +4,14 @@ use anyhow::{Context, Result};
 use futures::stream::{self, StreamExt};
 use once_cell::sync::Lazy;
 use regex::Regex;
+use std::collections::BTreeMap;
 use std::path::{Path, PathBuf};
 use std::time::Duration;
+
+/// Ephemeral GitHub Releases inventory written by CI before generation.
+pub const RELEASE_INVENTORY_FILE: &str = ".image-releases.remote.tsv";
+/// Video extensions emitted by MTProto video downloads (`video_ext`).
+const RELEASE_VIDEO_EXTS: &[&str] = &["mp4", "webm", "mov"];
 
 /// Total requests for a media file, including the initial attempt.
 const MEDIA_FETCH_ATTEMPTS: usize = 10;
@@ -380,6 +386,129 @@ fn media_retry_delay(base_delay: Duration, attempt: usize) -> Duration {
         .min(MEDIA_RETRY_MAX_DELAY)
 }
 
+/// GitHub Releases base URL for offloaded videos and `.tar.xz` archives, when
+/// enabled and backed by a GitHub repository.
+pub fn video_release_base(s: &crate::config::Settings) -> Option<String> {
+    (s.video_releases && s.repo_url.contains("github.com")).then(|| {
+        format!(
+            "{}/releases/download/media",
+            s.repo_url.trim_end_matches('/')
+        )
+    })
+}
+
+/// On by default: fetch/reuse full videos for posts the web preview shows only
+/// as a poster, unless disabled with `MTPROTO_VIDEOS=false`.
+pub fn want_videos() -> bool {
+    let value = std::env::var("MTPROTO_VIDEOS").ok();
+    videos_enabled(value.as_deref())
+}
+
+pub fn videos_enabled(value: Option<&str>) -> bool {
+    !matches!(
+        value.map(|v| v.trim().to_ascii_lowercase()).as_deref(),
+        Some("0" | "false" | "no" | "off")
+    )
+}
+
+/// True when a live YouTube or opt-in Instagram embed replaces attached videos.
+pub fn embed_replaces_video(post: &crate::model::Post, keep_media: bool, instagram: bool) -> bool {
+    !keep_media
+        && ((post.youtube.is_some() && !post.youtube_dead)
+            || (instagram && post.instagram.is_some() && !post.instagram_dead))
+}
+
+/// Load confirmed non-empty `media` GitHub Release assets from CI's inventory.
+pub fn load_media_release_inventory(site: &Path) -> BTreeMap<String, u64> {
+    let Ok(raw) = std::fs::read_to_string(site.join(RELEASE_INVENTORY_FILE)) else {
+        return BTreeMap::new();
+    };
+    raw.lines()
+        .filter_map(|line| {
+            let mut fields = line.split('\t');
+            let tag = fields.next()?;
+            let asset = fields.next()?;
+            let bytes = fields.next()?.parse::<u64>().ok()?;
+            (tag == "media" && !asset.is_empty() && bytes > 0 && fields.next().is_none())
+                .then(|| (asset.to_string(), bytes))
+        })
+        .collect()
+}
+
+/// Look up a unique confirmed video asset `{primary_id}-{slot:02}.{ext}` in the
+/// `media` Release inventory. Returns `None` when absent or ambiguous across
+/// extensions so fallback never guesses.
+pub fn find_released_video(
+    inventory: &BTreeMap<String, u64>,
+    primary_id: u64,
+    slot: usize,
+) -> Option<(String, u64)> {
+    let mut found = None;
+    for ext in RELEASE_VIDEO_EXTS {
+        let candidate = format!("{primary_id}-{slot:02}.{ext}");
+        if let Some(&bytes) = inventory.get(&candidate) {
+            if bytes == 0 || found.is_some() {
+                return None;
+            }
+            found = Some((candidate, bytes));
+        }
+    }
+    found
+}
+
+/// Replace any remaining poster-only videos with already-confirmed `media`
+/// GitHub Release assets. Runs after optional MTProto enrichment so videos stay
+/// playable even when MTProto is unavailable, skipped, or stops early on a
+/// backfill cap.
+pub fn reuse_released_videos(
+    posts: &mut [crate::model::Post],
+    s: &crate::config::Settings,
+) -> usize {
+    if !want_videos() {
+        return 0;
+    }
+    let Some(base) = video_release_base(s) else {
+        return 0;
+    };
+    let inventory = load_media_release_inventory(&s.site);
+    if inventory.is_empty() {
+        return 0;
+    }
+    reuse_released_videos_with_inventory(posts, &base, &inventory, s.keep_media, s.instagram)
+}
+
+fn reuse_released_videos_with_inventory(
+    posts: &mut [crate::model::Post],
+    base: &str,
+    inventory: &BTreeMap<String, u64>,
+    keep_media: bool,
+    instagram: bool,
+) -> usize {
+    let base = base.trim_end_matches('/');
+    let mut reused = 0;
+    for post in posts {
+        if embed_replaces_video(post, keep_media, instagram) {
+            continue;
+        }
+        for (i, item) in post.media.iter_mut().enumerate() {
+            if !matches!(item, crate::model::Media::VideoPoster { .. }) {
+                continue;
+            }
+            let Some((filename, bytes)) = find_released_video(inventory, post.primary_id, i + 1)
+            else {
+                continue;
+            };
+            *item = crate::model::Media::ReleaseVideo {
+                url: format!("{base}/{filename}"),
+                filename,
+                bytes,
+            };
+            reused += 1;
+        }
+    }
+    reused
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -746,5 +875,219 @@ mod tests {
             .unwrap();
         // The mock's expect(1) is verified when `server` drops.
         let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    fn test_post(id: u64, media: Vec<crate::model::Media>) -> crate::model::Post {
+        use chrono::TimeZone;
+        crate::model::Post {
+            primary_id: id,
+            ids: vec![id],
+            channel: "chan".into(),
+            date: chrono::FixedOffset::east_opt(0)
+                .unwrap()
+                .timestamp_opt(1_700_000_000, 0)
+                .unwrap(),
+            author: None,
+            forwarded_from: None,
+            forwarded_from_id: None,
+            reply: None,
+            poll: None,
+            body_md: String::new(),
+            tags: vec![],
+            comment_tags: vec![],
+            media,
+            views: None,
+            edited: false,
+            reactions: vec![],
+            links: vec![],
+            youtube: None,
+            apple_podcast: None,
+            yandex_music: None,
+            instagram: None,
+            spotify: None,
+            pinterest: None,
+            youtube_dead: false,
+            youtube_watchable: false,
+            apple_dead: false,
+            yandex_dead: false,
+            instagram_dead: false,
+            spotify_dead: false,
+            pinterest_dead: false,
+            pinterest_live: false,
+            genius_song_id: None,
+            bandcamp: None,
+            vk_playlist: None,
+            related: vec![],
+            wikidata_html: vec![],
+        }
+    }
+
+    #[test]
+    fn media_release_inventory_loads_only_nonempty_media_rows() {
+        let dir = std::env::temp_dir().join(format!("tg2-media-inv-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        std::fs::write(
+            dir.join(RELEASE_INVENTORY_FILE),
+            concat!(
+                "media\t2295-01.mp4\t18459966\n",
+                "media\t176-01.mov\t310293498\n",
+                "media\tempty.mp4\t0\n",
+                "images-2000\t2295-01.mp4\t999\n",
+                "media\tbad-cols.mp4\t10\textra\n",
+                "media\tnot-a-number.mp4\tabc\n",
+                "malformed\n",
+            ),
+        )
+        .unwrap();
+
+        let inv = load_media_release_inventory(&dir);
+        assert_eq!(inv.len(), 2);
+        assert_eq!(inv.get("2295-01.mp4"), Some(&18_459_966));
+        assert_eq!(inv.get("176-01.mov"), Some(&310_293_498));
+        std::fs::remove_dir_all(&dir).unwrap();
+    }
+
+    #[test]
+    fn find_released_video_matches_unique_extension_and_rejects_ambiguity() {
+        let inv = BTreeMap::from([
+            ("2295-01.mp4".into(), 18_459_966),
+            ("176-01.mov".into(), 310_293_498),
+            ("1406-02.webm".into(), 7_510_630),
+            ("999-01.mp4".into(), 100),
+            ("999-01.mov".into(), 200),
+        ]);
+        assert_eq!(
+            find_released_video(&inv, 2295, 1),
+            Some(("2295-01.mp4".into(), 18_459_966))
+        );
+        assert_eq!(
+            find_released_video(&inv, 176, 1),
+            Some(("176-01.mov".into(), 310_293_498))
+        );
+        assert_eq!(
+            find_released_video(&inv, 1406, 2),
+            Some(("1406-02.webm".into(), 7_510_630))
+        );
+        assert_eq!(find_released_video(&inv, 1406, 1), None);
+        // Ambiguous mp4 + mov at the same slot must not guess.
+        assert_eq!(find_released_video(&inv, 999, 1), None);
+    }
+
+    #[test]
+    fn reuse_released_videos_restores_posters_and_respects_embeds() {
+        use crate::model::Media;
+        let inv = BTreeMap::from([
+            ("2295-01.mp4".into(), 18_459_966),
+            ("1406-02.mov".into(), 7_510_630),
+            ("300-01.mp4".into(), 5_000_000),
+            ("301-01.mp4".into(), 6_000_000),
+        ]);
+        let base = "https://github.com/o/r/releases/download/media";
+
+        let mut p2295 = test_post(
+            2295,
+            vec![Media::VideoPoster {
+                poster: Some("https://cdn.example/poster.jpg".into()),
+                duration: Some("1:19".into()),
+            }],
+        );
+        // Instagram link present, but opt-in instagram embed is off → still reuse.
+        p2295.instagram = Some("https://www.instagram.com/p/DeyueN0tucw/".into());
+
+        // Slot 2 after a photo → must match 1406-02.mov, keeping photo untouched.
+        let p1406 = test_post(
+            1406,
+            vec![
+                Media::Photo {
+                    url: "https://cdn.example/p.jpg".into(),
+                    key: Some("k".into()),
+                },
+                Media::VideoPoster {
+                    poster: None,
+                    duration: None,
+                },
+            ],
+        );
+
+        // Live YouTube link with keep_media = false → skip reuse.
+        let mut p300 = test_post(
+            300,
+            vec![Media::VideoPoster {
+                poster: None,
+                duration: None,
+            }],
+        );
+        p300.youtube = Some("dQw4w9WgXcQ".into());
+
+        // Dead YouTube link → reuse restored video.
+        let mut p301 = test_post(
+            301,
+            vec![Media::VideoPoster {
+                poster: None,
+                duration: None,
+            }],
+        );
+        p301.youtube = Some("deadVideoId".into());
+        p301.youtube_dead = true;
+
+        let mut posts = vec![p2295, p1406, p300, p301];
+        let reused = reuse_released_videos_with_inventory(&mut posts, base, &inv, false, false);
+        assert_eq!(reused, 3);
+
+        assert!(matches!(
+            &posts[0].media[0],
+            Media::ReleaseVideo { url, filename, bytes }
+                if url == "https://github.com/o/r/releases/download/media/2295-01.mp4"
+                    && filename == "2295-01.mp4"
+                    && *bytes == 18_459_966
+        ));
+        assert!(matches!(&posts[1].media[0], Media::Photo { .. }));
+        assert!(matches!(
+            &posts[1].media[1],
+            Media::ReleaseVideo { filename, bytes, .. }
+                if filename == "1406-02.mov" && *bytes == 7_510_630
+        ));
+        assert!(matches!(&posts[2].media[0], Media::VideoPoster { .. }));
+        assert!(matches!(
+            &posts[3].media[0],
+            Media::ReleaseVideo { filename, .. } if filename == "301-01.mp4"
+        ));
+
+        // When opt-in instagram embed IS enabled, live IG skips reuse unless keep_media.
+        let mut ig = test_post(
+            2295,
+            vec![Media::VideoPoster {
+                poster: None,
+                duration: None,
+            }],
+        );
+        ig.instagram = Some("https://www.instagram.com/p/DeyueN0tucw/".into());
+        assert_eq!(
+            reuse_released_videos_with_inventory(
+                std::slice::from_mut(&mut ig),
+                base,
+                &inv,
+                false,
+                true
+            ),
+            0
+        );
+        assert_eq!(
+            reuse_released_videos_with_inventory(
+                std::slice::from_mut(&mut ig),
+                base,
+                &inv,
+                true,
+                true
+            ),
+            1
+        );
+
+        assert!(videos_enabled(None));
+        assert!(videos_enabled(Some("true")));
+        for off in ["0", "false", "FALSE", " no ", "off"] {
+            assert!(!videos_enabled(Some(off)), "{off}");
+        }
     }
 }

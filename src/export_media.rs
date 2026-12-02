@@ -79,6 +79,23 @@ pub async fn prepare(
             files.push(ExportFile { filename, path });
         }
 
+        for video in &rendered.release_videos {
+            let Some(filename) = safe_filename(&video.filename) else {
+                tracing::warn!(
+                    "export: ignoring unsafe release video filename {:?}",
+                    video.filename
+                );
+                continue;
+            };
+            let staged = site.join(".video-releases").join(&filename);
+            let path = if staged.is_file() {
+                staged
+            } else {
+                cached_release_path(site, &video.url, &filename, &mut remote_paths, &mut jobs)
+            };
+            files.push(ExportFile { filename, path });
+        }
+
         for media in &post.media {
             let Media::ReleasePhoto { url } = media else {
                 continue;
@@ -276,6 +293,7 @@ mod tests {
             index_md: String::new(),
             og_image: None,
             downloads,
+            release_videos: vec![],
         }
     }
 
@@ -418,5 +436,51 @@ mod tests {
         assert_eq!(mime_for_filename("clip.mov"), "video/quicktime");
         assert_eq!(mime_for_filename("voice.opus"), "audio/opus");
         assert_eq!(mime_for_filename("archive.tar.xz"), "application/x-xz");
+    }
+
+    #[tokio::test]
+    async fn release_videos_export_from_remote_release_url() {
+        let server = MockServer::start().await;
+        Mock::given(method("GET"))
+            .and(path("/releases/download/media/2295-01.mp4"))
+            .respond_with(ResponseTemplate::new(200).set_body_bytes(b"reused-video-bytes"))
+            .expect(1)
+            .mount(&server)
+            .await;
+
+        let site = temp_dir("release-video");
+        let video_url = format!("{}/releases/download/media/2295-01.mp4", server.uri());
+        let posts = [post(vec![Media::ReleaseVideo {
+            url: video_url.clone(),
+            filename: "2295-01.mp4".into(),
+            bytes: 18,
+        }])];
+        let mut rendered_post = rendered(vec![]);
+        rendered_post
+            .release_videos
+            .push(crate::render::ReleaseVideo {
+                url: video_url,
+                filename: "2295-01.mp4".into(),
+                bytes: 18,
+            });
+
+        let files = prepare(
+            &reqwest::Client::new(),
+            &posts,
+            &[rendered_post],
+            &site,
+            None,
+            2,
+        )
+        .await
+        .unwrap();
+
+        assert_eq!(files[0].len(), 1);
+        assert_eq!(files[0][0].filename, "2295-01.mp4");
+        assert_eq!(
+            std::fs::read(&files[0][0].path).unwrap(),
+            b"reused-video-bytes"
+        );
+        std::fs::remove_dir_all(site).unwrap();
     }
 }

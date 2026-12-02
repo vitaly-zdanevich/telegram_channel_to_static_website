@@ -933,6 +933,14 @@ async fn run(mut s: Settings, init_site: bool) -> Result<()> {
     #[cfg(not(feature = "mtproto"))]
     let (mtproto_used, mtproto_discussions_synced) = (false, false);
 
+    // Reuse already-confirmed `media` Release videos for any remaining
+    // poster-only videos (when MTProto is unconfigured, skipped, or stopped
+    // early on an image backfill cap).
+    let reused_videos = media::reuse_released_videos(&mut posts, &s);
+    if reused_videos > 0 {
+        info!("reused {reused_videos} video(s) from GitHub Releases");
+    }
+
     // Drop posts with nothing worth showing (e.g. a lone non-downloadable file).
     let before = posts.len();
     posts.retain(|p| !render::is_empty_post(p));
@@ -1032,7 +1040,9 @@ async fn run(mut s: Settings, init_site: bool) -> Result<()> {
         let has_video = p.media.iter().any(|m| {
             matches!(
                 m,
-                model::Media::Video { .. } | model::Media::LocalVideo { .. }
+                model::Media::Video { .. }
+                    | model::Media::LocalVideo { .. }
+                    | model::Media::ReleaseVideo { .. }
             )
         });
         if has_video && !p.tags.iter().any(|t| t == "video") {
@@ -1070,12 +1080,7 @@ async fn run(mut s: Settings, init_site: bool) -> Result<()> {
     let ui = i18n::ui(&s.language);
     // GitHub Releases base URL for offloaded videos and .tar.xz attachments —
     // original MTProto images derive their sharded URLs during enrichment.
-    let video_release_base = (s.video_releases && s.repo_url.contains("github.com")).then(|| {
-        format!(
-            "{}/releases/download/media",
-            s.repo_url.trim_end_matches('/')
-        )
-    });
+    let video_release_base = media::video_release_base(&s);
     if let Some(base) = &video_release_base {
         info!("large assets offloaded to GitHub Releases: {base}/…");
     }
@@ -1282,7 +1287,20 @@ async fn run(mut s: Settings, init_site: bool) -> Result<()> {
     let released_images = mtproto::released_image_bytes(&s.site);
     #[cfg(not(feature = "mtproto"))]
     let released_images = 0;
-    let local_release_bytes = release_staging.saturating_add(released_images);
+    let reused_release_videos: u64 = {
+        let staging = s.site.join(".video-releases");
+        let mut seen = std::collections::HashSet::new();
+        rendered
+            .iter()
+            .chain(&rendered_pages)
+            .flat_map(|r| &r.release_videos)
+            .filter(|rv| seen.insert(rv.filename.as_str()) && !staging.join(&rv.filename).is_file())
+            .map(|rv| rv.bytes)
+            .sum()
+    };
+    let local_release_bytes = release_staging
+        .saturating_add(released_images)
+        .saturating_add(reused_release_videos);
     let reported_release_bytes = std::env::var("RELEASES_SIZE_BYTES").ok();
     let releases = release_size_bytes(
         reported_release_bytes.as_deref(),
@@ -1733,6 +1751,12 @@ fn video_mime(name: &str) -> &'static str {
     }
 }
 
+fn video_slot_key(filename: &str) -> usize {
+    let stem = filename.rsplit_once('.').map_or(filename, |(stem, _)| stem);
+    let slot = stem.rsplit_once('-').map_or(stem, |(_, slot)| slot);
+    slot.parse::<usize>().unwrap_or(usize::MAX)
+}
+
 /// Video podcast episodes: one per video file across the posts (no tag filter).
 /// A file offloaded to GitHub Releases points at its release URL, otherwise at
 /// its bundle URL.
@@ -1745,19 +1769,9 @@ fn video_episodes(
     let base = ensure_slash(&s.base_url);
     let mut out = Vec::new();
     for (post, r) in posts.iter().zip(rendered) {
-        let videos: Vec<_> = r
-            .downloads
-            .iter()
-            .filter(|d| is_video_file(&d.filename))
-            .collect();
         let id = post.primary_id;
-        let derived = render::post_title(post, s.title_max_len, true);
-        let base_title = if derived.is_empty() {
-            format!("#{id}")
-        } else {
-            derived
-        };
-        for (i, d) in videos.iter().enumerate() {
+        let mut videos: Vec<(usize, usize, String, &str, u64)> = Vec::new();
+        for d in r.downloads.iter().filter(|d| is_video_file(&d.filename)) {
             let (url, path) = match (d.release, release_base) {
                 (true, Some(rb)) => (
                     format!("{}/{}", rb.trim_end_matches('/'), d.filename),
@@ -1769,6 +1783,37 @@ fn video_episodes(
                 ),
             };
             let length = std::fs::metadata(&path).map(|m| m.len()).unwrap_or(0);
+            let order = videos.len();
+            videos.push((
+                video_slot_key(&d.filename),
+                order,
+                url,
+                d.filename.as_str(),
+                length,
+            ));
+        }
+        for rv in r
+            .release_videos
+            .iter()
+            .filter(|rv| is_video_file(&rv.filename))
+        {
+            let order = videos.len();
+            videos.push((
+                video_slot_key(&rv.filename),
+                order,
+                rv.url.clone(),
+                rv.filename.as_str(),
+                rv.bytes,
+            ));
+        }
+        videos.sort_by_key(|(slot, order, _, _, _)| (*slot, *order));
+        let derived = render::post_title(post, s.title_max_len, true);
+        let base_title = if derived.is_empty() {
+            format!("#{id}")
+        } else {
+            derived
+        };
+        for (i, (_, _, url, filename, length)) in videos.iter().enumerate() {
             let title = if videos.len() > 1 {
                 format!("{base_title} ({})", i + 1)
             } else {
@@ -1777,9 +1822,9 @@ fn video_episodes(
             out.push(podcast::Episode {
                 title,
                 description: render::post_text_plain(post),
-                url,
-                mime: video_mime(&d.filename).to_string(),
-                length,
+                url: url.clone(),
+                mime: video_mime(filename).to_string(),
+                length: *length,
                 date: post.date,
                 guid: format!("{base}posts/{id}/#v{i}"),
             });
@@ -2100,5 +2145,101 @@ mod tests {
         );
         assert_eq!(host_of("/"), None); // relative (offline build)
         assert_eq!(host_of("nothost"), None); // no dot → not a host
+    }
+
+    #[test]
+    fn video_episodes_includes_reused_release_videos_in_slot_order() {
+        use chrono::TimeZone;
+        let dir =
+            std::env::temp_dir().join(format!("tg2zola-video-episodes-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(dir.join(".video-releases")).unwrap();
+        std::fs::write(dir.join(".video-releases/2295-02.mp4"), b"123456").unwrap();
+
+        let cli = Cli::try_parse_from([
+            "tg2zola",
+            "--channel",
+            "x",
+            "--site",
+            dir.to_str().unwrap(),
+            "--base-url",
+            "https://example.github.io/site/",
+        ])
+        .unwrap();
+        let s = resolve(&cli.generate, FileConfig::default()).unwrap();
+        let release_base = "https://github.com/o/r/releases/download/media";
+
+        let post = model::Post {
+            primary_id: 2295,
+            ids: vec![2295],
+            channel: "x".into(),
+            date: chrono::FixedOffset::east_opt(0)
+                .unwrap()
+                .timestamp_opt(1_700_000_000, 0)
+                .unwrap(),
+            author: None,
+            forwarded_from: None,
+            forwarded_from_id: None,
+            reply: None,
+            poll: None,
+            body_md: "Video post".into(),
+            tags: vec!["video".into()],
+            comment_tags: vec![],
+            media: vec![],
+            views: None,
+            edited: false,
+            reactions: vec![],
+            links: vec![],
+            youtube: None,
+            apple_podcast: None,
+            yandex_music: None,
+            instagram: None,
+            spotify: None,
+            pinterest: None,
+            youtube_dead: false,
+            youtube_watchable: false,
+            apple_dead: false,
+            yandex_dead: false,
+            instagram_dead: false,
+            spotify_dead: false,
+            pinterest_dead: false,
+            pinterest_live: false,
+            genius_song_id: None,
+            bandcamp: None,
+            vk_playlist: None,
+            related: vec![],
+            wikidata_html: vec![],
+        };
+        let rendered = render::RenderedPost {
+            slug: "2026-11-22-2295".into(),
+            title: String::new(),
+            index_md: String::new(),
+            og_image: None,
+            downloads: vec![render::Download {
+                url: "https://cdn/v2.mp4".into(),
+                filename: "2295-02.mp4".into(),
+                force: false,
+                local: None,
+                release: true,
+            }],
+            release_videos: vec![render::ReleaseVideo {
+                url: format!("{release_base}/2295-01.mov"),
+                filename: "2295-01.mov".into(),
+                bytes: 18_459_966,
+            }],
+        };
+
+        let eps = video_episodes(&[post], &[rendered], &s, Some(release_base));
+        assert_eq!(eps.len(), 2);
+        assert_eq!(eps[0].url, format!("{release_base}/2295-01.mov"));
+        assert_eq!(eps[0].mime, "video/quicktime");
+        assert_eq!(eps[0].length, 18_459_966);
+        assert_eq!(eps[0].guid, "https://example.github.io/site/posts/2295/#v0");
+        assert_eq!(eps[1].url, format!("{release_base}/2295-02.mp4"));
+        assert_eq!(eps[1].mime, "video/mp4");
+        assert_eq!(eps[1].length, 6);
+        assert_eq!(eps[1].guid, "https://example.github.io/site/posts/2295/#v1");
+
+        std::fs::remove_dir_all(&dir).unwrap();
     }
 }

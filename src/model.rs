@@ -119,6 +119,14 @@ pub enum Media {
     /// Only constructed with the `mtproto` feature (opt-in `MTPROTO_VIDEOS=1`).
     #[cfg_attr(not(feature = "mtproto"), allow(dead_code))]
     LocalVideo { path: std::path::PathBuf },
+    /// A full video already confirmed in the repository's `media` GitHub
+    /// Release, replacing a web [`Media::VideoPoster`] without re-downloading
+    /// or re-uploading it (and surviving runs where MTProto is skipped).
+    ReleaseVideo {
+        url: String,
+        filename: String,
+        bytes: u64,
+    },
     /// Any attachment (pdf, zip, rar, …) fetched via MTProto, replacing a web
     /// [`Media::DocumentRef`] the public page couldn't download. Copied into the
     /// bundle and shown as a download link. Only constructed with the `mtproto`
