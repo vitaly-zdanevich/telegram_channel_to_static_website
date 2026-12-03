@@ -12,6 +12,11 @@ use std::time::Duration;
 pub const RELEASE_INVENTORY_FILE: &str = ".image-releases.remote.tsv";
 /// Video extensions emitted by MTProto video downloads (`video_ext`).
 const RELEASE_VIDEO_EXTS: &[&str] = &["mp4", "webm", "mov"];
+/// Comment files at or above this threshold offload to the `media` GitHub
+/// Release (when enabled) so large audio/archive attachments stay well under
+/// GitHub's 100 MB Git blob limit on the `blog` branch.
+#[cfg(feature = "mtproto")]
+pub const MAX_LOCAL_COMMENT_BYTES: i64 = 50 * 1024 * 1024;
 
 /// Total requests for a media file, including the initial attempt.
 const MEDIA_FETCH_ATTEMPTS: usize = 10;
@@ -211,6 +216,22 @@ fn has_file_extension(name: &str) -> bool {
     }
 }
 
+/// Recognize a complete tar+xz archive or one of GNU `split`'s default
+/// two-letter parts, such as `.tar.xzaa`, `.tar.xzab`, or `.tar.xzac`.
+pub fn is_tar_xz(filename: &str) -> bool {
+    tar_xz_ext(filename).is_some()
+}
+
+/// Return the normalized tar+xz extension (`"tar.xz"` or `"tar.xzaa"` etc.) if
+/// `filename` is a tar+xz archive or GNU split part.
+pub fn tar_xz_ext(filename: &str) -> Option<String> {
+    let filename = filename.trim().to_ascii_lowercase();
+    let (_, split_suffix) = filename.rsplit_once(".tar.xz")?;
+    (split_suffix.is_empty()
+        || (split_suffix.len() == 2 && split_suffix.bytes().all(|byte| byte.is_ascii_lowercase())))
+    .then(|| format!("tar.xz{split_suffix}"))
+}
+
 /// Best-effort file extension from a URL (query string stripped).
 pub fn ext_from_url(url: &str, default: &str) -> String {
     let path = url.split(['?', '#']).next().unwrap_or(url);
@@ -365,6 +386,149 @@ async fn download_one_with_retry_delay(
     unreachable!("the final media download attempt always returns")
 }
 
+/// Failure classification for bounded single-file downloads (used by comment
+/// media archiving to distinguish permanent 4xx rejections from retryable errors).
+#[derive(Debug)]
+pub enum BoundedDownloadError {
+    Permanent(anyhow::Error),
+    Transient(anyhow::Error),
+}
+
+impl std::fmt::Display for BoundedDownloadError {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        match self {
+            Self::Permanent(error) | Self::Transient(error) => write!(f, "{error:#}"),
+        }
+    }
+}
+
+/// Download a single media file atomically into `dest` within `per_file_timeout`
+/// and `deadline`, rejecting empty responses and redacting URL tokens on errors.
+pub async fn download_media_bounded(
+    client: &reqwest::Client,
+    url: &str,
+    dest: &Path,
+    deadline: tokio::time::Instant,
+    per_file_timeout: Duration,
+) -> std::result::Result<u64, BoundedDownloadError> {
+    download_media_bounded_with_retry_delay(
+        client,
+        url,
+        dest,
+        deadline,
+        per_file_timeout,
+        MEDIA_RETRY_BASE_DELAY,
+    )
+    .await
+}
+
+async fn download_media_bounded_with_retry_delay(
+    client: &reqwest::Client,
+    url: &str,
+    dest: &Path,
+    deadline: tokio::time::Instant,
+    per_file_timeout: Duration,
+    retry_base_delay: Duration,
+) -> std::result::Result<u64, BoundedDownloadError> {
+    let until = deadline.min(tokio::time::Instant::now() + per_file_timeout);
+    if tokio::time::Instant::now() >= until {
+        return Err(BoundedDownloadError::Transient(anyhow::anyhow!(
+            "no time budget remaining to download {}",
+            dest.display()
+        )));
+    }
+    if let Some(parent) = dest.parent() {
+        tokio::fs::create_dir_all(parent)
+            .await
+            .with_context(|| format!("creating directory for {}", dest.display()))
+            .map_err(BoundedDownloadError::Transient)?;
+    }
+    for attempt in 1..=MEDIA_FETCH_ATTEMPTS {
+        let now = tokio::time::Instant::now();
+        if now >= until {
+            return Err(BoundedDownloadError::Transient(anyhow::anyhow!(
+                "downloading {} timed out before attempt {attempt}",
+                dest.display()
+            )));
+        }
+        let response = tokio::time::timeout_at(until, async {
+            client
+                .get(url)
+                .send()
+                .await?
+                .error_for_status()?
+                .bytes()
+                .await
+        })
+        .await;
+        let bytes = match response {
+            Ok(Ok(bytes)) => {
+                if bytes.is_empty() {
+                    return Err(BoundedDownloadError::Permanent(anyhow::anyhow!(
+                        "downloading {} returned an empty body",
+                        dest.display()
+                    )));
+                }
+                bytes
+            }
+            Ok(Err(error)) if retryable_download_error(&error) => {
+                if attempt == MEDIA_FETCH_ATTEMPTS {
+                    return Err(BoundedDownloadError::Transient(
+                        anyhow::Error::from(error.without_url()).context(format!(
+                            "downloading {} failed after {attempt} attempt(s)",
+                            dest.display()
+                        )),
+                    ));
+                }
+                let delay = media_retry_delay(retry_base_delay, attempt);
+                let remaining = until.saturating_duration_since(tokio::time::Instant::now());
+                if remaining <= delay {
+                    return Err(BoundedDownloadError::Transient(
+                        anyhow::Error::from(error.without_url()).context(format!(
+                            "downloading {} timed out during retry backoff",
+                            dest.display()
+                        )),
+                    ));
+                }
+                if !delay.is_zero() {
+                    tokio::time::sleep(delay).await;
+                }
+                continue;
+            }
+            Ok(Err(error)) => {
+                let err = anyhow::Error::from(error.without_url()).context(format!(
+                    "downloading {} failed after {attempt} attempt(s)",
+                    dest.display()
+                ));
+                return Err(BoundedDownloadError::Permanent(err));
+            }
+            Err(_) => {
+                return Err(BoundedDownloadError::Transient(anyhow::anyhow!(
+                    "downloading {} timed out",
+                    dest.display()
+                )));
+            }
+        };
+        let ext = dest.extension().and_then(|e| e.to_str()).unwrap_or("media");
+        let tmp = dest.with_extension(format!("{ext}.part"));
+        let len = bytes.len() as u64;
+        let result = async {
+            tokio::fs::write(&tmp, &bytes).await?;
+            tokio::fs::rename(&tmp, dest).await
+        }
+        .await;
+        if result.is_err() {
+            let _ = tokio::fs::remove_file(&tmp).await;
+        }
+        result
+            .with_context(|| format!("saving downloaded media to {}", dest.display()))
+            .map_err(BoundedDownloadError::Transient)?;
+        return Ok(len);
+    }
+
+    unreachable!("the final bounded media download attempt always returns")
+}
+
 /// Retry timeout/rate-limit/server responses and interrupted request or body transfers.
 fn retryable_download_error(error: &reqwest::Error) -> bool {
     if let Some(status) = error.status() {
@@ -443,9 +607,33 @@ pub fn find_released_video(
     primary_id: u64,
     slot: usize,
 ) -> Option<(String, u64)> {
+    find_released_video_prefix(inventory, &format!("{primary_id}-{slot:02}"))
+}
+
+/// Look up a unique confirmed comment video asset
+/// `comment-{peer_id}-{comment_id}-{slot:02}.{ext}` in the `media` Release
+/// inventory.
+pub fn find_released_comment_video(
+    inventory: &BTreeMap<String, u64>,
+    peer_id: i64,
+    comment_id: i32,
+    slot: usize,
+) -> Option<(String, u64)> {
+    let prefix = format!(
+        "comment-{}-{}-{slot:02}",
+        peer_id.unsigned_abs(),
+        comment_id.unsigned_abs()
+    );
+    find_released_video_prefix(inventory, &prefix)
+}
+
+fn find_released_video_prefix(
+    inventory: &BTreeMap<String, u64>,
+    prefix: &str,
+) -> Option<(String, u64)> {
     let mut found = None;
     for ext in RELEASE_VIDEO_EXTS {
-        let candidate = format!("{primary_id}-{slot:02}.{ext}");
+        let candidate = format!("{prefix}.{ext}");
         if let Some(&bytes) = inventory.get(&candidate) {
             if bytes == 0 || found.is_some() {
                 return None;
@@ -1089,5 +1277,114 @@ mod tests {
         for off in ["0", "false", "FALSE", " no ", "off"] {
             assert!(!videos_enabled(Some(off)), "{off}");
         }
+    }
+
+    #[test]
+    fn finds_released_comment_videos_and_tar_xz_extensions() {
+        let inv = BTreeMap::from([
+            ("comment-2033173701-2630-01.mp4".to_string(), 555_000u64),
+            ("comment-77-12-01.mp4".to_string(), 100u64),
+            ("comment-77-12-01.webm".to_string(), 200u64),
+        ]);
+        assert_eq!(
+            find_released_comment_video(&inv, 2033173701, 2630, 1),
+            Some(("comment-2033173701-2630-01.mp4".into(), 555_000))
+        );
+        // Ambiguous across extensions -> None.
+        assert_eq!(find_released_comment_video(&inv, 77, 12, 1), None);
+        assert_eq!(find_released_comment_video(&inv, 77, 99, 1), None);
+
+        assert_eq!(tar_xz_ext("dump.tar.xz").as_deref(), Some("tar.xz"));
+        assert_eq!(tar_xz_ext("DUMP.TAR.XZaa").as_deref(), Some("tar.xzaa"));
+        assert_eq!(tar_xz_ext("archive.tar.gz"), None);
+    }
+
+    #[tokio::test]
+    async fn bounded_download_distinguishes_permanent_empty_and_transient_errors() {
+        use wiremock::matchers::{method, path};
+        use wiremock::{Mock, MockServer, ResponseTemplate};
+
+        let server = MockServer::start().await;
+        Mock::given(method("GET"))
+            .and(path("/ok.mp4"))
+            .respond_with(ResponseTemplate::new(200).set_body_string("BYTES"))
+            .expect(1)
+            .mount(&server)
+            .await;
+        Mock::given(method("GET"))
+            .and(path("/gone.mp4"))
+            .respond_with(ResponseTemplate::new(404))
+            .expect(1)
+            .mount(&server)
+            .await;
+        Mock::given(method("GET"))
+            .and(path("/empty.mp4"))
+            .respond_with(ResponseTemplate::new(200).set_body_string(""))
+            .expect(1)
+            .mount(&server)
+            .await;
+        Mock::given(method("GET"))
+            .and(path("/flaky.mp4"))
+            .respond_with(ResponseTemplate::new(503))
+            .expect(10)
+            .mount(&server)
+            .await;
+
+        let client = reqwest::Client::new();
+        let deadline = tokio::time::Instant::now() + Duration::from_secs(30);
+        let dir = std::env::temp_dir().join(format!("tg2-bounded-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+
+        let ok = download_media_bounded_with_retry_delay(
+            &client,
+            &format!("{}/ok.mp4", server.uri()),
+            &dir.join("ok.mp4"),
+            deadline,
+            Duration::from_secs(10),
+            Duration::ZERO,
+        )
+        .await
+        .unwrap();
+        assert_eq!(ok, 5);
+        assert_eq!(std::fs::read(dir.join("ok.mp4")).unwrap(), b"BYTES");
+
+        assert!(matches!(
+            download_media_bounded_with_retry_delay(
+                &client,
+                &format!("{}/gone.mp4", server.uri()),
+                &dir.join("gone.mp4"),
+                deadline,
+                Duration::from_secs(10),
+                Duration::ZERO,
+            )
+            .await,
+            Err(BoundedDownloadError::Permanent(_))
+        ));
+        assert!(matches!(
+            download_media_bounded_with_retry_delay(
+                &client,
+                &format!("{}/empty.mp4", server.uri()),
+                &dir.join("empty.mp4"),
+                deadline,
+                Duration::from_secs(10),
+                Duration::ZERO,
+            )
+            .await,
+            Err(BoundedDownloadError::Permanent(_))
+        ));
+        assert!(!dir.join("empty.mp4").exists());
+        assert!(matches!(
+            download_media_bounded_with_retry_delay(
+                &client,
+                &format!("{}/flaky.mp4", server.uri()),
+                &dir.join("flaky.mp4"),
+                deadline,
+                Duration::from_secs(10),
+                Duration::ZERO,
+            )
+            .await,
+            Err(BoundedDownloadError::Transient(_))
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
     }
 }

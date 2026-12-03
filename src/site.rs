@@ -1797,7 +1797,7 @@ const INDEX_HTML: &str = r#"{% extends "base.html" %}
       {% if config.extra.tags_footer and page.taxonomies.tags %}
         <p class="tags">{% for t in page.taxonomies.tags %}<a href="{{ get_taxonomy_url(kind='tags', name=t) }}">#{{ t }}</a> {% endfor %}</p>
       {% endif %}
-      {% if page.extra.discussions_html %}{{ page.extra.discussions_html | safe }}{% endif %}
+      {% if page.extra.discussions_html %}{{ page.extra.discussions_html | replace(from='src="/comment-media/', to='src="' ~ get_url(path='/comment-media', trailing_slash=false) ~ '/') | replace(from='href="/comment-media/', to='href="' ~ get_url(path='/comment-media', trailing_slash=false) ~ '/') | safe }}{% endif %}
     </article>
   {% endfor %}
   <nav class="pager">
@@ -1860,7 +1860,7 @@ const PAGE_HTML: &str = r#"{% extends "base.html" %}
 	{% endif %}
   </article>
   {# Discussion snapshots render on post pages and full-post views, never in feeds or title-only listings. #}
-  {% if page.extra.discussions_html %}{{ page.extra.discussions_html | safe }}{% endif %}
+  {% if page.extra.discussions_html %}{{ page.extra.discussions_html | replace(from='src="/comment-media/', to='src="' ~ get_url(path='/comment-media', trailing_slash=false) ~ '/') | replace(from='href="/comment-media/', to='href="' ~ get_url(path='/comment-media', trailing_slash=false) ~ '/') | safe }}{% endif %}
   {% if page.extra.related %}
   <nav class="related">
     <strong>{{ config.extra.i18n.related }}:</strong>
@@ -1932,7 +1932,7 @@ const TAG_FULL_HTML: &str = r#"{% extends "base.html" %}
       {% if p.title %}<h2 class="post-title"><a href="{{ p.permalink | safe }}">{{ p.title }}</a></h2>{% endif %}
       <p class="meta post-meta"><a class="day" href="{{ get_url(path='/day/' ~ p.extra.day ~ '/') | safe }}"><time datetime="{{ p.date }}" title="{{ p.date | date(format='%A %H:%M', locale=config.extra.date_locale) }}">{{ p.date | date(format=config.extra.date_format, locale=config.extra.date_locale) }}</time></a>{% if p.extra.views %} · 👁 {{ p.extra.views }}{% endif %}{% if not p.title %} · <a class="pid" href="{{ p.permalink | safe }}">{{ p.extra.id }}</a>{% endif %}</p>
       <div class="content">{{ p.content | safe }}</div>
-      {% if p.extra.discussions_html %}{{ p.extra.discussions_html | safe }}{% endif %}
+      {% if p.extra.discussions_html %}{{ p.extra.discussions_html | replace(from='src="/comment-media/', to='src="' ~ get_url(path='/comment-media', trailing_slash=false) ~ '/') | replace(from='href="/comment-media/', to='href="' ~ get_url(path='/comment-media', trailing_slash=false) ~ '/') | safe }}{% endif %}
     </article>
   {% endfor %}
   {% endif %}{% endfor %}
@@ -1952,7 +1952,7 @@ const DAY_FULL_HTML: &str = r#"{% extends "base.html" %}
       {% if p.title %}<h2 class="post-title"><a href="{{ p.permalink | safe }}">{{ p.title }}</a></h2>{% endif %}
       <p class="meta post-meta"><a class="day" href="{{ get_url(path='/day/' ~ p.extra.day ~ '/') | safe }}"><time datetime="{{ p.date }}" title="{{ p.date | date(format='%A %H:%M', locale=config.extra.date_locale) }}">{{ p.date | date(format=config.extra.date_format, locale=config.extra.date_locale) }}</time></a>{% if p.extra.views %} · 👁 {{ p.extra.views }}{% endif %}{% if not p.title %} · <a class="pid" href="{{ p.permalink | safe }}">{{ p.extra.id }}</a>{% endif %}</p>
       <div class="content">{{ p.content | safe }}</div>
-      {% if p.extra.discussions_html %}{{ p.extra.discussions_html | safe }}{% endif %}
+      {% if p.extra.discussions_html %}{{ p.extra.discussions_html | replace(from='src="/comment-media/', to='src="' ~ get_url(path='/comment-media', trailing_slash=false) ~ '/') | replace(from='href="/comment-media/', to='href="' ~ get_url(path='/comment-media', trailing_slash=false) ~ '/') | safe }}{% endif %}
     </article>
   {% endfor %}
   {% endif %}{% endfor %}
@@ -2299,6 +2299,10 @@ __POST_HEADER_LINE__
 .comment-body blockquote { margin: .5rem 0; padding-left: .75rem; border-left: 2px solid var(--border); }
 .comment-body details { display: inline-block; }
 .comment-body summary { cursor: pointer; }
+.comment-media { margin-top: .4rem; display: flex; flex-direction: column; gap: .4rem; }
+.comment-media img, .comment-media video { max-width: 100%; height: auto; }
+.comment-media .comment-sticker { max-width: 192px; max-height: 192px; width: auto; }
+.comment-media-title { margin: 0; font-size: .85em; font-style: italic; color: var(--muted); }
 .pager { display: flex; justify-content: space-between; margin: 2rem 0; }
 .post-nav { display: flex; justify-content: space-between; gap: 1rem; margin: 1.5rem 0 0; padding-top: 1rem; margin-top: auto; }
 .tg-link { margin-top: 1rem; }

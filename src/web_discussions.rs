@@ -18,7 +18,17 @@ use std::time::Duration;
 use url::Url;
 
 use crate::config::Settings;
-use crate::discussions::{escape_html, is_legacy_thread, safe_link, Archive, Comment, Discussion};
+use crate::discussions::{
+    comment_media_filename, comment_poster_filename, escape_html, local_media_path,
+    media_file_available, previous_comments, release_file_available, release_staging_path,
+    safe_link, thread_needs_refresh, Archive, Comment, CommentMedia, CommentMediaSource,
+    CommentMediaStorage, Discussion,
+};
+use crate::media::{
+    download_media_bounded, ext_from_url, find_released_comment_video,
+    load_media_release_inventory, tar_xz_ext, video_release_base, want_videos,
+    BoundedDownloadError,
+};
 use crate::model::Post;
 
 const MAX_POSTS_PER_RUN: usize = 100;
@@ -26,6 +36,7 @@ const MAX_PAGES_PER_THREAD: usize = 50;
 const MAX_CONSECUTIVE_UNAVAILABLE: usize = 10;
 const DEADLINE_SECS: u64 = 180;
 const REQUEST_TIMEOUT_SECS: u64 = 15;
+const COMMENT_MEDIA_TIMEOUT_SECS: u64 = 60;
 const DEFAULT_DELAY_MS: u64 = 150;
 const COMMENTS_LIMIT: usize = 100;
 
@@ -43,8 +54,30 @@ static S_AUTHOR_NAME: Lazy<Selector> =
     Lazy::new(|| Selector::parse(".tgme_widget_message_author_name").unwrap());
 static S_TIME: Lazy<Selector> = Lazy::new(|| Selector::parse("time[datetime]").unwrap());
 static S_SCRIPT: Lazy<Selector> = Lazy::new(|| Selector::parse("script").unwrap());
+static S_VIDEO_TAG: Lazy<Selector> = Lazy::new(|| Selector::parse("video").unwrap());
+static S_VIDEO_THUMB: Lazy<Selector> = Lazy::new(|| {
+    Selector::parse(".tgme_widget_message_video_thumb, .tgme_widget_message_roundvideo_thumb")
+        .unwrap()
+});
+static S_VIDEO_DUR: Lazy<Selector> =
+    Lazy::new(|| Selector::parse(".message_video_duration").unwrap());
+static S_AUDIO_TAG: Lazy<Selector> = Lazy::new(|| Selector::parse("audio").unwrap());
+static S_VOICE: Lazy<Selector> =
+    Lazy::new(|| Selector::parse(".tgme_widget_message_voice").unwrap());
+static S_DOC_TITLE: Lazy<Selector> =
+    Lazy::new(|| Selector::parse(".tgme_widget_message_document_title").unwrap());
+static S_DOC_EXTRA: Lazy<Selector> =
+    Lazy::new(|| Selector::parse(".tgme_widget_message_document_extra").unwrap());
+static S_DOC_AUDIO_ICON: Lazy<Selector> =
+    Lazy::new(|| Selector::parse(".tgme_widget_message_document_icon.audio").unwrap());
+static S_STICKER: Lazy<Selector> =
+    Lazy::new(|| Selector::parse(".tgme_widget_message_sticker").unwrap());
+static S_IMG: Lazy<Selector> = Lazy::new(|| Selector::parse("img").unwrap());
 
 static API_URL_RE: Lazy<Regex> = Lazy::new(|| Regex::new(r#""api_url"\s*:\s*"([^"]+)""#).unwrap());
+static BG_URL_RE: Lazy<Regex> = Lazy::new(|| {
+    Regex::new(r"background-image\s*:\s*url\(['\x22]?(?P<u>[^'\x22)]+)['\x22]?\)").unwrap()
+});
 
 const MEDIA_CLASSES: &[&str] = &[
     "tgme_widget_message_grouped_wrap",
@@ -76,6 +109,36 @@ fn should_stop(error: &anyhow::Error) -> bool {
     error.is::<StopError>() || error.is::<tokio::time::error::Elapsed>()
 }
 
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum WebMedia {
+    Photo {
+        url: String,
+        key: Option<String>,
+    },
+    Sticker {
+        url: String,
+        key: Option<String>,
+    },
+    Video {
+        url: String,
+    },
+    VideoPoster {
+        poster: Option<String>,
+        duration: Option<String>,
+    },
+    Audio {
+        url: String,
+        title: Option<String>,
+    },
+    Document {
+        url: String,
+        name: String,
+    },
+    Unarchived {
+        label: Option<String>,
+    },
+}
+
 #[derive(Debug, Clone)]
 struct ParsedComment {
     id: i32,
@@ -85,6 +148,7 @@ struct ParsedComment {
     body_html: String,
     reply_to: Option<i32>,
     has_media: bool,
+    media: Vec<WebMedia>,
 }
 
 #[derive(Debug)]
@@ -125,9 +189,17 @@ struct GroupVerifier {
     checked_negative: HashSet<(i64, String)>,
 }
 
+struct WebMediaOptions<'a> {
+    site: &'a Path,
+    download_media: bool,
+    video_release_base: Option<&'a str>,
+    media_releases: &'a BTreeMap<String, u64>,
+}
+
 /// Fetch public discussion threads via `https://t.me/<channel>/<id>?embed=1&discussion=1`
 /// and persist complete snapshots into `site/.discussions.json`.
 pub async fn sync(client: &Client, posts: &[Post], s: &Settings) -> Result<()> {
+    let release_base = video_release_base(s);
     sync_with_base(
         client,
         posts,
@@ -136,10 +208,13 @@ pub async fn sync(client: &Client, posts: &[Post], s: &Settings) -> Result<()> {
         "https://t.me",
         Duration::from_millis(DEFAULT_DELAY_MS),
         MAX_POSTS_PER_RUN,
+        s.download_media,
+        release_base.as_deref(),
     )
     .await
 }
 
+#[allow(clippy::too_many_arguments)]
 async fn sync_with_base(
     client: &Client,
     posts: &[Post],
@@ -148,6 +223,8 @@ async fn sync_with_base(
     base_url: &str,
     delay: Duration,
     max_posts: usize,
+    download_media: bool,
+    video_release_base: Option<&str>,
 ) -> Result<()> {
     let base_url = base_url.trim_end_matches('/');
     let mut archive = Archive::load(site, channel)?;
@@ -155,7 +232,17 @@ async fn sync_with_base(
     let live: BTreeSet<u64> = posts.iter().map(|post| post.primary_id).collect();
     archive.posts.retain(|post_id, _| live.contains(post_id));
 
-    let schedule = build_schedule(posts, &archive);
+    let media_releases = video_release_base
+        .map(|_| load_media_release_inventory(site))
+        .unwrap_or_default();
+    let media_opts = WebMediaOptions {
+        site,
+        download_media,
+        video_release_base,
+        media_releases: &media_releases,
+    };
+
+    let schedule = build_schedule(posts, &archive, &media_opts);
     let mut verifier = GroupVerifier::default();
     let deadline = tokio::time::Instant::now() + Duration::from_secs(DEADLINE_SECS);
     let mut attempted = 0usize;
@@ -168,11 +255,14 @@ async fn sync_with_base(
             break;
         }
         attempted += 1;
+        let previous = previous_comments(&archive, post.primary_id);
         let result = fetch_post(
             client,
             base_url,
             channel,
             post,
+            &previous,
+            &media_opts,
             &mut verifier,
             delay,
             deadline,
@@ -246,20 +336,31 @@ async fn sync_with_base(
 ///
 /// The boolean indicates whether the post belongs to phase 3 (so `next_post_id`
 /// only tracks backlog rotation rather than jumping on priority items).
-fn build_schedule<'a>(posts: &'a [Post], archive: &Archive) -> Vec<(&'a Post, bool)> {
+fn build_schedule<'a>(
+    posts: &'a [Post],
+    archive: &Archive,
+    media_opts: &WebMediaOptions<'_>,
+) -> Vec<(&'a Post, bool)> {
     let mut desc: Vec<&Post> = posts.iter().collect();
     desc.sort_by_key(|post| std::cmp::Reverse(post.primary_id));
 
     let mut seen: HashSet<u64> = HashSet::new();
     let mut out: Vec<(&Post, bool)> = Vec::with_capacity(desc.len());
 
-    // 1. Upgrade legacy snapshots (`by_channel == None`) first.
+    // 1. Upgrade legacy snapshots (`by_channel == None`, unarchived legacy
+    //    `has_media`, or missing local/Release files) first.
     for &post in &desc {
-        if archive
-            .posts
-            .get(&post.primary_id)
-            .is_some_and(|threads| is_legacy_thread(threads))
-            && seen.insert(post.primary_id)
+        if archive.posts.get(&post.primary_id).is_some_and(|threads| {
+            thread_needs_refresh(
+                threads,
+                media_opts.site,
+                media_opts.download_media,
+                false,
+                want_videos(),
+                media_opts.video_release_base,
+                media_opts.media_releases,
+            )
+        }) && seen.insert(post.primary_id)
         {
             out.push((post, false));
         }
@@ -299,11 +400,14 @@ fn advance_cursors(archive: &mut Archive, post_id: u64, in_rotation: bool) {
     }
 }
 
+#[allow(clippy::too_many_arguments)]
 async fn fetch_post(
     client: &Client,
     base_url: &str,
     channel: &str,
     post: &Post,
+    previous: &BTreeMap<(i64, i32), Comment>,
+    media_opts: &WebMediaOptions<'_>,
     verifier: &mut GroupVerifier,
     delay: Duration,
     deadline: tokio::time::Instant,
@@ -399,6 +503,16 @@ async fn fetch_post(
                 deadline,
             )
             .await?;
+            let media = resolve_web_comment_media(
+                client,
+                peer_id,
+                comment.id,
+                &comment.media,
+                previous.get(&(peer_id, comment.id)),
+                media_opts,
+                deadline,
+            )
+            .await;
             resolved.push(Comment {
                 id: comment.id,
                 author: comment.author,
@@ -406,6 +520,7 @@ async fn fetch_post(
                 body_html: comment.body_html,
                 reply_to: comment.reply_to,
                 has_media: comment.has_media,
+                media,
                 by_channel: Some(by_channel),
             });
         }
@@ -759,7 +874,8 @@ fn extract_comments(root: ElementRef<'_>) -> Vec<ParsedComment> {
             .unwrap_or("")
             .to_owned();
 
-        let has_media = bubble_has_media(bubble);
+        let media = extract_bubble_media(bubble);
+        let has_media = !media.is_empty();
 
         comments.push(ParsedComment {
             id,
@@ -769,6 +885,7 @@ fn extract_comments(root: ElementRef<'_>) -> Vec<ParsedComment> {
             body_html,
             reply_to,
             has_media,
+            media,
         });
     }
     comments
@@ -786,23 +903,228 @@ fn direct_child_with_class<'a>(el: ElementRef<'a>, class: &str) -> Option<Elemen
     direct_children(el).find(|child| has_class(child, class))
 }
 
-fn bubble_has_media(bubble: ElementRef<'_>) -> bool {
+fn is_non_media_bubble_child(el: &ElementRef<'_>) -> bool {
+    has_class(el, "tgme_widget_message_reply")
+        || has_class(el, "tgme_widget_message_reply_template")
+        || has_class(el, "tgme_widget_message_link_preview")
+        || has_class(el, "tgme_widget_message_author")
+        || has_class(el, "tgme_widget_message_text")
+        || has_class(el, "tgme_widget_message_footer")
+        || has_class(el, "tgme_widget_message_reactions")
+}
+
+fn extract_bubble_media(bubble: ElementRef<'_>) -> Vec<WebMedia> {
+    let mut out = Vec::new();
+    let mut saw_media_class = false;
     for child in direct_children(bubble) {
-        if has_class(&child, "tgme_widget_message_reply")
-            || has_class(&child, "tgme_widget_message_reply_template")
-            || has_class(&child, "tgme_widget_message_link_preview")
-            || has_class(&child, "tgme_widget_message_author")
-            || has_class(&child, "tgme_widget_message_text")
-            || has_class(&child, "tgme_widget_message_footer")
-            || has_class(&child, "tgme_widget_message_reactions")
-        {
+        if is_non_media_bubble_child(&child) {
             continue;
         }
         if subtree_has_media_class(child) {
-            return true;
+            saw_media_class = true;
         }
+        collect_media_items(child, &mut out);
     }
-    false
+    if out.is_empty() && saw_media_class {
+        out.push(WebMedia::Unarchived { label: None });
+    }
+    out
+}
+
+fn collect_media_items(el: ElementRef<'_>, out: &mut Vec<WebMedia>) {
+    if has_class(&el, "tgme_widget_message_grouped_wrap") {
+        let before = out.len();
+        for child in direct_children(el) {
+            collect_media_items(child, out);
+        }
+        if out.len() == before {
+            out.push(WebMedia::Unarchived { label: None });
+        }
+        return;
+    }
+    if has_class(&el, "tgme_widget_message_photo_wrap") {
+        match bg_url(el.value().attr("style")) {
+            Some(url) => out.push(WebMedia::Photo {
+                url,
+                key: media_key_from_class(el.value().attr("class")),
+            }),
+            None => out.push(WebMedia::Unarchived { label: None }),
+        }
+        return;
+    }
+    if has_class(&el, "tgme_widget_message_video_player")
+        || has_class(&el, "tgme_widget_message_roundvideo_player")
+    {
+        let mut seen = HashSet::new();
+        let mut found_video = false;
+        for video in el.select(&S_VIDEO_TAG) {
+            if let Some(src) = video.value().attr("src").filter(|u| is_http_url(u)) {
+                if seen.insert(src.to_owned()) {
+                    out.push(WebMedia::Video {
+                        url: src.to_owned(),
+                    });
+                    found_video = true;
+                }
+            }
+        }
+        if !found_video {
+            let poster = el
+                .select(&S_VIDEO_THUMB)
+                .next()
+                .and_then(|t| bg_url(t.value().attr("style")))
+                .or_else(|| bg_url(el.value().attr("style")));
+            let duration = el
+                .select(&S_VIDEO_DUR)
+                .next()
+                .map(|d| collapse_ws(&d.text().collect::<String>()))
+                .filter(|s| !s.is_empty());
+            out.push(WebMedia::VideoPoster { poster, duration });
+        }
+        return;
+    }
+    if has_class(&el, "tgme_widget_message_voice_player")
+        || has_class(&el, "tgme_widget_message_voice")
+        || el.value().name() == "audio"
+    {
+        let mut seen = HashSet::new();
+        let mut found_audio = false;
+        if el.value().name() == "audio" {
+            if let Some(src) = el.value().attr("src").filter(|u| is_http_url(u)) {
+                if seen.insert(src.to_owned()) {
+                    out.push(WebMedia::Audio {
+                        url: src.to_owned(),
+                        title: None,
+                    });
+                    found_audio = true;
+                }
+            }
+        }
+        for audio in el.select(&S_AUDIO_TAG) {
+            if let Some(src) = audio.value().attr("src").filter(|u| is_http_url(u)) {
+                if seen.insert(src.to_owned()) {
+                    out.push(WebMedia::Audio {
+                        url: src.to_owned(),
+                        title: None,
+                    });
+                    found_audio = true;
+                }
+            }
+        }
+        let voice_nodes = std::iter::once(el)
+            .filter(|node| has_class(node, "tgme_widget_message_voice"))
+            .chain(el.select(&S_VOICE));
+        for voice in voice_nodes {
+            for attr in ["src", "data-src", "data-audio"] {
+                if let Some(src) = voice
+                    .value()
+                    .attr(attr)
+                    .filter(|u| is_http_url(u) && is_audio_url(u))
+                {
+                    if seen.insert(src.to_owned()) {
+                        out.push(WebMedia::Audio {
+                            url: src.to_owned(),
+                            title: None,
+                        });
+                        found_audio = true;
+                    }
+                }
+            }
+        }
+        if !found_audio {
+            out.push(WebMedia::Unarchived { label: None });
+        }
+        return;
+    }
+    if has_class(&el, "tgme_widget_message_document_wrap") {
+        let title = el
+            .select(&S_DOC_TITLE)
+            .next()
+            .map(|t| collapse_ws(&t.text().collect::<String>()))
+            .filter(|s| !s.is_empty());
+        let extra = el
+            .select(&S_DOC_EXTRA)
+            .next()
+            .map(|t| collapse_ws(&t.text().collect::<String>()))
+            .filter(|s| !s.is_empty());
+        if let Some(href) = el.value().attr("href").filter(|h| is_downloadable(h)) {
+            out.push(WebMedia::Document {
+                url: href.to_owned(),
+                name: title.unwrap_or_else(|| "file".to_owned()),
+            });
+        } else {
+            let is_audio_doc = el.select(&S_DOC_AUDIO_ICON).next().is_some();
+            let label = match (is_audio_doc, extra, title) {
+                (true, Some(perf), Some(track)) => Some(format!("{perf} — {track}")),
+                (_, _, title) => title,
+            };
+            out.push(WebMedia::Unarchived { label });
+        }
+        return;
+    }
+    if has_class(&el, "tgme_widget_message_sticker_wrap")
+        || has_class(&el, "tgme_widget_message_sticker")
+    {
+        if let Some(src) = el
+            .select(&S_VIDEO_TAG)
+            .filter_map(|v| v.value().attr("src"))
+            .find(|u| is_http_url(u))
+        {
+            out.push(WebMedia::Video {
+                url: src.to_owned(),
+            });
+            return;
+        }
+        let sticker_el = if has_class(&el, "tgme_widget_message_sticker") {
+            Some(el)
+        } else {
+            el.select(&S_STICKER).next()
+        };
+        if let Some(s) = sticker_el {
+            if let Some(url) = bg_url(s.value().attr("style")).or_else(|| {
+                s.value()
+                    .attr("data-webp")
+                    .filter(|u| is_http_url(u))
+                    .map(str::to_owned)
+            }) {
+                out.push(WebMedia::Sticker {
+                    url,
+                    key: media_key_from_class(s.value().attr("class")),
+                });
+                return;
+            }
+        }
+        if let Some(src) = el
+            .select(&S_IMG)
+            .filter_map(|img| img.value().attr("src"))
+            .find(|u| is_http_url(u))
+        {
+            out.push(WebMedia::Sticker {
+                url: src.to_owned(),
+                key: None,
+            });
+            return;
+        }
+        out.push(WebMedia::Unarchived { label: None });
+        return;
+    }
+    if has_class(&el, "tgme_widget_message_poll")
+        || has_class(&el, "tgme_widget_message_contact_wrap")
+        || has_class(&el, "tgme_widget_message_location_wrap")
+    {
+        out.push(WebMedia::Unarchived { label: None });
+        return;
+    }
+    if el.value().name() == "video" {
+        if let Some(src) = el.value().attr("src").filter(|u| is_http_url(u)) {
+            out.push(WebMedia::Video {
+                url: src.to_owned(),
+            });
+        }
+        return;
+    }
+    for child in direct_children(el) {
+        collect_media_items(child, out);
+    }
 }
 
 fn subtree_has_media_class(el: ElementRef<'_>) -> bool {
@@ -810,6 +1132,527 @@ fn subtree_has_media_class(el: ElementRef<'_>) -> bool {
         return true;
     }
     direct_children(el).any(subtree_has_media_class)
+}
+
+fn is_http_url(url: &str) -> bool {
+    url.starts_with("http://") || url.starts_with("https://")
+}
+
+fn is_downloadable(href: &str) -> bool {
+    is_http_url(href) && !href.contains("//t.me/") && !href.contains("//telegram.")
+}
+
+fn is_audio_url(url: &str) -> bool {
+    let u = url
+        .split(['?', '#'])
+        .next()
+        .unwrap_or(url)
+        .to_ascii_lowercase();
+    [".ogg", ".oga", ".mp3", ".m4a", ".wav", ".opus"]
+        .iter()
+        .any(|e| u.ends_with(e))
+}
+
+fn bg_url(style: Option<&str>) -> Option<String> {
+    let style = style?;
+    BG_URL_RE
+        .captures(style)
+        .and_then(|c| c.name("u"))
+        .map(|m| m.as_str().to_owned())
+        .filter(|u| is_http_url(u))
+}
+
+fn media_key_from_class(class: Option<&str>) -> Option<String> {
+    let class = class?;
+    let ids: Vec<&str> = class
+        .split_whitespace()
+        .filter(|t| t.chars().any(|c| c.is_ascii_digit()))
+        .filter(|t| t.chars().all(|c| c.is_ascii_digit() || c == '_'))
+        .collect();
+    (!ids.is_empty()).then(|| ids.join("_"))
+}
+
+fn collapse_ws(s: &str) -> String {
+    s.split_whitespace().collect::<Vec<_>>().join(" ")
+}
+
+fn doc_ext(name: &str) -> String {
+    name.rsplit_once('.')
+        .map(|(_, e)| e.to_ascii_lowercase())
+        .filter(|e| {
+            (1..=8).contains(&e.chars().count()) && e.chars().all(|c| c.is_ascii_alphanumeric())
+        })
+        .unwrap_or_else(|| "bin".to_owned())
+}
+
+async fn resolve_web_comment_media(
+    client: &Client,
+    peer_id: i64,
+    comment_id: i32,
+    items: &[WebMedia],
+    previous: Option<&Comment>,
+    opts: &WebMediaOptions<'_>,
+    deadline: tokio::time::Instant,
+) -> Vec<CommentMedia> {
+    if items.is_empty() {
+        return Vec::new();
+    }
+    if !opts.download_media {
+        if let Some(prev) = previous.filter(|p| !p.media.is_empty()) {
+            return prev.media.clone();
+        }
+        return Vec::new();
+    }
+    // Never downgrade already-archived media (e.g. an MTProto audio/video/document)
+    // back to a web poster or unarchived placeholder on a web-only run.
+    if items.len() == 1
+        && matches!(
+            &items[0],
+            WebMedia::Unarchived { .. } | WebMedia::VideoPoster { .. }
+        )
+    {
+        if let Some(prev) = previous {
+            let has_valid_archived = prev.media.iter().any(CommentMedia::is_archived)
+                && prev.media.iter().all(|m| {
+                    !m.is_archived()
+                        || media_file_available(
+                            opts.site,
+                            m,
+                            opts.video_release_base,
+                            opts.media_releases,
+                        )
+                });
+            if has_valid_archived {
+                return prev.media.clone();
+            }
+        }
+    }
+
+    let timeout = Duration::from_secs(COMMENT_MEDIA_TIMEOUT_SECS);
+    let mut out = Vec::with_capacity(items.len());
+    for (idx, item) in items.iter().enumerate() {
+        let slot = idx + 1;
+        let prev_slot = previous.and_then(|p| p.media.get(idx));
+        match item {
+            WebMedia::Photo { url, key } => {
+                if let Some(prev @ CommentMedia::Photo { web_key, .. }) = prev_slot {
+                    let available = media_file_available(
+                        opts.site,
+                        prev,
+                        opts.video_release_base,
+                        opts.media_releases,
+                    );
+                    if available
+                        && (prev.source() == Some(CommentMediaSource::Mtproto)
+                            || key.is_none()
+                            || web_key == key)
+                    {
+                        out.push(prev.clone());
+                        continue;
+                    }
+                }
+                let ext = ext_from_url(url, "jpg");
+                let file = comment_media_filename(peer_id, comment_id, slot, &ext);
+                let dest = local_media_path(opts.site, &file);
+                match download_media_bounded(client, url, &dest, deadline, timeout).await {
+                    Ok(bytes) => out.push(CommentMedia::Photo {
+                        file,
+                        storage: CommentMediaStorage::Local,
+                        source: Some(CommentMediaSource::Web),
+                        media_id: None,
+                        bytes: Some(bytes),
+                        web_key: key.clone(),
+                    }),
+                    Err(BoundedDownloadError::Permanent(err)) => {
+                        tracing::warn!(
+                            "discussions (web): comment {comment_id} photo unavailable: {err:#}"
+                        );
+                        out.push(CommentMedia::Unarchived {
+                            label: None,
+                            source: Some(CommentMediaSource::Web),
+                        });
+                    }
+                    Err(BoundedDownloadError::Transient(err)) => {
+                        tracing::warn!(
+                            "discussions (web): comment {comment_id} photo download failed: {err:#}"
+                        );
+                        if let Some(prev) = prev_slot.filter(|p| {
+                            p.is_archived()
+                                && media_file_available(
+                                    opts.site,
+                                    p,
+                                    opts.video_release_base,
+                                    opts.media_releases,
+                                )
+                        }) {
+                            out.push(prev.clone());
+                        }
+                    }
+                }
+            }
+            WebMedia::Sticker { url, key } => {
+                if let Some(
+                    prev @ CommentMedia::Sticker {
+                        source, web_key, ..
+                    },
+                ) = prev_slot
+                {
+                    let available = media_file_available(
+                        opts.site,
+                        prev,
+                        opts.video_release_base,
+                        opts.media_releases,
+                    );
+                    if available
+                        && (*source == Some(CommentMediaSource::Mtproto)
+                            || key.is_none()
+                            || web_key == key)
+                    {
+                        out.push(prev.clone());
+                        continue;
+                    }
+                }
+                let ext = ext_from_url(url, "webp");
+                let file = comment_media_filename(peer_id, comment_id, slot, &ext);
+                let dest = local_media_path(opts.site, &file);
+                match download_media_bounded(client, url, &dest, deadline, timeout).await {
+                    Ok(bytes) => out.push(CommentMedia::Sticker {
+                        file,
+                        storage: CommentMediaStorage::Local,
+                        source: Some(CommentMediaSource::Web),
+                        media_id: None,
+                        bytes: Some(bytes),
+                        web_key: key.clone(),
+                    }),
+                    Err(BoundedDownloadError::Permanent(err)) => {
+                        tracing::warn!(
+                            "discussions (web): comment {comment_id} sticker unavailable: {err:#}"
+                        );
+                        out.push(CommentMedia::Unarchived {
+                            label: None,
+                            source: Some(CommentMediaSource::Web),
+                        });
+                    }
+                    Err(BoundedDownloadError::Transient(err)) => {
+                        tracing::warn!(
+                            "discussions (web): comment {comment_id} sticker download failed: {err:#}"
+                        );
+                        if let Some(prev) = prev_slot.filter(|p| {
+                            p.is_archived()
+                                && media_file_available(
+                                    opts.site,
+                                    p,
+                                    opts.video_release_base,
+                                    opts.media_releases,
+                                )
+                        }) {
+                            out.push(prev.clone());
+                        }
+                    }
+                }
+            }
+            WebMedia::Video { url } => {
+                let storage = if opts.video_release_base.is_some() {
+                    CommentMediaStorage::Release
+                } else {
+                    CommentMediaStorage::Local
+                };
+                if let Some(
+                    prev @ CommentMedia::Video {
+                        storage: prev_storage,
+                        ..
+                    },
+                ) = prev_slot
+                {
+                    if *prev_storage == storage
+                        && media_file_available(
+                            opts.site,
+                            prev,
+                            opts.video_release_base,
+                            opts.media_releases,
+                        )
+                    {
+                        out.push(prev.clone());
+                        continue;
+                    }
+                }
+                let ext = ext_from_url(url, "mp4");
+                let file = comment_media_filename(peer_id, comment_id, slot, &ext);
+                if storage == CommentMediaStorage::Release {
+                    if let Some(bytes) = release_file_available(
+                        opts.site,
+                        &file,
+                        opts.video_release_base,
+                        opts.media_releases,
+                    ) {
+                        out.push(CommentMedia::Video {
+                            file,
+                            storage,
+                            source: Some(CommentMediaSource::Web),
+                            media_id: None,
+                            bytes: Some(bytes),
+                        });
+                        continue;
+                    }
+                }
+                let dest = match storage {
+                    CommentMediaStorage::Release => release_staging_path(opts.site, &file),
+                    CommentMediaStorage::Local => local_media_path(opts.site, &file),
+                };
+                match download_media_bounded(client, url, &dest, deadline, timeout).await {
+                    Ok(bytes) => out.push(CommentMedia::Video {
+                        file,
+                        storage,
+                        source: Some(CommentMediaSource::Web),
+                        media_id: None,
+                        bytes: Some(bytes),
+                    }),
+                    Err(BoundedDownloadError::Permanent(err)) => {
+                        tracing::warn!(
+                            "discussions (web): comment {comment_id} video unavailable: {err:#}"
+                        );
+                        out.push(CommentMedia::Unarchived {
+                            label: None,
+                            source: Some(CommentMediaSource::Web),
+                        });
+                    }
+                    Err(BoundedDownloadError::Transient(err)) => {
+                        tracing::warn!(
+                            "discussions (web): comment {comment_id} video download failed: {err:#}"
+                        );
+                        if let Some(prev) = prev_slot.filter(|p| {
+                            p.is_archived()
+                                && media_file_available(
+                                    opts.site,
+                                    p,
+                                    opts.video_release_base,
+                                    opts.media_releases,
+                                )
+                        }) {
+                            out.push(prev.clone());
+                        }
+                    }
+                }
+            }
+            WebMedia::VideoPoster { poster, duration } => {
+                if let Some(prev @ CommentMedia::Video { .. }) = prev_slot {
+                    if media_file_available(
+                        opts.site,
+                        prev,
+                        opts.video_release_base,
+                        opts.media_releases,
+                    ) {
+                        out.push(prev.clone());
+                        continue;
+                    }
+                }
+                if opts.video_release_base.is_some() && want_videos() {
+                    if let Some((file, bytes)) =
+                        find_released_comment_video(opts.media_releases, peer_id, comment_id, slot)
+                    {
+                        out.push(CommentMedia::Video {
+                            file,
+                            storage: CommentMediaStorage::Release,
+                            source: Some(CommentMediaSource::Mtproto),
+                            media_id: None,
+                            bytes: Some(bytes),
+                        });
+                        continue;
+                    }
+                }
+                if let Some(prev @ CommentMedia::VideoPoster { file: Some(_), .. }) = prev_slot {
+                    if media_file_available(
+                        opts.site,
+                        prev,
+                        opts.video_release_base,
+                        opts.media_releases,
+                    ) {
+                        out.push(prev.clone());
+                        continue;
+                    }
+                }
+                let file = match poster.as_deref() {
+                    Some(poster_url) => {
+                        let ext = ext_from_url(poster_url, "jpg");
+                        let fname = comment_poster_filename(peer_id, comment_id, slot, &ext);
+                        let dest = local_media_path(opts.site, &fname);
+                        match download_media_bounded(client, poster_url, &dest, deadline, timeout)
+                            .await
+                        {
+                            Ok(_) => Some(fname),
+                            Err(err) => {
+                                tracing::warn!(
+                                    "discussions (web): comment {comment_id} video poster skipped: {err}"
+                                );
+                                None
+                            }
+                        }
+                    }
+                    None => None,
+                };
+                out.push(CommentMedia::VideoPoster {
+                    file,
+                    duration: duration.clone(),
+                });
+            }
+            WebMedia::Audio { url, title } => {
+                if let Some(prev @ CommentMedia::Audio { .. }) = prev_slot {
+                    if media_file_available(
+                        opts.site,
+                        prev,
+                        opts.video_release_base,
+                        opts.media_releases,
+                    ) {
+                        out.push(prev.clone());
+                        continue;
+                    }
+                }
+                let ext = ext_from_url(url, "ogg");
+                let file = comment_media_filename(peer_id, comment_id, slot, &ext);
+                let dest = local_media_path(opts.site, &file);
+                match download_media_bounded(client, url, &dest, deadline, timeout).await {
+                    Ok(bytes) => out.push(CommentMedia::Audio {
+                        file,
+                        storage: CommentMediaStorage::Local,
+                        title: title.clone(),
+                        source: Some(CommentMediaSource::Web),
+                        media_id: None,
+                        bytes: Some(bytes),
+                    }),
+                    Err(BoundedDownloadError::Permanent(err)) => {
+                        tracing::warn!(
+                            "discussions (web): comment {comment_id} audio unavailable: {err:#}"
+                        );
+                        out.push(CommentMedia::Unarchived {
+                            label: title.clone(),
+                            source: Some(CommentMediaSource::Web),
+                        });
+                    }
+                    Err(BoundedDownloadError::Transient(err)) => {
+                        tracing::warn!(
+                            "discussions (web): comment {comment_id} audio download failed: {err:#}"
+                        );
+                        if let Some(prev) = prev_slot.filter(|p| {
+                            p.is_archived()
+                                && media_file_available(
+                                    opts.site,
+                                    p,
+                                    opts.video_release_base,
+                                    opts.media_releases,
+                                )
+                        }) {
+                            out.push(prev.clone());
+                        }
+                    }
+                }
+            }
+            WebMedia::Document { url, name } => {
+                let archive_ext = tar_xz_ext(name);
+                let storage = if opts.video_release_base.is_some() && archive_ext.is_some() {
+                    CommentMediaStorage::Release
+                } else {
+                    CommentMediaStorage::Local
+                };
+                if let Some(
+                    prev @ CommentMedia::Document {
+                        storage: prev_storage,
+                        ..
+                    },
+                ) = prev_slot
+                {
+                    if *prev_storage == storage
+                        && media_file_available(
+                            opts.site,
+                            prev,
+                            opts.video_release_base,
+                            opts.media_releases,
+                        )
+                    {
+                        out.push(prev.clone());
+                        continue;
+                    }
+                }
+                let ext = archive_ext.unwrap_or_else(|| ext_from_url(url, &doc_ext(name)));
+                let file = comment_media_filename(peer_id, comment_id, slot, &ext);
+                if storage == CommentMediaStorage::Release {
+                    if let Some(bytes) = release_file_available(
+                        opts.site,
+                        &file,
+                        opts.video_release_base,
+                        opts.media_releases,
+                    ) {
+                        out.push(CommentMedia::Document {
+                            file,
+                            name: name.clone(),
+                            storage,
+                            source: Some(CommentMediaSource::Web),
+                            media_id: None,
+                            bytes: Some(bytes),
+                        });
+                        continue;
+                    }
+                }
+                let dest = match storage {
+                    CommentMediaStorage::Release => release_staging_path(opts.site, &file),
+                    CommentMediaStorage::Local => local_media_path(opts.site, &file),
+                };
+                match download_media_bounded(client, url, &dest, deadline, timeout).await {
+                    Ok(bytes) => out.push(CommentMedia::Document {
+                        file,
+                        name: name.clone(),
+                        storage,
+                        source: Some(CommentMediaSource::Web),
+                        media_id: None,
+                        bytes: Some(bytes),
+                    }),
+                    Err(BoundedDownloadError::Permanent(err)) => {
+                        tracing::warn!(
+                            "discussions (web): comment {comment_id} document unavailable: {err:#}"
+                        );
+                        out.push(CommentMedia::Unarchived {
+                            label: Some(name.clone()),
+                            source: Some(CommentMediaSource::Web),
+                        });
+                    }
+                    Err(BoundedDownloadError::Transient(err)) => {
+                        tracing::warn!(
+                            "discussions (web): comment {comment_id} document download failed: {err:#}"
+                        );
+                        if let Some(prev) = prev_slot.filter(|p| {
+                            p.is_archived()
+                                && media_file_available(
+                                    opts.site,
+                                    p,
+                                    opts.video_release_base,
+                                    opts.media_releases,
+                                )
+                        }) {
+                            out.push(prev.clone());
+                        }
+                    }
+                }
+            }
+            WebMedia::Unarchived { label } => {
+                if let Some(prev) = prev_slot.filter(|p| {
+                    p.is_archived()
+                        && media_file_available(
+                            opts.site,
+                            p,
+                            opts.video_release_base,
+                            opts.media_releases,
+                        )
+                }) {
+                    out.push(prev.clone());
+                } else {
+                    out.push(CommentMedia::Unarchived {
+                        label: label.clone(),
+                        source: Some(CommentMediaSource::Web),
+                    });
+                }
+            }
+        }
+    }
+    out
 }
 
 /// Extract a single-segment public Telegram username from `https://t.me/<user>`.
@@ -1163,6 +2006,8 @@ mod tests {
             &base,
             Duration::ZERO,
             10,
+            true,
+            None,
         )
         .await
         .unwrap();
@@ -1226,6 +2071,8 @@ mod tests {
             &base,
             Duration::ZERO,
             100,
+            true,
+            None,
         )
         .await
         .unwrap();
@@ -1254,6 +2101,7 @@ mod tests {
                     body_html: "Kept".into(),
                     reply_to: None,
                     has_media: false,
+                    media: vec![],
                     by_channel: Some(false),
                 }],
             }],
@@ -1267,6 +2115,8 @@ mod tests {
             &server2.uri(),
             Duration::ZERO,
             10,
+            true,
+            None,
         )
         .await
         .unwrap_err();
@@ -1295,11 +2145,20 @@ mod tests {
                     body_html: "#legacy".into(),
                     reply_to: None,
                     has_media: false,
+                    media: vec![],
                     by_channel: None,
                 }],
             }],
         );
-        let ids: Vec<(u64, bool)> = build_schedule(&posts, &archive)
+        let empty_inv = BTreeMap::new();
+        let site = temp_site("schedule");
+        let opts = WebMediaOptions {
+            site: &site,
+            download_media: true,
+            video_release_base: None,
+            media_releases: &empty_inv,
+        };
+        let ids: Vec<(u64, bool)> = build_schedule(&posts, &archive, &opts)
             .into_iter()
             .map(|(p, rot)| (p.primary_id, rot))
             .collect();
@@ -1315,5 +2174,393 @@ mod tests {
                 (4, true)
             ]
         );
+    }
+
+    #[tokio::test]
+    async fn archives_comment_media_from_web_embed_and_preserves_mtproto_media() {
+        let server = MockServer::start().await;
+        let base = server.uri();
+        let api_url = format!("{base}/api/method?api_hash=abc");
+
+        // 1: Photo album (2 photos), 2: Video (2 duplicate <video> tags -> 1 Release video),
+        // 3: Poster-only video, 4: Voice note, 5: Downloadable PDF, 6: Non-downloadable audio doc,
+        // 7: Static sticker, 8: Poll (unarchivable).
+        let comments_html = format!(
+            "{}{}{}{}{}{}{}{}",
+            comment_html_block(
+                101,
+                r#"<span class="tgme_widget_message_author_name"><span class="name">Alice</span></span>"#,
+                None,
+                "Album",
+                "2026-11-04T06:00:00+00:00",
+                &format!(
+                    r#"<div class="tgme_widget_message_grouped_wrap">
+                         <a class="tgme_widget_message_photo_wrap 111 222_333" style="background-image:url('{base}/cdn/a.jpg')"></a>
+                         <a class="tgme_widget_message_photo_wrap 444" style="background-image:url('{base}/cdn/b.png')"></a>
+                       </div>"#
+                ),
+            ),
+            comment_html_block(
+                102,
+                r#"<span class="tgme_widget_message_author_name"><span class="name">Bob</span></span>"#,
+                None,
+                "Clip",
+                "2026-11-04T06:01:00+00:00",
+                &format!(
+                    r#"<a class="tgme_widget_message_video_player blured" href="https://t.me/testchan/2175?comment=102">
+                         <video src="{base}/cdn/clip.mp4?token=abc" class="js-message_video_blured" muted></video>
+                         <div class="tgme_widget_message_video_wrap">
+                           <video src="{base}/cdn/clip.mp4?token=abc" class="js-message_video"></video>
+                         </div>
+                       </a>"#
+                ),
+            ),
+            comment_html_block(
+                103,
+                r#"<span class="tgme_widget_message_author_name"><span class="name">Carol</span></span>"#,
+                None,
+                "",
+                "2026-11-04T06:02:00+00:00",
+                &format!(
+                    r#"<a class="tgme_widget_message_video_player" href="https://t.me/testchan/2175?comment=103">
+                         <i class="tgme_widget_message_video_thumb" style="background-image:url('{base}/cdn/poster.jpg')"></i>
+                         <time class="message_video_duration">1:23</time>
+                       </a>"#
+                ),
+            ),
+            comment_html_block(
+                104,
+                r#"<span class="tgme_widget_message_author_name"><span class="name">Dan</span></span>"#,
+                None,
+                "",
+                "2026-11-04T06:03:00+00:00",
+                &format!(
+                    r#"<div class="tgme_widget_message_voice_player">
+                         <audio src="{base}/cdn/voice.ogg"></audio>
+                       </div>"#
+                ),
+            ),
+            comment_html_block(
+                105,
+                r#"<span class="tgme_widget_message_author_name"><span class="name">Eve</span></span>"#,
+                None,
+                "",
+                "2026-11-04T06:04:00+00:00",
+                &format!(
+                    r#"<a class="tgme_widget_message_document_wrap" href="{base}/cdn/spec.pdf">
+                         <div class="tgme_widget_message_document_title">spec.pdf</div>
+                       </a>"#
+                ),
+            ),
+            comment_html_block(
+                106,
+                r#"<span class="tgme_widget_message_author_name"><span class="name">Frank</span></span>"#,
+                None,
+                "",
+                "2026-11-04T06:05:00+00:00",
+                r#"<a class="tgme_widget_message_document_wrap" href="https://t.me/testchan/2175?comment=106">
+                     <div class="tgme_widget_message_document_icon audio"></div>
+                     <div class="tgme_widget_message_document_title">Track Name</div>
+                     <div class="tgme_widget_message_document_extra">Band Name</div>
+                   </a>"#,
+            ),
+            comment_html_block(
+                107,
+                r#"<span class="tgme_widget_message_author_name"><span class="name">Grace</span></span>"#,
+                None,
+                "",
+                "2026-11-04T06:06:00+00:00",
+                &format!(
+                    r#"<div class="tgme_widget_message_sticker_wrap">
+                         <i class="tgme_widget_message_sticker" data-webp="{base}/cdn/st.webp"></i>
+                       </div>"#
+                ),
+            ),
+            comment_html_block(
+                108,
+                r#"<span class="tgme_widget_message_author_name"><span class="name">Heidi</span></span>"#,
+                None,
+                "",
+                "2026-11-04T06:07:00+00:00",
+                r#"<div class="tgme_widget_message_poll">Vote</div>"#,
+            ),
+        );
+
+        Mock::given(method("GET"))
+            .and(path("/testchan/2175"))
+            .and(query_param("embed", "1"))
+            .and(query_param("discussion", "1"))
+            .respond_with(ResponseTemplate::new(200).set_body_string(embed_page(
+                &api_url,
+                "c2033173701_64215666",
+                2629,
+                None,
+                &comments_html,
+            )))
+            .mount(&server)
+            .await;
+
+        for (p, body) in [
+            ("/cdn/a.jpg", "PHOTO-A"),
+            ("/cdn/b.png", "PHOTO-B"),
+            ("/cdn/clip.mp4", "VIDEO-CLIP"),
+            ("/cdn/poster.jpg", "POSTER-JPG"),
+            ("/cdn/voice.ogg", "VOICE-OGG"),
+            ("/cdn/spec.pdf", "PDF-DATA"),
+            ("/cdn/st.webp", "WEBP-STICKER"),
+        ] {
+            Mock::given(method("GET"))
+                .and(path(p))
+                .respond_with(ResponseTemplate::new(200).set_body_string(body))
+                .expect(1) // Second sync must hit cache without re-downloading!
+                .mount(&server)
+                .await;
+        }
+
+        let site = temp_site("web-media");
+        let client = Client::new();
+        let release_base = "https://github.com/o/r/releases/download/media";
+
+        // Run 1: downloads all attachments (video staged for Release, rest local).
+        sync_with_base(
+            &client,
+            &[post(2175)],
+            &site,
+            "testchan",
+            &base,
+            Duration::ZERO,
+            10,
+            true,
+            Some(release_base),
+        )
+        .await
+        .unwrap();
+
+        let archive = Archive::load(&site, "testchan").unwrap();
+        let comments = &archive.posts[&2175][0].comments;
+        assert_eq!(comments.len(), 8);
+
+        // 101: 2-photo album
+        assert_eq!(comments[0].media.len(), 2);
+        assert!(matches!(
+            &comments[0].media[0],
+            CommentMedia::Photo { file, web_key, .. }
+            if file == "comment-2033173701-101-01.jpg" && web_key.as_deref() == Some("111_222_333")
+        ));
+        assert!(matches!(
+            &comments[0].media[1],
+            CommentMedia::Photo { file, .. } if file == "comment-2033173701-101-02.png"
+        ));
+        assert_eq!(
+            std::fs::read(local_media_path(&site, "comment-2033173701-101-01.jpg")).unwrap(),
+            b"PHOTO-A"
+        );
+        assert_eq!(
+            std::fs::read(local_media_path(&site, "comment-2033173701-101-02.png")).unwrap(),
+            b"PHOTO-B"
+        );
+
+        // 102: deduplicated Release video
+        assert_eq!(comments[1].media.len(), 1);
+        assert!(matches!(
+            &comments[1].media[0],
+            CommentMedia::Video {
+                file,
+                storage: CommentMediaStorage::Release,
+                bytes: Some(10),
+                ..
+            } if file == "comment-2033173701-102-01.mp4"
+        ));
+        assert_eq!(
+            std::fs::read(release_staging_path(&site, "comment-2033173701-102-01.mp4")).unwrap(),
+            b"VIDEO-CLIP"
+        );
+
+        // 103: poster-only video
+        assert!(matches!(
+            &comments[2].media[..],
+            [CommentMedia::VideoPoster { file: Some(f), duration: Some(d) }]
+            if f == "comment-2033173701-103-01-poster.jpg" && d == "1:23"
+        ));
+        assert_eq!(
+            std::fs::read(local_media_path(
+                &site,
+                "comment-2033173701-103-01-poster.jpg"
+            ))
+            .unwrap(),
+            b"POSTER-JPG"
+        );
+
+        // 104: voice audio
+        assert!(matches!(
+            &comments[3].media[..],
+            [CommentMedia::Audio { file, .. }] if file == "comment-2033173701-104-01.ogg"
+        ));
+
+        // 105: downloadable PDF
+        assert!(matches!(
+            &comments[4].media[..],
+            [CommentMedia::Document { file, name, storage: CommentMediaStorage::Local, .. }]
+            if file == "comment-2033173701-105-01.pdf" && name == "spec.pdf"
+        ));
+
+        // 106: non-downloadable audio doc retains performer + track title
+        assert!(matches!(
+            &comments[5].media[..],
+            [CommentMedia::Unarchived { label: Some(l), source: Some(CommentMediaSource::Web) }]
+            if l == "Band Name — Track Name"
+        ));
+
+        // 107: sticker
+        assert!(matches!(
+            &comments[6].media[..],
+            [CommentMedia::Sticker { file, .. }] if file == "comment-2033173701-107-01.webp"
+        ));
+
+        // 108: poll -> unarchived
+        assert!(matches!(
+            &comments[7].media[..],
+            [CommentMedia::Unarchived {
+                label: None,
+                source: Some(CommentMediaSource::Web)
+            }]
+        ));
+
+        // Seed an MTProto-archived audio on comment 106 (simulating a prior MTProto run)
+        // and confirm that Run 2 (web-only) preserves it AND reuses all cached files without re-downloading.
+        let mut upgraded = archive.clone();
+        std::fs::write(
+            local_media_path(&site, "comment-2033173701-106-01.mp3"),
+            b"MTPROTO-MP3",
+        )
+        .unwrap();
+        upgraded.posts.get_mut(&2175).unwrap()[0].comments[5].media = vec![CommentMedia::Audio {
+            file: "comment-2033173701-106-01.mp3".into(),
+            storage: CommentMediaStorage::Local,
+            title: Some("Band Name — Track Name".into()),
+            source: Some(CommentMediaSource::Mtproto),
+            media_id: Some(777),
+            bytes: Some(11),
+        }];
+        upgraded.save(&site).unwrap();
+
+        sync_with_base(
+            &client,
+            &[post(2175)],
+            &site,
+            "testchan",
+            &base,
+            Duration::ZERO,
+            10,
+            true,
+            Some(release_base),
+        )
+        .await
+        .unwrap();
+
+        let after = Archive::load(&site, "testchan").unwrap();
+        assert!(matches!(
+            &after.posts[&2175][0].comments[5].media[..],
+            [CommentMedia::Audio {
+                file,
+                source: Some(CommentMediaSource::Mtproto),
+                ..
+            }] if file == "comment-2033173701-106-01.mp3"
+        ));
+
+        let _ = std::fs::remove_dir_all(&site);
+    }
+
+    #[tokio::test]
+    async fn web_poster_reuses_confirmed_release_video_and_no_media_skips_downloads() {
+        let server = MockServer::start().await;
+        let base = server.uri();
+        let api_url = format!("{base}/api/method?api_hash=abc");
+        let comments_html = comment_html_block(
+            201,
+            r#"<span class="tgme_widget_message_author_name"><span class="name">Alice</span></span>"#,
+            None,
+            "Big video",
+            "2026-11-04T06:00:00+00:00",
+            &format!(
+                r#"<a class="tgme_widget_message_video_player" href="https://t.me/testchan/50?comment=201">
+                     <i class="tgme_widget_message_video_thumb" style="background-image:url('{base}/cdn/poster.jpg')"></i>
+                     <time class="message_video_duration">2:00</time>
+                   </a>"#
+            ),
+        );
+        Mock::given(method("GET"))
+            .and(path("/testchan/50"))
+            .and(query_param("embed", "1"))
+            .and(query_param("discussion", "1"))
+            .respond_with(ResponseTemplate::new(200).set_body_string(embed_page(
+                &api_url,
+                "c2033173701_64215666",
+                99,
+                None,
+                &comments_html,
+            )))
+            .mount(&server)
+            .await;
+        Mock::given(method("GET"))
+            .and(path("/cdn/poster.jpg"))
+            .respond_with(ResponseTemplate::new(200).set_body_string("POSTER"))
+            .expect(0) // Must NOT fetch poster when Release video exists OR when download_media=false!
+            .mount(&server)
+            .await;
+
+        let site = temp_site("web-release-reuse");
+        std::fs::create_dir_all(&site).unwrap();
+        std::fs::write(
+            site.join(".image-releases.remote.tsv"),
+            "media\tcomment-2033173701-201-01.mp4\t9876543\n",
+        )
+        .unwrap();
+        let client = Client::new();
+        sync_with_base(
+            &client,
+            &[post(50)],
+            &site,
+            "testchan",
+            &base,
+            Duration::ZERO,
+            10,
+            true,
+            Some("https://github.com/o/r/releases/download/media"),
+        )
+        .await
+        .unwrap();
+        let archive = Archive::load(&site, "testchan").unwrap();
+        assert!(matches!(
+            &archive.posts[&50][0].comments[0].media[..],
+            [CommentMedia::Video {
+                file,
+                storage: CommentMediaStorage::Release,
+                bytes: Some(9876543),
+                ..
+            }] if file == "comment-2033173701-201-01.mp4"
+        ));
+
+        // `--no-media` skips downloads on a fresh site.
+        let site2 = temp_site("web-no-media");
+        sync_with_base(
+            &client,
+            &[post(50)],
+            &site2,
+            "testchan",
+            &base,
+            Duration::ZERO,
+            10,
+            false,
+            None,
+        )
+        .await
+        .unwrap();
+        let archive2 = Archive::load(&site2, "testchan").unwrap();
+        assert!(archive2.posts[&50][0].comments[0].has_media);
+        assert!(archive2.posts[&50][0].comments[0].media.is_empty());
+
+        let _ = std::fs::remove_dir_all(&site);
+        let _ = std::fs::remove_dir_all(&site2);
     }
 }

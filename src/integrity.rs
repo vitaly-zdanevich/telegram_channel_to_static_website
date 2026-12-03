@@ -41,7 +41,12 @@ pub fn require_release_media<'a>(
             .iter()
             .filter(|download| download.release)
             .map(|download| download.filename.as_str())
-            .chain(post.release_videos.iter().map(|rv| rv.filename.as_str()));
+            .chain(post.release_videos.iter().map(|rv| rv.filename.as_str()))
+            .chain(
+                post.discussion_release_media
+                    .iter()
+                    .map(|rv| rv.filename.as_str()),
+            );
         for filename in filenames {
             let staged = staging.join(filename);
             // Any staged file takes precedence because CI uploads it with
@@ -72,6 +77,12 @@ pub fn require_release_media<'a>(
 // carousel). `url="…"` (release videos) and `@/…` (internal links) are ignored.
 static REF_LINK: Lazy<Regex> = Lazy::new(|| Regex::new(r"\]\(([^)\s]+)").unwrap());
 static REF_SRC: Lazy<Regex> = Lazy::new(|| Regex::new(r#"src="([^"]+)""#).unwrap());
+static S_COMMENT_MEDIA_REF: Lazy<scraper::Selector> = Lazy::new(|| {
+    scraper::Selector::parse(
+        ".comment-media img[src], .comment-media video[src], .comment-media audio[src], .comment-media a[href]",
+    )
+    .unwrap()
+});
 
 #[derive(Default, Debug)]
 pub struct Report {
@@ -121,9 +132,57 @@ pub fn check(site: &Path) -> Report {
                     r.missing.push((name.clone(), rf.to_string()));
                 }
             }
+            for rf in discussion_media_refs(&md) {
+                if !seen.insert(rf.clone()) {
+                    continue;
+                }
+                let candidates = candidate_paths(&bundle, &static_dir, &rf);
+                if candidates.is_empty() {
+                    continue;
+                }
+                r.checked += 1;
+                if !candidates.iter().any(|p| p.exists()) {
+                    r.missing.push((name.clone(), rf));
+                }
+            }
         }
     }
     r
+}
+
+/// Extract local `/comment-media/...` references from `[extra].discussions_html`
+/// in front matter (only inside `.comment-media`, never user-supplied comment links).
+fn discussion_media_refs(md: &str) -> Vec<String> {
+    let Some(rest) = md.strip_prefix("+++\n") else {
+        return Vec::new();
+    };
+    let Some((front, _)) = rest.split_once("\n+++\n") else {
+        return Vec::new();
+    };
+    let Ok(parsed) = toml::from_str::<toml::Value>(front) else {
+        return Vec::new();
+    };
+    let Some(html) = parsed
+        .get("extra")
+        .and_then(|e| e.get("discussions_html"))
+        .and_then(|v| v.as_str())
+    else {
+        return Vec::new();
+    };
+    let fragment = scraper::Html::parse_fragment(html);
+    let mut out = Vec::new();
+    for el in fragment.select(&S_COMMENT_MEDIA_REF) {
+        let attr = el
+            .value()
+            .attr("src")
+            .or_else(|| el.value().attr("href"))
+            .unwrap_or("")
+            .trim();
+        if attr.contains("/comment-media/") {
+            out.push(attr.to_owned());
+        }
+    }
+    out
 }
 
 /// Where a reference could resolve on disk. Empty = not a local media file
@@ -132,6 +191,13 @@ fn candidate_paths(bundle: &Path, static_dir: &Path, rf: &str) -> Vec<PathBuf> {
     if let Some(i) = rf.find("/media/") {
         // Deduped shared media (absolute or root-relative /media/<hash>.<ext>).
         return vec![static_dir.join("media").join(&rf[i + "/media/".len()..])];
+    }
+    if let Some(i) = rf.find("/comment-media/") {
+        let fname = &rf[i + "/comment-media/".len()..];
+        if crate::discussions::safe_media_filename(fname) {
+            return vec![static_dir.join("comment-media").join(fname)];
+        }
+        return Vec::new();
     }
     if rf.starts_with("http")
         || rf.starts_with("@/")
@@ -168,6 +234,7 @@ mod tests {
                 release: true,
             }],
             release_videos: vec![],
+            discussion_release_media: vec![],
         };
         let check = || require_release_media(&dir, [&post]);
         assert!(check().unwrap_err().to_string().contains("2190-01.mp4"));
@@ -211,13 +278,41 @@ mod tests {
                 filename: "2295-01.mp4".into(),
                 bytes: 18_459_966,
             }],
+            discussion_release_media: vec![],
         };
         assert!(require_release_media(&dir, [&reused]).is_err());
         write(
             &inventory,
-            "media\t2190-01.mp4\t6464966\nmedia\t2295-01.mp4\t18459966\n",
+            "media\t2190-01.mp4\t6464966\nmedia\t2295-01.mp4\t18459966\nmedia\tcomment-77-12-01.mp4\t4096\n",
         );
-        require_release_media(&dir, [&post, &reused]).unwrap();
+        let comment_rel = crate::render::RenderedPost {
+            slug: "2026-09-21-2175".into(),
+            title: String::new(),
+            index_md: String::new(),
+            og_image: None,
+            downloads: vec![],
+            release_videos: vec![],
+            discussion_release_media: vec![crate::render::ReleaseVideo {
+                url: "https://github.com/o/r/releases/download/media/comment-77-12-01.mp4".into(),
+                filename: "comment-77-12-01.mp4".into(),
+                bytes: 4096,
+            }],
+        };
+        require_release_media(&dir, [&post, &reused, &comment_rel]).unwrap();
+        let missing_comment_rel = crate::render::RenderedPost {
+            slug: "2026-09-21-2176".into(),
+            title: String::new(),
+            index_md: String::new(),
+            og_image: None,
+            downloads: vec![],
+            release_videos: vec![],
+            discussion_release_media: vec![crate::render::ReleaseVideo {
+                url: "https://github.com/o/r/releases/download/media/comment-77-99-01.mp4".into(),
+                filename: "comment-77-99-01.mp4".into(),
+                bytes: 4096,
+            }],
+        };
+        assert!(require_release_media(&dir, [&missing_comment_rel]).is_err());
         fs::remove_dir_all(&dir).unwrap();
     }
 
@@ -247,6 +342,43 @@ mod tests {
         assert!(missing.contains(&"gone.jpg"), "{r:?}");
         assert!(missing.contains(&"lost.mp3"), "{r:?}");
         assert_eq!(r.missing.len(), 2, "{r:?}");
+        let _ = fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn checks_local_comment_media_references_in_discussions_html() {
+        let dir =
+            std::env::temp_dir().join(format!("tg2zola-int-comment-media-{}", std::process::id()));
+        let _ = fs::remove_dir_all(&dir);
+        let bundle = dir.join("content/posts/2026-09-21-2175");
+        let cdir = dir.join("static/comment-media");
+        fs::create_dir_all(&cdir).unwrap();
+        fs::write(cdir.join("comment-77-12-01.jpg"), "img").unwrap();
+        let html = concat!(
+            "<section class='discussions'>",
+            "<div class='comment-body'><a href='https://evil.test/comment-media/ignored.jpg'>x</a></div>",
+            "<div class='comment-media'>",
+            "<img loading=\"lazy\" src=\"/comment-media/comment-77-12-01.jpg\">",
+            "<audio controls src=\"https://ex.test/repo/comment-media/comment-77-12-02.mp3\"></audio>",
+            "<video controls src=\"https://github.com/o/r/releases/download/media/comment-77-12-03.mp4\"></video>",
+            "</div></section>"
+        );
+        write(
+            &bundle.join("index.md"),
+            &format!(
+                "+++\n[extra]\ndiscussions_html = {}\n+++\nBody\n",
+                crate::render::toml_str(html)
+            ),
+        );
+        let r = check(&dir);
+        assert_eq!(r.checked, 2, "{r:?}");
+        assert_eq!(r.missing.len(), 1, "{r:?}");
+        assert!(
+            r.missing[0]
+                .1
+                .ends_with("/comment-media/comment-77-12-02.mp3"),
+            "{r:?}"
+        );
         let _ = fs::remove_dir_all(&dir);
     }
 }

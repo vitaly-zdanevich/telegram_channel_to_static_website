@@ -8,7 +8,7 @@ use once_cell::sync::Lazy;
 use regex::Regex;
 use std::collections::{HashMap, HashSet};
 
-use crate::media::ext_from_url;
+use crate::media::{ext_from_url, is_tar_xz};
 use crate::model::{Forward, Media, Poll, Post};
 
 /// One media file to fetch directly into the page bundle. The bundle (committed
@@ -50,6 +50,10 @@ pub struct RenderedPost {
     /// Reused GitHub Release videos rendered via `video_ext` without a local
     /// download or staging copy.
     pub release_videos: Vec<ReleaseVideo>,
+    /// GitHub Release media rendered inside attached discussion comments
+    /// (verified by integrity checks and counted in Release storage totals,
+    /// without leaking into channel `video-podcast.xml` episodes).
+    pub discussion_release_media: Vec<ReleaseVideo>,
 }
 
 /// True if the post's first non-empty line is the lone marker `PAGE` (so it
@@ -1094,6 +1098,7 @@ pub fn render_post(
         og_image,
         downloads,
         release_videos,
+        discussion_release_media: Vec::new(),
     }
 }
 
@@ -1134,17 +1139,6 @@ fn push_dl(downloads: &mut Vec<Download>, url: &str, fname: &str, force: bool) {
         local: None,
         release: false,
     });
-}
-
-/// Recognize a complete tar+xz archive or one of GNU `split`'s default
-/// two-letter parts, such as `.tar.xzaa`, `.tar.xzab`, or `.tar.xzac`.
-fn is_tar_xz(filename: &str) -> bool {
-    let filename = filename.to_ascii_lowercase();
-    let Some((_, split_suffix)) = filename.rsplit_once(".tar.xz") else {
-        return false;
-    };
-    split_suffix.is_empty()
-        || (split_suffix.len() == 2 && split_suffix.bytes().all(|byte| byte.is_ascii_lowercase()))
 }
 
 fn front_matter(

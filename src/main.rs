@@ -951,7 +951,7 @@ async fn run(mut s: Settings, init_site: bool) -> Result<()> {
     // Public discussion snapshots: when MTProto didn't sync discussions, fetch
     // them via Telegram's public discussion web embed (`?embed=1&discussion=1`).
     // Disabled discussions neither fetch, load, promote tags, nor render text.
-    let discussions = if s.discussions {
+    let mut discussions = if s.discussions {
         if !mtproto_discussions_synced {
             if let Err(error) = web_discussions::sync(&client, &posts, &s).await {
                 tracing::warn!("discussions (web): sync skipped: {error:#}");
@@ -964,6 +964,16 @@ async fn run(mut s: Settings, init_site: bool) -> Result<()> {
     } else {
         discussions::Archive::empty(&s.channel)
     };
+    let live_post_ids: std::collections::HashSet<u64> =
+        posts.iter().map(|p| p.primary_id).collect();
+    discussions
+        .posts
+        .retain(|post_id, _| live_post_ids.contains(post_id));
+    match discussions::prune_media(&s.site, &discussions) {
+        Ok(0) => {}
+        Ok(n) => info!("discussions: pruned {n} stale comment media file(s)"),
+        Err(error) => tracing::warn!("discussions: could not prune stale comment media: {error:#}"),
+    }
 
     // Promote hashtags authored by the channel / discussion-group admin in
     // comments into post tags before related-post ranking, tag counts,
@@ -1156,6 +1166,16 @@ async fn run(mut s: Settings, init_site: bool) -> Result<()> {
         )?;
     }
 
+    let media_releases = video_release_base
+        .as_deref()
+        .map(|_| media::load_media_release_inventory(&s.site))
+        .unwrap_or_default();
+    let discussion_ctx = discussion_render::RenderContext {
+        base_url: &s.base_url,
+        site: Some(&s.site),
+        video_release_base: video_release_base.as_deref(),
+        media_releases: &media_releases,
+    };
     // Posts are id-ascending; neighbour id+title drive the Next/Prev nav.
     let titles: Vec<String> = posts
         .iter()
@@ -1183,7 +1203,14 @@ async fn run(mut s: Settings, init_site: bool) -> Result<()> {
             });
             let mut rendered = render::render_post(p, &rewriter, false, newer, older, &render_opts);
             if let Some(threads) = discussions.posts.get(&p.primary_id) {
-                discussion_render::attach(&mut rendered, p.primary_id, &s.channel, threads, &ui);
+                discussion_render::attach(
+                    &mut rendered,
+                    p.primary_id,
+                    &s.channel,
+                    threads,
+                    &ui,
+                    &discussion_ctx,
+                );
             }
             rendered
         })
@@ -1293,7 +1320,7 @@ async fn run(mut s: Settings, init_site: bool) -> Result<()> {
         rendered
             .iter()
             .chain(&rendered_pages)
-            .flat_map(|r| &r.release_videos)
+            .flat_map(|r| r.release_videos.iter().chain(&r.discussion_release_media))
             .filter(|rv| seen.insert(rv.filename.as_str()) && !staging.join(&rv.filename).is_file())
             .map(|rv| rv.bytes)
             .sum()
@@ -2227,6 +2254,7 @@ mod tests {
                 filename: "2295-01.mov".into(),
                 bytes: 18_459_966,
             }],
+            discussion_release_media: vec![],
         };
 
         let eps = video_episodes(&[post], &[rendered], &s, Some(release_base));

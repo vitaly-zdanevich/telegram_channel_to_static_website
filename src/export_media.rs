@@ -294,6 +294,7 @@ mod tests {
             og_image: None,
             downloads,
             release_videos: vec![],
+            discussion_release_media: vec![],
         }
     }
 

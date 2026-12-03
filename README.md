@@ -588,9 +588,18 @@ Only publicly accessible threads linked from channel posts are fetched, not
 unrelated group conversations. The tool never joins a group to gain access.
 Individual post pages and full-post views (home feed, `/tags/<tag>/full/`, and
 `/day/<date>/`) show formatted comment text, available author information,
-publication dates and reply links (RSS feeds and title-only listings omit
-comments). Media attachments are represented by links back to Telegram; their
-files are not archived by this feature.
+publication dates, reply links, and archived comment media (RSS feeds and
+title-only listings omit comments). Photos, stickers, voice/audio notes, videos,
+and downloadable documents are archived via both the public web embed and the
+optional MTProto backend (MTProto also recovers original-resolution photos,
+large videos, audio tracks, and documents that Telegram's web preview omits).
+Local comment media is stored under `site/static/comment-media/` (pruned when
+comments are removed), while comment videos, `.tar.xz` archives, and large
+attachments (≥ 50 MiB) offload to the `media` GitHub Release when
+`VIDEO_RELEASES` is enabled and reuse confirmed Release assets across builds.
+Attachments that cannot be archived (polls, contacts, locations, animated
+`.tgs` stickers, files over 2 GiB, or web-only non-downloadable files without
+MTProto) remain linked back to Telegram.
 
 Hashtags written in comments authored by the broadcast channel or its linked
 discussion-group admin (anonymous group admin or posting as the channel/group)

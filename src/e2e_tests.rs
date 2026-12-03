@@ -54,7 +54,9 @@ fn zola_ready() -> bool {
 /// real HTML-minifying build, while preserving Telegram formatting, replies,
 /// and channel-owner hashtag promotion.
 fn mock_discussion() -> crate::discussions::Discussion {
-    use crate::discussions::{Comment, Discussion};
+    use crate::discussions::{
+        Comment, CommentMedia, CommentMediaSource, CommentMediaStorage, Discussion,
+    };
 
     Discussion {
         peer_id: 77,
@@ -79,6 +81,7 @@ fn mock_discussion() -> crate::discussions::Discussion {
                 .into(),
                 reply_to: Some(10),
                 has_media: false,
+                media: vec![],
                 by_channel: Some(false),
             },
             Comment {
@@ -88,6 +91,7 @@ fn mock_discussion() -> crate::discussions::Discussion {
                 body_html: "Reply with an attachment".into(),
                 reply_to: Some(11),
                 has_media: true,
+                media: vec![],
                 by_channel: Some(false),
             },
             Comment {
@@ -97,6 +101,7 @@ fn mock_discussion() -> crate::discussions::Discussion {
                 body_html: "Reply to an unavailable comment #reader_ignored".into(),
                 reply_to: Some(9),
                 has_media: false,
+                media: vec![],
                 by_channel: Some(false),
             },
             // Tags-only channel-owner comment: promoted to post tags + clickable
@@ -108,7 +113,50 @@ fn mock_discussion() -> crate::discussions::Discussion {
                 body_html: "#comment_promoted".into(),
                 reply_to: Some(10),
                 has_media: false,
+                media: vec![],
                 by_channel: Some(true),
+            },
+            Comment {
+                id: 15,
+                author: "Carol".into(),
+                date: "2026-10-12T12:38:00+00:00".into(),
+                body_html: "Archived comment attachments".into(),
+                reply_to: Some(10),
+                has_media: true,
+                media: vec![
+                    CommentMedia::Photo {
+                        file: "comment-77-15-01.jpg".into(),
+                        storage: CommentMediaStorage::Local,
+                        source: Some(CommentMediaSource::Web),
+                        media_id: None,
+                        bytes: Some(5),
+                        web_key: None,
+                    },
+                    CommentMedia::Video {
+                        file: "comment-77-15-02.mp4".into(),
+                        storage: CommentMediaStorage::Local,
+                        source: Some(CommentMediaSource::Web),
+                        media_id: None,
+                        bytes: Some(5),
+                    },
+                    CommentMedia::Audio {
+                        file: "comment-77-15-03.mp3".into(),
+                        storage: CommentMediaStorage::Local,
+                        title: Some("Voice note".into()),
+                        source: Some(CommentMediaSource::Mtproto),
+                        media_id: Some(99),
+                        bytes: Some(5),
+                    },
+                    CommentMedia::Document {
+                        file: "comment-77-15-04.pdf".into(),
+                        name: "notes.pdf".into(),
+                        storage: CommentMediaStorage::Local,
+                        source: Some(CommentMediaSource::Mtproto),
+                        media_id: Some(100),
+                        bytes: Some(5),
+                    },
+                ],
+                by_channel: Some(false),
             },
         ],
     }
@@ -130,6 +178,7 @@ fn mock_owner_tags_only_discussion() -> crate::discussions::Discussion {
             body_html: "#owner_only_tag".into(),
             reply_to: Some(30),
             has_media: false,
+            media: vec![],
             by_channel: Some(true),
         }],
     }
@@ -138,7 +187,7 @@ fn mock_owner_tags_only_discussion() -> crate::discussions::Discussion {
 /// Discussion snapshots render on their own post page and full-post views
 /// (home feed, full tag views, and day views), never in title-only listings,
 /// RSS feeds, or the public snapshot file, including project-base builds.
-fn assert_discussions(public: &std::path::Path) {
+fn assert_discussions(public: &std::path::Path, base: &str) {
     let html = fs::read_to_string(public.join("posts/1/index.html")).unwrap();
     let document = scraper::Html::parse_document(&html);
     let select = |selector: &str| scraper::Selector::parse(selector).unwrap();
@@ -153,12 +202,12 @@ fn assert_discussions(public: &std::path::Path) {
             .unwrap()
             .text()
             .collect::<String>(),
-        "Comments (3)"
+        "Comments (4)"
     );
     let comments: Vec<_> = section
         .select(&select(".discussion-comments > li"))
         .collect();
-    assert_eq!(comments.len(), 3);
+    assert_eq!(comments.len(), 4);
     assert!(
         !html.contains("comment-77-14"),
         "tags-only owner comment should be hidden"
@@ -270,11 +319,55 @@ fn assert_discussions(public: &std::path::Path) {
         .next()
         .is_some());
     assert!(section
-        .select(&select(
-            "script, style, iframe, img, video, svg, [onclick], [onerror]"
-        ))
+        .select(&select("script, style, iframe, svg, [onclick], [onerror]"))
         .next()
         .is_none());
+    // Untrusted comment 11 must still never emit media elements.
+    assert!(comments[0]
+        .select(&select("img, video, audio"))
+        .next()
+        .is_none());
+    // Archived comment 15 media renders with base-aware URLs.
+    let expected_prefix = format!("{base}/comment-media/");
+    assert_eq!(
+        comments[3]
+            .select(&select(".comment-media img"))
+            .next()
+            .and_then(|el| el.value().attr("src")),
+        Some(format!("{expected_prefix}comment-77-15-01.jpg").as_str())
+    );
+    assert_eq!(
+        comments[3]
+            .select(&select(".comment-media video"))
+            .next()
+            .and_then(|el| el.value().attr("src")),
+        Some(format!("{expected_prefix}comment-77-15-02.mp4").as_str())
+    );
+    assert_eq!(
+        comments[3]
+            .select(&select(".comment-media audio"))
+            .next()
+            .and_then(|el| el.value().attr("src")),
+        Some(format!("{expected_prefix}comment-77-15-03.mp3").as_str())
+    );
+    assert_eq!(
+        comments[3]
+            .select(&select(".comment-media a"))
+            .next()
+            .and_then(|el| el.value().attr("href")),
+        Some(format!("{expected_prefix}comment-77-15-04.pdf").as_str())
+    );
+    for fname in [
+        "comment-77-15-01.jpg",
+        "comment-77-15-02.mp4",
+        "comment-77-15-03.mp3",
+        "comment-77-15-04.pdf",
+    ] {
+        assert!(
+            public.join("comment-media").join(fname).is_file(),
+            "archived comment media missing in public/: {fname}"
+        );
+    }
     let body = comments[0]
         .select(&select(".comment-body"))
         .next()
@@ -332,6 +425,15 @@ fn assert_discussions(public: &std::path::Path) {
         assert!(
             html.contains("Formatted discussion"),
             "comment body missing on full-post view {}",
+            page.display()
+        );
+        assert_eq!(
+            document
+                .select(&select(".comment-media img"))
+                .next()
+                .and_then(|el| el.value().attr("src")),
+            Some(format!("{expected_prefix}comment-77-15-01.jpg").as_str()),
+            "archived comment photo missing or wrong base on {}",
             page.display()
         );
     }
@@ -1042,6 +1144,24 @@ fn zola_build_produces_expected_html() {
         s.posts_per_page,
         &s.language,
     );
+    // Seed archived comment media files in static/comment-media/.
+    let comment_media_dir = s.site.join(crate::discussions::COMMENT_MEDIA_DIR);
+    fs::create_dir_all(&comment_media_dir).unwrap();
+    for (name, bytes) in [
+        ("comment-77-15-01.jpg", b"photo"),
+        ("comment-77-15-02.mp4", b"video"),
+        ("comment-77-15-03.mp3", b"audio"),
+        ("comment-77-15-04.pdf", b"pdf!!"),
+    ] {
+        fs::write(comment_media_dir.join(name), bytes).unwrap();
+    }
+    let empty_media_releases = BTreeMap::new();
+    let discussion_ctx = crate::discussion_render::RenderContext {
+        base_url: &s.base_url,
+        site: Some(&s.site),
+        video_release_base: None,
+        media_releases: &empty_media_releases,
+    };
     site::scaffold(&s, None, &tag_counts, &[], &days, &page_tag_titles).expect("scaffold");
     let rendered: Vec<RenderedPost> = posts
         .iter()
@@ -1074,6 +1194,7 @@ fn zola_build_produces_expected_html() {
                     &s.channel,
                     threads,
                     &ui,
+                    &discussion_ctx,
                 );
             }
             rendered
@@ -1101,7 +1222,7 @@ fn zola_build_produces_expected_html() {
     assert_tag_view_links(&public, "");
     assert_tag_post_tags(&public, "");
     assert_post_navigation(&public, "");
-    assert_discussions(&public);
+    assert_discussions(&public, "");
 
     // Core pages exist.
     assert!(public.join("index.html").exists(), "home page missing");
@@ -1390,6 +1511,41 @@ fn zola_build_produces_expected_html() {
             "offline navigation target missing: {path} → {target}"
         );
     }
+    // Offline relativization must also rewrite archived comment media paths on all full-post views.
+    for (path, expected_src) in [
+        (
+            "posts/1/index.html",
+            "../../comment-media/comment-77-15-01.jpg",
+        ),
+        (
+            "page/2/index.html",
+            "../../comment-media/comment-77-15-01.jpg",
+        ),
+        (
+            "day/2023-11-15/index.html",
+            "../../comment-media/comment-77-15-01.jpg",
+        ),
+        (
+            "tags/greeting/full/index.html",
+            "../../../comment-media/comment-77-15-01.jpg",
+        ),
+    ] {
+        let document = scraper::Html::parse_document(&read(path));
+        let img = document
+            .select(&scraper::Selector::parse(".comment-media img").unwrap())
+            .next()
+            .unwrap_or_else(|| panic!("offline comment img missing: {path}"));
+        assert_eq!(img.value().attr("src"), Some(expected_src), "{path}");
+        assert!(
+            public
+                .join(path)
+                .parent()
+                .unwrap()
+                .join(expected_src)
+                .exists(),
+            "offline comment media target missing: {path} → {expected_src}"
+        );
+    }
 
     // Reuse the same fixture to check a GitHub Pages-style deployment prefix.
     let out = Command::new("zola")
@@ -1406,7 +1562,7 @@ fn zola_build_produces_expected_html() {
     assert_tag_view_links(&public, "https://example.test/channel");
     assert_tag_post_tags(&public, "https://example.test/channel");
     assert_post_navigation(&public, "https://example.test/channel");
-    assert_discussions(&public);
+    assert_discussions(&public, "https://example.test/channel");
 
     let _ = fs::remove_dir_all(&dir);
 }
