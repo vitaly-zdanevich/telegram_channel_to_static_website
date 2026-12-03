@@ -33,3 +33,5 @@ date = "2025-10-22"
 [Source](https://x.com/ArseniosMarkos/status/1831799696731599018)
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-409-5375405086139870811.jpg") }}
+
+👍 1

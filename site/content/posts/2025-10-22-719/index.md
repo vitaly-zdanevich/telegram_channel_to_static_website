@@ -55,3 +55,5 @@ date = "2025-11-03"
 [https://rpgwatch.com](https://rpgwatch.com/)
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-719-5460802865779047421.jpg") }}
+
+🔥 1

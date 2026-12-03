@@ -56,3 +56,5 @@ Working from 2001
 {{ tag(t="games") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-712-5458701707648303030.jpg") }}
+
+🔥 1

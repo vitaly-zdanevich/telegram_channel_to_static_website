@@ -54,4 +54,6 @@ By [andrew.plerdy](https://www.instagram.com/andrew.plerdy/), [source](https://w
 
 {{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/2204-01.mp4") }}
 
+🔥 1
+
 {{ tag(t="video") }}

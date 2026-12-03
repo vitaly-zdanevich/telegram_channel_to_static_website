@@ -51,3 +51,5 @@ date = "2024-06-03"
 {{ tag(t="wikidata") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2255-5422775912538774591-x-668x128-9532.jpg") }}
+
+❤ 1 · 👍 1

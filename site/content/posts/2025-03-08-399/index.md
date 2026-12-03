@@ -17,7 +17,7 @@ next_body = ""
 prev_id = 398
 prev_title = ""
 prev_body = "#anime\n#voice\nSource"
-views = 53
+views = 54
 ids = [399]
 
 [[extra.related]]

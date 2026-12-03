@@ -11,7 +11,7 @@ tags = ["webdesign", "north_korea", "radio", "podcast"]
 id = 1645
 day = "2026-04-16"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1645"
-og_image = "01.jpg"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1645-5407085830070801179.jpg"
 next_id = 1647
 next_title = ""
 next_body = "#captcha"
@@ -54,6 +54,6 @@ date = "2025-11-03"
 
 <http://www.vok.rep.kp/index.php/home/main/ru>
 
-{{ img(src="01.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1645-5407085830070801179.jpg") }}
 
-{{ img(src="02.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1646-5407085830070801180.jpg") }}

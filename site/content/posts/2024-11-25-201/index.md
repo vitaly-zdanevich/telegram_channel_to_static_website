@@ -52,3 +52,5 @@ date = "2026-02-11"
 <https://commons.wikimedia.org/wiki/Category:Magna_Carta_(An_Embroidery)>
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-201-5343870641683687785.jpg") }}
+
+👍 1

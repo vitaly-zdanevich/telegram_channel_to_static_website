@@ -5,13 +5,12 @@ description = "starwars village татуиново Source"
 
 [taxonomies]
 days = ["2025-12-26"]
-tags = ["star_wars", "village", "татуиново"]
+tags = ["star_wars", "village", "татуиново", "video"]
 
 [extra]
 id = 815
 day = "2025-12-26"
 tg_url = "https://t.me/vitaly_zdanevich_chan/815"
-og_image = "01.jpg"
 next_id = 816
 next_title = ""
 next_body = "#it\n#relocation\n#uzbekistan\n#tajikistan\n#afghanistan\n#iran\n#turkey\n#azerbaijan\n#armenia\n#syria\n#sakartvelo\n#iraq\nSource"
@@ -53,6 +52,6 @@ date = "2026-03-01"
 
 [Source](https://www.youtube.com/shorts/kWijGll8luM)
 
-![video](01.jpg)
+{{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/815-01.mp4") }}
 
-*▶ video — 1:36*
+{{ tag(t="video") }}

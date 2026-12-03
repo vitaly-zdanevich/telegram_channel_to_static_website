@@ -50,7 +50,7 @@ date = "2025-10-21"
 {{ tag(t="archivation") }}  
 {{ tag(t="games") }}  
 
-Trying to {{ tag(t="zim") }} it [https://github.com/openzim/zimit](<https://github.com/openzim/zimit> "Make a ZIM file from any Web site and surf offline! · 874 stars · Languages: Python 91%, Dockerfile 9% · 559 commits · 53 forks · 80 open issues/PRs · GPL-3.0 · last push 2026-12-01")  
+Trying to {{ tag(t="zim") }} it [https://github.com/openzim/zimit](<https://github.com/openzim/zimit> "Make a ZIM file from any Web site and surf offline! · 876 stars · Languages: Python 91%, Dockerfile 9% · 559 commits · 53 forks · 81 open issues/PRs · GPL-3.0 · last push 2026-12-01")  
 
 [https://gamechronicles.com](https://gamechronicles.com/)
 

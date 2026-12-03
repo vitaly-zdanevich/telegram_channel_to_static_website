@@ -19,8 +19,10 @@ prev_body = "Микросервисы повышают устойчивость 
 views = 14
 forwarded_from = "Daniilak — Канал"
 forwarded_from_url = "https://t.me/daniilak/1602"
-forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 9 219 subscribers"
+forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 9 157 subscribers"
 ids = [1405]
 +++
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1405-5267116732839563881-w-1104x1415-134019.jpg") }}
+
+🔥 1

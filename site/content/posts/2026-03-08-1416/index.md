@@ -28,3 +28,5 @@ ids = [1416]
 <https://www.pjreddie.com/static/resume.pdf>
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1416-5291965923260568886.jpg") }}
+
+🔥 1

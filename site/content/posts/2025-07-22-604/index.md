@@ -17,7 +17,7 @@ next_body = "#berlin\n#germany\n#harrypotter\n#ai\n#demonflyingfox\nSource"
 prev_id = 603
 prev_title = ""
 prev_body = "#dune\n#fashion\n#balenciaga\n#demonflyingfox\nSource"
-views = 46
+views = 47
 ids = [604]
 
 [[extra.related]]

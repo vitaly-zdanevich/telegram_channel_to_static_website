@@ -53,4 +53,6 @@ date = "2025-01-30"
 
 {{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/340-01.mp4") }}
 
+😁 1
+
 {{ tag(t="video") }}

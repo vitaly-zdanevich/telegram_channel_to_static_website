@@ -27,3 +27,5 @@ ids = [567]
 <https://en.wikipedia.org/wiki/Dark_pattern>
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-567-5359475683799200239-y-849x612-32272.jpg") }}
+
+😁 1

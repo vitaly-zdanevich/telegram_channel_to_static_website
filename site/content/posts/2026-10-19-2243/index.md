@@ -12,7 +12,7 @@ discussions_html = "<section class='discussions' aria-labelledby='comments-headi
 id = 2243
 day = "2026-10-19"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2243"
-og_image = "01.jpg"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2243-5381841854845888487-y-1280x720-326486.jpg"
 next_id = 2246
 next_title = ""
 next_body = "#map\n#europe\n#belarus\n#sakartvelo\n#russia\n#year1444\nFrom"
@@ -57,10 +57,10 @@ Looks better than current online maps. Instant performance.
 
 Still alive website <https://cityinfo.website/>
 
-{{ img(src="01.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2243-5381841854845888487-y-1280x720-326486.jpg") }}
 
-{{ img(src="02.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2244-5381841854845888488-y-1280x720-310765.jpg") }}
 
-{{ img(src="03.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2245-5381841854845888489-y-1280x720-410953.jpg") }}
 
 {{ tag(t="yandex") }} {{ tag(t="yandex_map") }}

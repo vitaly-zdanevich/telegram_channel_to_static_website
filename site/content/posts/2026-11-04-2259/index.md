@@ -55,3 +55,5 @@ date = "2025-03-27"
 > Крестьянин! Отдавай свою оперативную память красноармейцам, она нужна в дата центрах!
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2259-5429546520459027096-y-895x1280-285530.jpg") }}
+
+😁 1

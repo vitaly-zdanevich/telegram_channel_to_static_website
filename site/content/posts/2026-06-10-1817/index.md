@@ -54,3 +54,5 @@ date = "2025-03-15"
 [Source](https://www.linkedin.com/posts/alxsuv_claudecode-aiforengineers-softwareengineering-share-7470087035169714176-72AF/)
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1817-5282991447361658515-y-800x802-98912.jpg") }}
+
+👍 1

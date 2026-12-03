@@ -26,3 +26,5 @@ Source: <https://artz.work/project/ba7a9084b86045dda2fa6e07e989a7e8>
 Author: Oleg Paschenko
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-167-5253985385724372133.jpg") }}
+
+🙏 1

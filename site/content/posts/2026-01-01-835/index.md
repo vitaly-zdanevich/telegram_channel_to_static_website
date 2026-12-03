@@ -54,3 +54,5 @@ date = "2025-11-03"
 <https://ptj.spb.ru/archive/101/independence-is-freedom/sobiraetsya-ryad-subektivnostej/>
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-835-5384459448434232199.jpg") }}
+
+😍 1

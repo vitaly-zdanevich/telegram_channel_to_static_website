@@ -57,3 +57,5 @@ Though {{ tag(t="adb") }}
 Good.
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2269-5192671596546564426-y-1280x964-241189.jpg") }}
+
+❤ 1

@@ -20,7 +20,7 @@ prev_body = "#gui\n#cli"
 views = 43
 forwarded_from = "/g/'s Tech Memes"
 forwarded_from_url = "https://t.me/gentoomemes/15873"
-forwarded_from_title = "28 830 subscribers"
+forwarded_from_title = "28 835 subscribers"
 ids = [358, 359]
 
 [[extra.related]]

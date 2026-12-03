@@ -34,3 +34,5 @@ After traveling through multiple countries, I feel that I prefer video games, bo
 Some people love to travel so much...
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-695-5404768918549166216.jpg") }}
+
+💔 1

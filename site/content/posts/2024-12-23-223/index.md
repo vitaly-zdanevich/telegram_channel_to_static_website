@@ -20,7 +20,7 @@ prev_body = "#youtube"
 views = 47
 forwarded_from = "Национальный цифровой архив"
 forwarded_from_url = "https://t.me/ruarxive/107"
-forwarded_from_title = "Всё о цифровой архивации, спасении digital-born контента, архивации гибнущих сайтов и иных цифровых объектов. Сайт: https://ruarxive.org/ Чат @ruarxivechat Проект Информационной культуры @infoculture Контакт @ibegtin Иван Бегтин · 2 393 subscribers"
+forwarded_from_title = "Всё о цифровой архивации, спасении digital-born контента, архивации гибнущих сайтов и иных цифровых объектов. Сайт: https://ruarxive.org/ Чат @ruarxivechat Проект Информационной культуры @infoculture Контакт @ibegtin Иван Бегтин · 2 391 subscribers"
 ids = [223]
 +++
 

@@ -51,3 +51,5 @@ date = "2025-04-09"
 {{ tag(t="psy") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-482-5215716724605844765-y-886x830-115132.jpg") }}
+
+👎 1

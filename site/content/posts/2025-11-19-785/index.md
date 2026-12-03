@@ -53,3 +53,5 @@ date = "2025-11-03"
 <https://www.allods.gipat.ru/index.php?p=news&id=476>
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-785-5256072907337698864.jpg") }}
+
+🔥 1

@@ -24,3 +24,5 @@ ids = [168]
 We are loosing the data
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-168-5253985385724372153.jpg") }}
+
+🙏 1

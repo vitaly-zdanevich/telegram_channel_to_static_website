@@ -55,3 +55,5 @@ date = "2025-11-10"
 {{ tag(t="bluray") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-630-5271934505025926821.jpg") }}
+
+👍 1

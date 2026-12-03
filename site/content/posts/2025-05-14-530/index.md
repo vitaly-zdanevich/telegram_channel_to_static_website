@@ -50,3 +50,5 @@ date = "2026-03-02"
 You can {{ tag(t="upload") }} to {{ tag(t="commons") }} through {{ tag(t="darktable") }} with this [free plugin](<https://github.com/trougnouf/dtMediaWiki> "Wikimedia Commons export plugin for darktable · 15 stars · Languages: Lua 92%, Python 8% · 131 commits · 4 forks · 11 open issues/PRs · GPL-3.0 · last push 2026-10-15")
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-530-5269559087463524741.jpg") }}
+
+🔥 1

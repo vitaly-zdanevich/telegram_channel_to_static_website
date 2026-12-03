@@ -58,3 +58,5 @@ date = "2025-12-21"
 [Source](https://udeproject.sourceforge.net/screenshots.html)
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1565-5363921743753450846.jpg") }}
+
+👍 1

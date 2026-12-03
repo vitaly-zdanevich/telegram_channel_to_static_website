@@ -24,3 +24,5 @@ ids = [197]
 From <https://www.imdb.com/title/tt2542420>, ending
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-197-5327938726787148268.jpg") }}
+
+🙏 1

@@ -11,7 +11,7 @@ tags = ["webdesign", "landing", "onepage", "girl", "crm"]
 id = 2219
 day = "2026-10-12"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2219"
-og_image = "01.jpg"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2219-5361789563073929753-y-800x1280-162640.jpg"
 next_id = 2221
 next_title = ""
 next_body = "#flatearth\n#antarctica"
@@ -55,6 +55,6 @@ date = "2025-11-03"
 
 <https://www.amocrm.ru/>
 
-{{ img(src="01.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2219-5361789563073929753-y-800x1280-162640.jpg") }}
 
-{{ img(src="02.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2220-5361789563073929754-y-800x1280-70079.jpg") }}

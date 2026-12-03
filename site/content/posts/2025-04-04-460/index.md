@@ -55,3 +55,5 @@ date = "2025-08-09"
 [Source](https://vk.com/feed?z=photo-160168013_457515889%2F7054f886579f71b39a)
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-460-5440653838458679407.jpg") }}
+
+👎 1

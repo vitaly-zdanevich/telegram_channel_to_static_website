@@ -24,3 +24,5 @@ ids = [157]
 [Old design](https://web.archive.org/web/20060308185714/http://www.nival.ru/nightwatch_ru/special/)
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-157-5188692317933005566.jpg") }}
+
+🙏 1

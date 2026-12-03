@@ -12,7 +12,7 @@ discussions_html = "<section class='discussions' aria-labelledby='comments-headi
 id = 1595
 day = "2026-04-09"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1595"
-og_image = "01.jpg"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1595-5384230363468600077.jpg"
 next_id = 1599
 next_title = ""
 next_body = "My first blog #post to #wikimediadiff, about #wikimediacommons, #preservation\nAlso at"
@@ -56,10 +56,10 @@ date = "2026-07-03"
 
 <https://indikathegame.com/>
 
-{{ img(src="01.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1595-5384230363468600077.jpg") }}
 
-{{ img(src="02.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1596-5384230363468600078.jpg") }}
 
-{{ img(src="03.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1597-5384230363468600079.jpg") }}
 
-{{ img(src="04.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1598-5384230363468600080.jpg") }}

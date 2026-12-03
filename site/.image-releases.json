@@ -24629,6 +24629,24 @@
         "height": 1280,
         "bytes": 151151
       }
+    },
+    {
+      "message_id": 2306,
+      "media_id": 5222131503079301328,
+      "declared_bytes": 108465,
+      "tag": "images-2000",
+      "asset": "telegram-image-2306-5222131503079301328-y-1280x719-108465.jpg",
+      "bytes": 108465,
+      "source": {
+        "kind": "photo",
+        "web_key": "5222131503079301328_1215872239_460005584"
+      },
+      "photo_variant": {
+        "kind": "y",
+        "width": 1280,
+        "height": 719,
+        "bytes": 108465
+      }
     }
   ]
 }

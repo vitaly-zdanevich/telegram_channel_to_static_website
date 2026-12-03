@@ -26,3 +26,5 @@ ids = [818]
 {{ tag(t="donation") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-818-5368463830582758361.jpg") }}
+
+😁 1

@@ -17,7 +17,7 @@ next_body = "Channel photo updated"
 prev_id = 391
 prev_title = ""
 prev_body = "#alexjones\n#warhammer\nSome people think that his speeches correlates with Warhammer.\nSource"
-views = 62
+views = 63
 ids = [392]
 
 [[extra.related]]

@@ -18,7 +18,7 @@ next_body = "#darkmode\n#gif"
 prev_id = 614
 prev_title = ""
 prev_body = "#telegram bot that sends to email, its mean to #evernote too!\n@selfmailbot\nArticle from author"
-views = 32
+views = 33
 ids = [615]
 
 [[extra.related]]

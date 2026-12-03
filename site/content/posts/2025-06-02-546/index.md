@@ -50,3 +50,5 @@ date = "2026-05-16"
 PromoDJ {{ tag(t="music") }} genres
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-546-5327905071423420414.jpg") }}
+
+🤩 1

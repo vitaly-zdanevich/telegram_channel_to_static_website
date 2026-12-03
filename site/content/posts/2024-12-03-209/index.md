@@ -26,3 +26,5 @@ ids = [209]
 <https://pkg.go.dev/sync?tab=licenses>
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-209-5366158232004978363-y-810x706-86554.jpg") }}
+
+🙏 1

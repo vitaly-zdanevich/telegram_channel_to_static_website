@@ -20,12 +20,14 @@ prev_body = "Интересная пометка в Paint"
 views = 15
 forwarded_from = "Daniilak — Канал"
 forwarded_from_url = "https://t.me/daniilak/1680"
-forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 9 219 subscribers"
+forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 9 157 subscribers"
 ids = [1403]
 +++
 
 Визуализация того, что находится внутри моделей нейросетей, а именно их слои
 
 {{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/1403-01.mp4") }}
+
+🤯 1
 
 {{ tag(t="video") }}

@@ -24,3 +24,5 @@ ids = [98]
 Uploading to [Commons](https://commons.wikimedia.org/wiki/Category:Museum_of_National_Bank_of_the_Republic_of_Belarus:_bonds)
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-98-5348070522698719109.jpg") }}
+
+👍 1

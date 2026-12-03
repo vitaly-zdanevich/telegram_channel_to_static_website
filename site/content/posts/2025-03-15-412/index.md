@@ -53,3 +53,5 @@ date = "2025-11-10"
 [Source](https://www.reddit.com/r/linuxmasterrace/comments/lyeija/gentowo)
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-412-5382363899527033788.jpg") }}
+
+👍 1

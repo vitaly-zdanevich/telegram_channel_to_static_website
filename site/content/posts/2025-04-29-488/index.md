@@ -37,3 +37,5 @@ wow
 {{ tag(t="foss") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-488-5226929535595967434-y-854x586-21691.jpg") }}
+
+❤ 1

@@ -11,7 +11,7 @@ tags = ["dark_mode"]
 id = 1504
 day = "2026-03-28"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1504"
-og_image = "01.jpg"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1504-5348333533614773825.jpg"
 next_id = 1506
 next_title = ""
 next_body = "#shutdown\n#cloudflare\n#preservation\n#school\n#error\nЧто вы будете делать когда вот это всё отключат по всему миру?\nЧто ты будешь делать без этой подсказки?"
@@ -51,6 +51,6 @@ date = "2026-02-27"
 
 <https://join.ventionteams.com/thank>
 
-{{ img(src="01.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1504-5348333533614773825.jpg") }}
 
-{{ img(src="02.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1505-5348333533614773826.jpg") }}

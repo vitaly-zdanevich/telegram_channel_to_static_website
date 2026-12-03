@@ -55,4 +55,6 @@ By [ztryfu](https://www.instagram.com/ztryfu/), [source](https://www.instagram.c
 
 {{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/2293-01.mp4") }}
 
+👍 1
+
 {{ tag(t="video") }}

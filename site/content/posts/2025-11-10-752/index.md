@@ -7,7 +7,7 @@ description = "Another one is dead - the blue circles ended last month."
 days = ["2025-11-10"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading-752'><h2 id='comments-heading-752'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-781'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/752?comment=781'><time datetime='2025-11-10T02:50:37+00:00'>2025-11-10 02:50 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/752?comment=781'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/752?comment=0'>Reply on Telegram</a></p></section>"
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-752'><h2 id='comments-heading-752'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-781'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/752?comment=781'><time datetime='2025-11-10T02:50:37+00:00'>2025-11-10 02:50 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/752?comment=781'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/752?comment=0'>Reply on Telegram</a></p></section>"
 id = 752
 day = "2025-11-10"
 tg_url = "https://t.me/vitaly_zdanevich_chan/752"

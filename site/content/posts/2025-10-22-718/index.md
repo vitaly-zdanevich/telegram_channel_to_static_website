@@ -60,3 +60,5 @@ It still alive
 <https://en.wikipedia.org/wiki/Ragnarok_Online>
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-718-5460802865779047402.jpg") }}
+
+🔥 1

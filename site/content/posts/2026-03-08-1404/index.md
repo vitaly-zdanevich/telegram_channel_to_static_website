@@ -20,7 +20,7 @@ prev_body = "Визуализация того, что находится вну
 views = 16
 forwarded_from = "Daniilak — Канал"
 forwarded_from_url = "https://t.me/daniilak/1671"
-forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 9 219 subscribers"
+forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 9 157 subscribers"
 ids = [1404]
 +++
 
@@ -37,5 +37,7 @@ ids = [1404]
 Пока без хештега...
 
 {{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/1404-01.mp4") }}
+
+🔥 1
 
 {{ tag(t="video") }}

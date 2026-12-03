@@ -17,7 +17,7 @@ next_body = "#ai\n#aiimages\n#timetraveler\nBy kadrianenyia, source"
 prev_id = 2301
 prev_title = ""
 prev_body = "#animal\n#rat\n\"ПРОХОДИ, ПРИСАЖИВАЙСЯ\"\n#нагенерыши"
-views = 5
+views = 6
 ids = [2303]
 
 [[extra.related]]

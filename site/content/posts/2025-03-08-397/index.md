@@ -17,7 +17,7 @@ next_body = "#anime\n#voice\nSource"
 prev_id = 396
 prev_title = ""
 prev_body = "#alexjones\n#warhammer\nSource"
-views = 45
+views = 46
 ids = [397]
 
 [[extra.related]]

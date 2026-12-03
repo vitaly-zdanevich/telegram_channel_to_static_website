@@ -5,13 +5,12 @@ description = "Vector TD: map BEGINNER: SWITCH BACK. Tower defense, playing PSP 
 
 [taxonomies]
 days = ["2025-06-01"]
-tags = ["game", "strategy", "psp", "tower_defense", "music"]
+tags = ["game", "strategy", "psp", "tower_defense", "music", "video"]
 
 [extra]
 id = 545
 day = "2025-06-01"
 tg_url = "https://t.me/vitaly_zdanevich_chan/545"
-og_image = "01.jpg"
 next_id = 546
 next_title = ""
 next_body = "PromoDJ #music genres"
@@ -65,6 +64,6 @@ PPSSPP 1.14.4
 {{ tag(t="tower_defense") }}  
 {{ tag(t="music") }}
 
-![video](01.jpg)
+{{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/545-01.mp4") }}
 
-*▶ video — 31:37*
+{{ tag(t="video") }}

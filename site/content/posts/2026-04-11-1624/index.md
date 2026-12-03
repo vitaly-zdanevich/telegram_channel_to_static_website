@@ -11,7 +11,7 @@ tags = ["preview", "bilibili", "anime"]
 id = 1624
 day = "2026-04-11"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1624"
-og_image = "01.jpg"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1624-5391330184927058074.jpg"
 next_id = 1629
 next_title = ""
 next_body = "#typography\n#russianempire\n#ukraine\n#century18\nSource"
@@ -50,12 +50,12 @@ date = "2025-03-08"
 {{ tag(t="preview") }} on {{ tag(t="bilibili") }}  
 {{ tag(t="anime") }}
 
-{{ img(src="01.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1624-5391330184927058074.jpg") }}
 
-{{ img(src="02.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1625-5391330184927058075.jpg") }}
 
-{{ img(src="03.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1626-5391330184927058078.jpg") }}
 
-{{ img(src="04.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1627-5391330184927058076.jpg") }}
 
-{{ img(src="05.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1628-5391330184927058077.jpg") }}

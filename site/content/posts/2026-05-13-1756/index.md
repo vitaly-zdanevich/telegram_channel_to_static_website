@@ -11,7 +11,7 @@ tags = ["code", "russian", "yandex", "language"]
 id = 1756
 day = "2026-05-13"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1756"
-og_image = "01.jpg"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1756-5197613742399624692.jpg"
 next_id = 1758
 next_title = ""
 next_body = "Wow my #reeknote (#evernote #cli) can now play audio and show images, in a terminal"
@@ -54,6 +54,6 @@ date = "2025-05-12"
 
 From <https://t.me/Yandex4Developers/1513>
 
-{{ img(src="01.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1756-5197613742399624692.jpg") }}
 
-{{ img(src="02.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1757-5197613742399624691.jpg") }}

@@ -19,7 +19,7 @@ prev_body = ""
 views = 31
 forwarded_from = "Незабытые игры"
 forwarded_from_url = "https://t.me/unforget_games/11511"
-forwarded_from_title = "Канал про лучшую веху в игровой индустрии. В котором публикуются: посты, фотографии, скриншоты, видео и заметки об играх в которые мы играли в период с 91 по 2010 год. По всем вопросам @Jay_gatsbys · 11 387 subscribers"
+forwarded_from_title = "Канал про лучшую веху в игровой индустрии. В котором публикуются: посты, фотографии, скриншоты, видео и заметки об играх в которые мы играли в период с 91 по 2010 год. По всем вопросам @Jay_gatsbys · 11 386 subscribers"
 ids = [556]
 
 [[extra.related]]
@@ -49,5 +49,7 @@ date = "2026-02-03"
 +++
 
 {{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/556-01.mp4") }}
+
+🔥 1
 
 {{ tag(t="game") }} {{ tag(t="nfs") }} {{ tag(t="remaster") }} {{ tag(t="video") }}

@@ -26,3 +26,5 @@ ids = [2158]
 {{ tag(t="spelling") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2158-5285150484471686462.jpg") }}
+
+🤔 1

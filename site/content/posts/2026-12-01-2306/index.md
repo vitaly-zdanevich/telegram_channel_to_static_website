@@ -11,7 +11,7 @@ tags = ["openai", "dot", "commons", "codex"]
 id = 2306
 day = "2026-12-01"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2306"
-og_image = "5222131503079301328_1215872239_460005584.jpg"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2306-5222131503079301328-y-1280x719-108465.jpg"
 prev_id = 2305
 prev_title = ""
 prev_body = "#ai\n#aiimages\n#atarax\nМы нейрослопные зайка и ёжик на коробке новогоднего сладного подарка, генерация которых зарбала работу у очередного художника, и теперь он вынужден зарабатывать на крошку атаракса, рисуя беременных фурри и эскизы для татуировок, которые набьют деревенские дурачки из-за подсознательной тоски по забитому тюремны мипартаками биологическому отцу.\nBy angelfrombobruisk, source"
@@ -48,4 +48,4 @@ Tried {{ tag(t="openai") }} {{ tag(t="dot") }} - their virtual machine on the cl
 
 <https://commons.wikimedia.org/wiki/Category:Uploaded_by_Vitaly_Zdanevich_from_dspace.nplg.gov.ge_using_OpenAI_subscription_from_microgrant_program_in_December_2026>
 
-{{ img(src="5222131503079301328_1215872239_460005584.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2306-5222131503079301328-y-1280x719-108465.jpg") }}

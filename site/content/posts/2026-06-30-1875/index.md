@@ -10,7 +10,7 @@ days = ["2026-06-30"]
 id = 1875
 day = "2026-06-30"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1875"
-og_image = "01.jpg"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1875-5339178918197534427.jpg"
 next_id = 1878
 next_title = ""
 next_body = "#psy\n#food\nХодим без настроения, срываемся, ругаемся"
@@ -20,7 +20,7 @@ prev_body = "#llm\n#prediction\n#cat\nSource"
 views = 15
 forwarded_from = "Батумчик 🌴 | Новости Батуми | Западная Грузия"
 forwarded_from_url = "https://t.me/batumchik/74903"
-forwarded_from_title = "Новостной канал о Батуми и западной Грузии на русском. Если тебе есть, что рассказать то пиши @tamari90 https://batumchik.ge · 21 292 subscribers"
+forwarded_from_title = "Новостной канал о Батуми и западной Грузии на русском. Если тебе есть, что рассказать то пиши @tamari90 https://batumchik.ge · 21 311 subscribers"
 ids = [1875, 1876, 1877]
 +++
 
@@ -28,8 +28,8 @@ ids = [1875, 1876, 1877]
 
 Мафия выбирает только самые лучшие места
 
-{{ img(src="01.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1875-5339178918197534427.jpg") }}
 
-{{ img(src="02.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1876-5339178918197534428.jpg") }}
 
-{{ img(src="03.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1877-5339178918197534429.jpg") }}

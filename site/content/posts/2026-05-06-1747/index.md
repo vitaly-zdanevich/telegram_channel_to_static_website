@@ -12,7 +12,7 @@ discussions_html = "<section class='discussions' aria-labelledby='comments-headi
 id = 1747
 day = "2026-05-06"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1747"
-og_image = "01.jpg"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1747-5465571945928661629.jpg"
 next_id = 1749
 next_title = ""
 next_body = "#leetcode\n#validation"
@@ -47,6 +47,6 @@ Oh my...
 
 {{ tag(t="leetcode") }}
 
-{{ img(src="01.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1747-5465571945928661629.jpg") }}
 
-{{ img(src="02.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1748-5465571945928661630.jpg") }}

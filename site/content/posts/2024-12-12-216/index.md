@@ -40,3 +40,5 @@ date = "2024-12-14"
 {{ tag(t="man2") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-216-5390848993967337299.jpg") }}
+
+🙏 1

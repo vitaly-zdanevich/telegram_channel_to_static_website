@@ -50,3 +50,5 @@ date = "2025-11-03"
 {{ tag(t="webdesign") }} <https://www.heavengames.com/previews/aox/>
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-193-5321176670146782294.jpg") }}
+
+🙏 1

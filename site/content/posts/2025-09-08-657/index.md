@@ -58,3 +58,5 @@ fmt.Println("Len:", len(s)) // Len: 18
 <https://www.joelonsoftware.com/2003/10/08/the-absolute-minimum-every-software-developer-absolutely-positively-must-know-about-unicode-and-character-sets-no-excuses1>
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-657-5330235726836661165.jpg") }}
+
+😁 1

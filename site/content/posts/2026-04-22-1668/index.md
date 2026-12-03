@@ -12,7 +12,7 @@ discussions_html = "<section class='discussions' aria-labelledby='comments-headi
 id = 1668
 day = "2026-04-22"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1668"
-og_image = "01.jpg"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1668-5424885523165156616.jpg"
 next_id = 1672
 next_title = ""
 next_body = "#mediawiki\n#fandom\n#infobox\n#template\n#concatenation\n#wikidata\n#armiesofexigo\nBefore:\nWikidata\nAfter:\nWikidata\n[ } }]"
@@ -64,10 +64,10 @@ date = "2025-08-09"
 
 <https://www.cubed3.com/games/reviews/playstation-3/atelier-shallie-alchemists-of-the-dusk-sea>
 
-{{ img(src="01.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1668-5424885523165156616.jpg") }}
 
-{{ img(src="02.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1669-5424885523165156617.jpg") }}
 
-{{ img(src="03.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1670-5424885523165156618.jpg") }}
 
-{{ img(src="04.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1671-5424885523165156619.jpg") }}

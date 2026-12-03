@@ -190,15 +190,17 @@
             "date": "2024-06-27T23:27:24+00:00",
             "body_html": "What are advantages compared to using a browser?",
             "reply_to": 41,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           },
           {
             "id": 47,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2024-06-28T19:41:20+00:00",
             "body_html": "Offline\nFaster for slow computer - better for battery. Frontend is slow - here I feels like the native application.\nNo ads, trackers\nSome different functionalities, also with extensions for Thunderbird",
             "reply_to": 44,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           }
         ]
       }
@@ -215,23 +217,26 @@
             "date": "2024-06-27T23:20:54+00:00",
             "body_html": "&gt; Sad that fanless laptops looks like unpopular\n\nWhy is it sad? I&#39;ve read they were released to marked just 3 months ago. People just don&#39;t want to buy a device with unpredictable behaviour",
             "reply_to": 42,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           },
           {
             "id": 45,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2024-06-28T19:38:30+00:00",
             "body_html": "Why unpredictable - MacBook Air also fanless.",
             "reply_to": 43,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           },
           {
             "id": 46,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2024-06-28T19:38:50+00:00",
             "body_html": "Already a lot of reviews",
             "reply_to": 43,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           },
           {
             "id": 48,
@@ -239,7 +244,8 @@
             "date": "2024-06-29T04:13:08+00:00",
             "body_html": "The reviews I read tell that some parts heat up above 100 degrees which can lead to slowing down the current processes, and in the long term to faster wear and tear.\n\nThe overheating may happen not only due to running multiple apps simultaneously, but also due to hot weather outside.\n\nSo, as long as there are laptops with fans, I will prefer them",
             "reply_to": 42,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
       }
@@ -256,31 +262,35 @@
             "date": "2024-06-30T17:20:30+00:00",
             "body_html": "I think, one also could create their own site published on a free platform. Possible benefits include the following:\n\n- It may serve as a personal knowledge base. \n\n- It could help others.\n\n- You could share a link to reply to somebody&#39;s question (saves time).\n\n- You can use it as part of your portfolio to demonstrate your expertise and grow your personal brand.",
             "reply_to": 49,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           },
           {
             "id": 52,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2024-07-01T05:37:17+00:00",
             "body_html": "Site will die after the death of the author - when nobody pay for hosting/domain.",
             "reply_to": 49,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           },
           {
             "id": 53,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2024-07-01T05:38:45+00:00",
             "body_html": "External community is like independent validator - about views and rating (like Reddit, Habr).\n\nWiki will be improved by other people.",
             "reply_to": 49,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           },
           {
             "id": 54,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2024-07-01T05:39:55+00:00",
             "body_html": "It is also possible to post to Linkedin - with ability to share and as a portfolio.",
             "reply_to": 49,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           },
           {
             "id": 55,
@@ -288,15 +298,17 @@
             "date": "2024-07-01T06:43:59+00:00",
             "body_html": "You&#39;re right. What do you think about GitHub/GitLab Pages for this purpose?",
             "reply_to": 49,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           },
           {
             "id": 657,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-08-30T04:12:39+00:00",
             "body_html": "Maybe, better to contribute to something that already exists.",
             "reply_to": 49,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           }
         ]
       }
@@ -409,7 +421,8 @@
             "date": "2024-08-03T22:40:29+00:00",
             "body_html": "Should be an interesting series, based on the description. Have you watched it?",
             "reply_to": 69,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
       }
@@ -838,7 +851,8 @@
             "date": "2024-10-28T11:12:06+00:00",
             "body_html": "ох, помню... приходилось перепроходить её ещё раз, потому что что-то где-то не так было нажато. регистрация на китайских сайтах правда не так проста.",
             "reply_to": 157,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
       }
@@ -867,11 +881,12 @@
         "comments": [
           {
             "id": 162,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2024-10-31T19:12:09+00:00",
             "body_html": "",
             "reply_to": 161,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -1008,7 +1023,8 @@
             "date": "2024-11-14T21:33:17+00:00",
             "body_html": "Oh! Interesting approach! I&#39;ve never seen comments like this before",
             "reply_to": 178,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           },
           {
             "id": 181,
@@ -1016,7 +1032,8 @@
             "date": "2024-11-14T21:34:16+00:00",
             "body_html": "Definitely want to use this somewhere",
             "reply_to": 178,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
       }
@@ -2093,7 +2110,8 @@
             "date": "2025-01-29T06:03:54+00:00",
             "body_html": "Так происходит потому, что карту со сферы переносят на плоскость, получаются искажения, но на самом деле, все верно, Антарктида на плоской карте вообще огромная, больше Африки )",
             "reply_to": 332,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
       }
@@ -2190,7 +2208,8 @@
             "date": "2025-02-27T17:15:03+00:00",
             "body_html": "Квилег... Жаль её",
             "reply_to": 344,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
       }
@@ -2200,22 +2219,6 @@
         "peer_id": 2033173701,
         "root_id": 345,
         "post_id": 349,
-        "comments": []
-      }
-    ],
-    "350": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 346,
-        "post_id": 350,
-        "comments": []
-      }
-    ],
-    "351": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 347,
-        "post_id": 351,
         "comments": []
       }
     ],
@@ -2231,941 +2234,10 @@
             "date": "2025-02-10T03:16:15+00:00",
             "body_html": "Do you feel homesick?",
             "reply_to": 348,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
-      }
-    ],
-    "353": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 349,
-        "post_id": 353,
-        "comments": []
-      }
-    ],
-    "354": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 351,
-        "post_id": 354,
-        "comments": []
-      }
-    ],
-    "355": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 352,
-        "post_id": 355,
-        "comments": []
-      }
-    ],
-    "356": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 353,
-        "post_id": 356,
-        "comments": []
-      }
-    ],
-    "357": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 354,
-        "post_id": 357,
-        "comments": []
-      }
-    ],
-    "358": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 355,
-        "post_id": 358,
-        "comments": []
-      },
-      {
-        "peer_id": 2033173701,
-        "root_id": 356,
-        "post_id": 359,
-        "comments": []
-      }
-    ],
-    "360": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 357,
-        "post_id": 360,
-        "comments": []
-      }
-    ],
-    "361": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 358,
-        "post_id": 361,
-        "comments": []
-      }
-    ],
-    "362": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 359,
-        "post_id": 362,
-        "comments": []
-      }
-    ],
-    "366": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 363,
-        "post_id": 366,
-        "comments": []
-      }
-    ],
-    "367": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 364,
-        "post_id": 367,
-        "comments": []
-      }
-    ],
-    "368": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 365,
-        "post_id": 368,
-        "comments": []
-      }
-    ],
-    "369": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 366,
-        "post_id": 369,
-        "comments": []
-      }
-    ],
-    "370": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 367,
-        "post_id": 370,
-        "comments": []
-      }
-    ],
-    "371": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 368,
-        "post_id": 371,
-        "comments": []
-      }
-    ],
-    "372": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 369,
-        "post_id": 372,
-        "comments": []
-      }
-    ],
-    "374": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 371,
-        "post_id": 374,
-        "comments": []
-      }
-    ],
-    "375": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 372,
-        "post_id": 375,
-        "comments": []
-      }
-    ],
-    "376": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 373,
-        "post_id": 376,
-        "comments": []
-      }
-    ],
-    "377": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 374,
-        "post_id": 377,
-        "comments": []
-      }
-    ],
-    "378": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 375,
-        "post_id": 378,
-        "comments": []
-      }
-    ],
-    "379": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 376,
-        "post_id": 379,
-        "comments": []
-      }
-    ],
-    "380": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 377,
-        "post_id": 380,
-        "comments": []
-      }
-    ],
-    "381": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 378,
-        "post_id": 381,
-        "comments": []
-      }
-    ],
-    "382": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 379,
-        "post_id": 382,
-        "comments": []
-      }
-    ],
-    "383": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 380,
-        "post_id": 383,
-        "comments": []
-      }
-    ],
-    "384": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 381,
-        "post_id": 384,
-        "comments": []
-      }
-    ],
-    "385": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 383,
-        "post_id": 385,
-        "comments": []
-      }
-    ],
-    "386": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 384,
-        "post_id": 386,
-        "comments": []
-      }
-    ],
-    "387": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 385,
-        "post_id": 387,
-        "comments": []
-      }
-    ],
-    "390": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 388,
-        "post_id": 390,
-        "comments": []
-      }
-    ],
-    "391": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 389,
-        "post_id": 391,
-        "comments": []
-      }
-    ],
-    "392": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 390,
-        "post_id": 392,
-        "comments": []
-      }
-    ],
-    "394": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 391,
-        "post_id": 394,
-        "comments": []
-      }
-    ],
-    "395": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 392,
-        "post_id": 395,
-        "comments": []
-      }
-    ],
-    "396": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 393,
-        "post_id": 396,
-        "comments": []
-      }
-    ],
-    "397": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 394,
-        "post_id": 397,
-        "comments": []
-      }
-    ],
-    "398": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 395,
-        "post_id": 398,
-        "comments": []
-      }
-    ],
-    "399": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 396,
-        "post_id": 399,
-        "comments": []
-      }
-    ],
-    "400": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 397,
-        "post_id": 400,
-        "comments": []
-      }
-    ],
-    "402": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 399,
-        "post_id": 402,
-        "comments": []
-      }
-    ],
-    "403": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 400,
-        "post_id": 403,
-        "comments": []
-      }
-    ],
-    "404": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 401,
-        "post_id": 404,
-        "comments": []
-      }
-    ],
-    "405": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 402,
-        "post_id": 405,
-        "comments": []
-      }
-    ],
-    "406": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 403,
-        "post_id": 406,
-        "comments": []
-      }
-    ],
-    "407": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 404,
-        "post_id": 407,
-        "comments": []
-      }
-    ],
-    "408": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 405,
-        "post_id": 408,
-        "comments": []
-      }
-    ],
-    "409": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 406,
-        "post_id": 409,
-        "comments": []
-      }
-    ],
-    "410": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 407,
-        "post_id": 410,
-        "comments": []
-      }
-    ],
-    "411": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 408,
-        "post_id": 411,
-        "comments": []
-      }
-    ],
-    "412": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 409,
-        "post_id": 412,
-        "comments": []
-      }
-    ],
-    "413": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 410,
-        "post_id": 413,
-        "comments": []
-      }
-    ],
-    "414": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 411,
-        "post_id": 414,
-        "comments": []
-      }
-    ],
-    "415": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 412,
-        "post_id": 415,
-        "comments": []
-      }
-    ],
-    "416": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 413,
-        "post_id": 416,
-        "comments": []
-      }
-    ],
-    "417": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 414,
-        "post_id": 417,
-        "comments": []
-      }
-    ],
-    "418": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 415,
-        "post_id": 418,
-        "comments": []
-      }
-    ],
-    "419": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 416,
-        "post_id": 419,
-        "comments": []
-      }
-    ],
-    "420": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 417,
-        "post_id": 420,
-        "comments": []
-      }
-    ],
-    "421": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 418,
-        "post_id": 421,
-        "comments": []
-      }
-    ],
-    "422": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 419,
-        "post_id": 422,
-        "comments": []
-      }
-    ],
-    "423": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 420,
-        "post_id": 423,
-        "comments": []
-      }
-    ],
-    "424": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 421,
-        "post_id": 424,
-        "comments": []
-      }
-    ],
-    "425": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 422,
-        "post_id": 425,
-        "comments": []
-      }
-    ],
-    "426": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 423,
-        "post_id": 426,
-        "comments": []
-      }
-    ],
-    "427": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 424,
-        "post_id": 427,
-        "comments": []
-      }
-    ],
-    "428": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 425,
-        "post_id": 428,
-        "comments": []
-      }
-    ],
-    "429": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 426,
-        "post_id": 429,
-        "comments": []
-      }
-    ],
-    "430": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 427,
-        "post_id": 430,
-        "comments": []
-      }
-    ],
-    "431": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 428,
-        "post_id": 431,
-        "comments": []
-      }
-    ],
-    "432": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 429,
-        "post_id": 432,
-        "comments": []
-      }
-    ],
-    "433": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 430,
-        "post_id": 433,
-        "comments": []
-      }
-    ],
-    "434": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 431,
-        "post_id": 434,
-        "comments": []
-      }
-    ],
-    "435": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 432,
-        "post_id": 435,
-        "comments": []
-      }
-    ],
-    "436": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 433,
-        "post_id": 436,
-        "comments": []
-      }
-    ],
-    "438": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 435,
-        "post_id": 438,
-        "comments": []
-      }
-    ],
-    "439": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 436,
-        "post_id": 439,
-        "comments": []
-      }
-    ],
-    "440": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 437,
-        "post_id": 440,
-        "comments": []
-      }
-    ],
-    "441": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 438,
-        "post_id": 441,
-        "comments": []
-      }
-    ],
-    "442": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 439,
-        "post_id": 442,
-        "comments": []
-      }
-    ],
-    "444": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 441,
-        "post_id": 444,
-        "comments": []
-      }
-    ],
-    "445": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 442,
-        "post_id": 445,
-        "comments": []
-      }
-    ],
-    "446": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 443,
-        "post_id": 446,
-        "comments": []
-      }
-    ],
-    "447": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 444,
-        "post_id": 447,
-        "comments": []
-      }
-    ],
-    "448": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 445,
-        "post_id": 448,
-        "comments": []
-      }
-    ],
-    "449": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 446,
-        "post_id": 449,
-        "comments": []
-      }
-    ],
-    "450": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 447,
-        "post_id": 450,
-        "comments": []
-      }
-    ],
-    "452": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 449,
-        "post_id": 452,
-        "comments": []
-      }
-    ],
-    "453": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 450,
-        "post_id": 453,
-        "comments": []
-      }
-    ],
-    "454": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 451,
-        "post_id": 454,
-        "comments": []
-      }
-    ],
-    "455": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 452,
-        "post_id": 455,
-        "comments": []
-      }
-    ],
-    "456": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 453,
-        "post_id": 456,
-        "comments": []
-      }
-    ],
-    "457": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 454,
-        "post_id": 457,
-        "comments": []
-      }
-    ],
-    "458": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 455,
-        "post_id": 458,
-        "comments": []
-      }
-    ],
-    "460": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 457,
-        "post_id": 460,
-        "comments": []
-      }
-    ],
-    "461": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 458,
-        "post_id": 461,
-        "comments": []
-      }
-    ],
-    "462": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 459,
-        "post_id": 462,
-        "comments": []
-      }
-    ],
-    "464": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 461,
-        "post_id": 464,
-        "comments": []
-      }
-    ],
-    "465": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 462,
-        "post_id": 465,
-        "comments": []
-      }
-    ],
-    "466": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 463,
-        "post_id": 466,
-        "comments": []
-      }
-    ],
-    "467": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 464,
-        "post_id": 467,
-        "comments": []
-      }
-    ],
-    "468": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 465,
-        "post_id": 468,
-        "comments": []
-      }
-    ],
-    "469": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 466,
-        "post_id": 469,
-        "comments": []
-      }
-    ],
-    "470": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 467,
-        "post_id": 470,
-        "comments": []
-      }
-    ],
-    "471": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 468,
-        "post_id": 471,
-        "comments": []
-      }
-    ],
-    "472": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 469,
-        "post_id": 472,
-        "comments": []
-      }
-    ],
-    "473": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 470,
-        "post_id": 473,
-        "comments": []
-      }
-    ],
-    "474": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 471,
-        "post_id": 474,
-        "comments": []
-      }
-    ],
-    "475": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 472,
-        "post_id": 475,
-        "comments": []
-      },
-      {
-        "peer_id": 2033173701,
-        "root_id": 473,
-        "post_id": 476,
-        "comments": []
-      }
-    ],
-    "478": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 475,
-        "post_id": 478,
-        "comments": []
-      }
-    ],
-    "479": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 476,
-        "post_id": 479,
-        "comments": []
-      }
-    ],
-    "480": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 477,
-        "post_id": 480,
-        "comments": []
-      }
-    ],
-    "481": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 478,
-        "post_id": 481,
-        "comments": []
-      }
-    ],
-    "482": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 479,
-        "post_id": 482,
-        "comments": []
-      }
-    ],
-    "483": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 480,
-        "post_id": 483,
-        "comments": []
       }
     ],
     "484": [
@@ -3180,7 +2252,8 @@
             "date": "2025-04-26T10:17:29+00:00",
             "body_html": "Виталя, есть бизнес предложение",
             "reply_to": 481,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
       }
@@ -3197,393 +2270,10 @@
             "date": "2025-04-27T14:01:25+00:00",
             "body_html": "Ебать",
             "reply_to": 483,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
-      }
-    ],
-    "486": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 485,
-        "post_id": 486,
-        "comments": []
-      }
-    ],
-    "487": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 486,
-        "post_id": 487,
-        "comments": []
-      }
-    ],
-    "488": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 487,
-        "post_id": 488,
-        "comments": []
-      }
-    ],
-    "490": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 489,
-        "post_id": 490,
-        "comments": []
-      }
-    ],
-    "491": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 490,
-        "post_id": 491,
-        "comments": []
-      }
-    ],
-    "492": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 491,
-        "post_id": 492,
-        "comments": []
-      }
-    ],
-    "493": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 492,
-        "post_id": 493,
-        "comments": []
-      }
-    ],
-    "494": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 493,
-        "post_id": 494,
-        "comments": []
-      }
-    ],
-    "495": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 494,
-        "post_id": 495,
-        "comments": []
-      }
-    ],
-    "496": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 495,
-        "post_id": 496,
-        "comments": []
-      }
-    ],
-    "497": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 496,
-        "post_id": 497,
-        "comments": []
-      }
-    ],
-    "498": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 497,
-        "post_id": 498,
-        "comments": []
-      }
-    ],
-    "499": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 498,
-        "post_id": 499,
-        "comments": []
-      }
-    ],
-    "500": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 499,
-        "post_id": 500,
-        "comments": []
-      }
-    ],
-    "501": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 500,
-        "post_id": 501,
-        "comments": []
-      }
-    ],
-    "502": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 501,
-        "post_id": 502,
-        "comments": []
-      }
-    ],
-    "503": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 502,
-        "post_id": 503,
-        "comments": []
-      }
-    ],
-    "504": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 503,
-        "post_id": 504,
-        "comments": []
-      }
-    ],
-    "506": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 505,
-        "post_id": 506,
-        "comments": []
-      }
-    ],
-    "507": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 506,
-        "post_id": 507,
-        "comments": []
-      }
-    ],
-    "508": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 507,
-        "post_id": 508,
-        "comments": []
-      }
-    ],
-    "509": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 508,
-        "post_id": 509,
-        "comments": []
-      }
-    ],
-    "510": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 509,
-        "post_id": 510,
-        "comments": []
-      }
-    ],
-    "512": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 511,
-        "post_id": 512,
-        "comments": []
-      }
-    ],
-    "513": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 512,
-        "post_id": 513,
-        "comments": []
-      }
-    ],
-    "514": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 513,
-        "post_id": 514,
-        "comments": []
-      }
-    ],
-    "515": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 514,
-        "post_id": 515,
-        "comments": []
-      }
-    ],
-    "517": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 516,
-        "post_id": 517,
-        "comments": []
-      }
-    ],
-    "518": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 518,
-        "post_id": 518,
-        "comments": []
-      }
-    ],
-    "521": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 521,
-        "post_id": 521,
-        "comments": []
-      }
-    ],
-    "522": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 522,
-        "post_id": 522,
-        "comments": []
-      }
-    ],
-    "523": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 523,
-        "post_id": 523,
-        "comments": []
-      }
-    ],
-    "524": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 524,
-        "post_id": 524,
-        "comments": []
-      }
-    ],
-    "525": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 525,
-        "post_id": 525,
-        "comments": []
-      }
-    ],
-    "526": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 526,
-        "post_id": 526,
-        "comments": []
-      }
-    ],
-    "527": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 527,
-        "post_id": 527,
-        "comments": []
-      }
-    ],
-    "528": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 528,
-        "post_id": 528,
-        "comments": []
-      }
-    ],
-    "529": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 529,
-        "post_id": 529,
-        "comments": []
-      }
-    ],
-    "530": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 530,
-        "post_id": 530,
-        "comments": []
-      }
-    ],
-    "531": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 531,
-        "post_id": 531,
-        "comments": []
-      }
-    ],
-    "532": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 532,
-        "post_id": 532,
-        "comments": []
-      }
-    ],
-    "533": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 533,
-        "post_id": 533,
-        "comments": []
-      }
-    ],
-    "534": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 534,
-        "post_id": 534,
-        "comments": []
-      }
-    ],
-    "535": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 535,
-        "post_id": 535,
-        "comments": []
-      }
-    ],
-    "536": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 536,
-        "post_id": 536,
-        "comments": []
-      }
-    ],
-    "537": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 537,
-        "post_id": 537,
-        "comments": []
-      }
-    ],
-    "538": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 538,
-        "post_id": 538,
-        "comments": []
-      }
-    ],
-    "539": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 539,
-        "post_id": 539,
-        "comments": []
       }
     ],
     "540": [
@@ -3594,117 +2284,14 @@
         "comments": [
           {
             "id": 541,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-05-23T19:59:47+00:00",
             "body_html": "",
             "reply_to": 540,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
-      }
-    ],
-    "541": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 542,
-        "post_id": 541,
-        "comments": []
-      }
-    ],
-    "542": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 543,
-        "post_id": 542,
-        "comments": []
-      }
-    ],
-    "543": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 544,
-        "post_id": 543,
-        "comments": []
-      }
-    ],
-    "545": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 546,
-        "post_id": 545,
-        "comments": []
-      }
-    ],
-    "546": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 547,
-        "post_id": 546,
-        "comments": []
-      }
-    ],
-    "548": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 549,
-        "post_id": 548,
-        "comments": []
-      }
-    ],
-    "549": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 550,
-        "post_id": 549,
-        "comments": []
-      }
-    ],
-    "550": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 552,
-        "post_id": 550,
-        "comments": []
-      }
-    ],
-    "551": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 554,
-        "post_id": 551,
-        "comments": []
-      }
-    ],
-    "552": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 555,
-        "post_id": 552,
-        "comments": []
-      }
-    ],
-    "553": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 556,
-        "post_id": 553,
-        "comments": []
-      }
-    ],
-    "554": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 557,
-        "post_id": 554,
-        "comments": []
-      }
-    ],
-    "555": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 558,
-        "post_id": 555,
-        "comments": []
       }
     ],
     "556": [
@@ -3715,389 +2302,14 @@
         "comments": [
           {
             "id": 639,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-08-17T22:01:50+00:00",
             "body_html": "#game\n#nfs\n#remaster",
             "reply_to": 559,
-            "has_media": false
+            "has_media": false,
+            "by_channel": true
           }
         ]
-      }
-    ],
-    "557": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 560,
-        "post_id": 557,
-        "comments": []
-      }
-    ],
-    "565": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 568,
-        "post_id": 565,
-        "comments": []
-      }
-    ],
-    "566": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 569,
-        "post_id": 566,
-        "comments": []
-      }
-    ],
-    "567": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 570,
-        "post_id": 567,
-        "comments": []
-      }
-    ],
-    "568": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 571,
-        "post_id": 568,
-        "comments": []
-      }
-    ],
-    "569": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 572,
-        "post_id": 569,
-        "comments": []
-      }
-    ],
-    "570": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 573,
-        "post_id": 570,
-        "comments": []
-      }
-    ],
-    "571": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 574,
-        "post_id": 571,
-        "comments": []
-      }
-    ],
-    "573": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 576,
-        "post_id": 573,
-        "comments": []
-      }
-    ],
-    "574": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 577,
-        "post_id": 574,
-        "comments": []
-      }
-    ],
-    "575": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 578,
-        "post_id": 575,
-        "comments": []
-      }
-    ],
-    "576": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 579,
-        "post_id": 576,
-        "comments": []
-      }
-    ],
-    "577": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 580,
-        "post_id": 577,
-        "comments": []
-      }
-    ],
-    "582": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 585,
-        "post_id": 582,
-        "comments": []
-      }
-    ],
-    "583": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 586,
-        "post_id": 583,
-        "comments": []
-      }
-    ],
-    "584": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 587,
-        "post_id": 584,
-        "comments": []
-      }
-    ],
-    "585": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 588,
-        "post_id": 585,
-        "comments": []
-      }
-    ],
-    "586": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 589,
-        "post_id": 586,
-        "comments": []
-      }
-    ],
-    "587": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 590,
-        "post_id": 587,
-        "comments": []
-      }
-    ],
-    "588": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 591,
-        "post_id": 588,
-        "comments": []
-      }
-    ],
-    "589": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 592,
-        "post_id": 589,
-        "comments": []
-      }
-    ],
-    "590": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 593,
-        "post_id": 590,
-        "comments": []
-      }
-    ],
-    "591": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 594,
-        "post_id": 591,
-        "comments": []
-      }
-    ],
-    "592": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 595,
-        "post_id": 592,
-        "comments": []
-      }
-    ],
-    "593": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 596,
-        "post_id": 593,
-        "comments": []
-      }
-    ],
-    "594": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 597,
-        "post_id": 594,
-        "comments": []
-      }
-    ],
-    "595": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 598,
-        "post_id": 595,
-        "comments": []
-      }
-    ],
-    "596": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 599,
-        "post_id": 596,
-        "comments": []
-      }
-    ],
-    "597": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 600,
-        "post_id": 597,
-        "comments": []
-      }
-    ],
-    "598": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 601,
-        "post_id": 598,
-        "comments": []
-      }
-    ],
-    "599": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 602,
-        "post_id": 599,
-        "comments": []
-      }
-    ],
-    "600": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 603,
-        "post_id": 600,
-        "comments": []
-      }
-    ],
-    "601": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 604,
-        "post_id": 601,
-        "comments": []
-      }
-    ],
-    "602": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 605,
-        "post_id": 602,
-        "comments": []
-      }
-    ],
-    "603": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 606,
-        "post_id": 603,
-        "comments": []
-      }
-    ],
-    "604": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 607,
-        "post_id": 604,
-        "comments": []
-      }
-    ],
-    "605": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 608,
-        "post_id": 605,
-        "comments": []
-      }
-    ],
-    "606": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 609,
-        "post_id": 606,
-        "comments": []
-      }
-    ],
-    "607": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 610,
-        "post_id": 607,
-        "comments": []
-      }
-    ],
-    "608": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 611,
-        "post_id": 608,
-        "comments": []
-      }
-    ],
-    "609": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 612,
-        "post_id": 609,
-        "comments": []
-      }
-    ],
-    "610": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 613,
-        "post_id": 610,
-        "comments": []
-      }
-    ],
-    "611": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 614,
-        "post_id": 611,
-        "comments": []
-      }
-    ],
-    "612": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 615,
-        "post_id": 612,
-        "comments": []
-      }
-    ],
-    "613": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 616,
-        "post_id": 613,
-        "comments": []
-      }
-    ],
-    "614": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 617,
-        "post_id": 614,
-        "comments": []
-      }
-    ],
-    "615": [
-      {
-        "peer_id": 2033173701,
-        "root_id": 618,
-        "post_id": 615,
-        "comments": []
       }
     ],
     "616": [
@@ -4116,35 +2328,39 @@
         "comments": [
           {
             "id": 621,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-08-06T19:08:26+00:00",
             "body_html": "Also from Google Art",
             "reply_to": 620,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 622,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-08-06T19:08:26+00:00",
             "body_html": "",
             "reply_to": 620,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 623,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-08-06T19:08:26+00:00",
             "body_html": "",
             "reply_to": 620,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 624,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-08-06T19:08:26+00:00",
             "body_html": "",
             "reply_to": 620,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -4439,7 +2655,8 @@
             "date": "2025-12-17T01:38:25+00:00",
             "body_html": "О, рассчёт длины это прикольно! Захотелось попробовать",
             "reply_to": 670,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
       }
@@ -4472,7 +2689,8 @@
             "date": "2026-01-12T22:40:20+00:00",
             "body_html": "",
             "reply_to": 682,
-            "has_media": true
+            "has_media": true,
+            "by_channel": false
           }
         ]
       }
@@ -4653,11 +2871,12 @@
         "comments": [
           {
             "id": 706,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-10-01T12:38:02+00:00",
             "body_html": "",
             "reply_to": 705,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -4738,7 +2957,8 @@
             "date": "2025-10-25T20:32:26+00:00",
             "body_html": "Лучше смотреть Анну Крамлинг, там такого не бывает) один позитив и широченная лыба",
             "reply_to": 715,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
       }
@@ -4759,19 +2979,21 @@
         "comments": [
           {
             "id": 718,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-10-08T16:13:52+00:00",
             "body_html": "#music\n#tema_kresta\n#russian_language\n\n<blockquote>Во дни тягостных раздумий\nО судьбах моей родины\nRussian language is the best\nIn days of doubt\nIn days of distressing meditations\nOn the fate of my country\nIn thee alone I trust\nO russian language\nGreat, mighty, truthful, free\nGreat, mighty, truthful, free\nBut for thee, how not fall into despair\nSeeing all that is done at home?\nBut who can think that such a tongue\nIs not a gift of a great people</blockquote>\n\n<a href='https://music.yandex.ru/album/6176956/track/45929706'>Source</a>\n<a href='https://genius.com/Tema-kresta-russian-language-lyrics'>Lyric</a>",
             "reply_to": 717,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 719,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-10-08T16:33:50+00:00",
             "body_html": "",
             "reply_to": 717,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -4816,51 +3038,57 @@
         "comments": [
           {
             "id": 725,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-10-20T12:42:31+00:00",
             "body_html": "",
             "reply_to": 724,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 726,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-10-20T12:51:53+00:00",
             "body_html": "",
             "reply_to": 724,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 727,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-10-20T12:53:38+00:00",
             "body_html": "",
             "reply_to": 724,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 728,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-10-20T13:21:01+00:00",
             "body_html": "",
             "reply_to": 724,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 730,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-10-20T15:02:04+00:00",
             "body_html": "",
             "reply_to": 724,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 731,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-10-20T17:22:36+00:00",
             "body_html": "",
             "reply_to": 724,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -4949,7 +3177,8 @@
             "date": "2025-10-25T19:58:28+00:00",
             "body_html": "Не фанат но очень интересно смотреть на образцы креативности старых сайтов",
             "reply_to": 740,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           },
           {
             "id": 748,
@@ -4957,7 +3186,8 @@
             "date": "2025-10-25T19:58:51+00:00",
             "body_html": "Целенаправленно интересовался\\интересуюсь этим",
             "reply_to": 740,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
       }
@@ -4974,7 +3204,8 @@
             "date": "2025-10-25T19:57:29+00:00",
             "body_html": "Кайф, раньше дизайн был лучше и проще",
             "reply_to": 741,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
       }
@@ -5057,11 +3288,12 @@
         "comments": [
           {
             "id": 978,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-09T15:32:50+00:00",
             "body_html": "",
             "reply_to": 758,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -5114,11 +3346,12 @@
         "comments": [
           {
             "id": 765,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-11-05T11:34:31+00:00",
             "body_html": "",
             "reply_to": 764,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -5241,11 +3474,12 @@
         "comments": [
           {
             "id": 781,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-11-10T02:50:37+00:00",
             "body_html": "",
             "reply_to": 780,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -5410,11 +3644,12 @@
         "comments": [
           {
             "id": 803,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-11-12T04:37:58+00:00",
             "body_html": "<a href='https://web.archive.org/web/20060613035813/http://www.gamebiz.com.au/review853.html'>https://web.archive.org/web/20060613035813/http://www.gamebiz.com.au/review853.html</a>",
             "reply_to": 802,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -5467,11 +3702,12 @@
         "comments": [
           {
             "id": 811,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-11-13T09:56:05+00:00",
             "body_html": "<a href='https://web.archive.org/web/20010124081300/http://www.gameplay.com/mobile'>https://web.archive.org/web/20010124081300/http://www.gameplay.com/mobile</a>",
             "reply_to": 810,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -5520,7 +3756,8 @@
             "date": "2025-11-19T08:38:46+00:00",
             "body_html": "будь как дома путник я ни в чем не откажу...",
             "reply_to": 816,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
       }
@@ -5621,35 +3858,39 @@
         "comments": [
           {
             "id": 830,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-12-10T21:29:47+00:00",
             "body_html": "",
             "reply_to": 829,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 831,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-12-10T21:32:57+00:00",
             "body_html": "",
             "reply_to": 829,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 832,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-12-10T22:49:51+00:00",
             "body_html": "from <a href='https://culture76.ru/artinvest/actual/18140/'>https://culture76.ru/artinvest/actual/18140/</a>",
             "reply_to": 829,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 833,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2025-12-10T23:00:51+00:00",
             "body_html": "From <a href='https://lr.semnasem.org/pike-house/'>https://lr.semnasem.org/pike-house/</a>",
             "reply_to": 829,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -5902,11 +4143,12 @@
         "comments": [
           {
             "id": 875,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-01T15:15:18+00:00",
             "body_html": "Photo from <a href='https://www.youtube.com/watch?v=LiQ_Ve66bJ4'>https://www.youtube.com/watch?v=LiQ_Ve66bJ4</a>",
             "reply_to": 874,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -5959,163 +4201,183 @@
         "comments": [
           {
             "id": 883,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T11:04:10+00:00",
             "body_html": "",
             "reply_to": 882,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 884,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T11:04:11+00:00",
             "body_html": "",
             "reply_to": 882,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 885,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T11:04:11+00:00",
             "body_html": "",
             "reply_to": 882,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 886,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T11:04:11+00:00",
             "body_html": "",
             "reply_to": 882,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 887,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T11:04:11+00:00",
             "body_html": "",
             "reply_to": 882,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 888,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T11:04:11+00:00",
             "body_html": "",
             "reply_to": 882,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 889,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T11:04:11+00:00",
             "body_html": "",
             "reply_to": 882,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 890,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T11:04:11+00:00",
             "body_html": "",
             "reply_to": 882,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 891,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T11:04:11+00:00",
             "body_html": "",
             "reply_to": 882,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 892,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T11:04:11+00:00",
             "body_html": "",
             "reply_to": 882,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 893,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T11:04:11+00:00",
             "body_html": "",
             "reply_to": 882,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 894,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T11:04:11+00:00",
             "body_html": "",
             "reply_to": 882,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 895,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T11:04:11+00:00",
             "body_html": "",
             "reply_to": 882,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 896,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T11:04:11+00:00",
             "body_html": "",
             "reply_to": 882,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 897,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T11:04:11+00:00",
             "body_html": "",
             "reply_to": 882,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 898,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T11:04:16+00:00",
             "body_html": "",
             "reply_to": 882,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 899,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T11:04:16+00:00",
             "body_html": "",
             "reply_to": 882,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 900,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T11:04:16+00:00",
             "body_html": "",
             "reply_to": 882,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 901,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T11:04:16+00:00",
             "body_html": "",
             "reply_to": 882,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 902,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T11:04:16+00:00",
             "body_html": "",
             "reply_to": 882,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -6152,83 +4414,93 @@
         "comments": [
           {
             "id": 911,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T19:06:29+00:00",
             "body_html": "",
             "reply_to": 910,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 912,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T19:06:29+00:00",
             "body_html": "",
             "reply_to": 910,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 913,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T19:06:29+00:00",
             "body_html": "",
             "reply_to": 910,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 914,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T19:06:29+00:00",
             "body_html": "",
             "reply_to": 910,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 915,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T19:06:29+00:00",
             "body_html": "",
             "reply_to": 910,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 916,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T19:06:29+00:00",
             "body_html": "",
             "reply_to": 910,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 917,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T19:06:29+00:00",
             "body_html": "",
             "reply_to": 910,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 918,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T19:06:29+00:00",
             "body_html": "",
             "reply_to": 910,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 919,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T19:06:29+00:00",
             "body_html": "",
             "reply_to": 910,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 920,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T19:06:29+00:00",
             "body_html": "",
             "reply_to": 910,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -6265,11 +4537,12 @@
         "comments": [
           {
             "id": 925,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-07T21:40:15+00:00",
             "body_html": "",
             "reply_to": 924,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -6282,27 +4555,30 @@
         "comments": [
           {
             "id": 927,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T09:19:46+00:00",
             "body_html": "",
             "reply_to": 926,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 928,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T09:20:00+00:00",
             "body_html": "",
             "reply_to": 926,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 929,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T09:20:19+00:00",
             "body_html": "",
             "reply_to": 926,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -6347,11 +4623,12 @@
         "comments": [
           {
             "id": 935,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T20:54:35+00:00",
             "body_html": "",
             "reply_to": 934,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -6372,51 +4649,57 @@
         "comments": [
           {
             "id": 938,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T20:57:08+00:00",
             "body_html": "",
             "reply_to": 937,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 939,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T20:57:08+00:00",
             "body_html": "",
             "reply_to": 937,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 940,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T20:57:27+00:00",
             "body_html": "",
             "reply_to": 937,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 941,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T20:57:38+00:00",
             "body_html": "",
             "reply_to": 937,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 942,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T20:57:58+00:00",
             "body_html": "",
             "reply_to": 937,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 943,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T20:58:08+00:00",
             "body_html": "",
             "reply_to": 937,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -6429,59 +4712,66 @@
         "comments": [
           {
             "id": 945,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:03:16+00:00",
             "body_html": "",
             "reply_to": 944,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 946,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:03:16+00:00",
             "body_html": "",
             "reply_to": 944,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 947,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:03:16+00:00",
             "body_html": "",
             "reply_to": 944,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 948,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:03:16+00:00",
             "body_html": "",
             "reply_to": 944,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 949,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:03:16+00:00",
             "body_html": "",
             "reply_to": 944,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 950,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:03:16+00:00",
             "body_html": "",
             "reply_to": 944,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 951,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:03:16+00:00",
             "body_html": "",
             "reply_to": 944,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -6494,27 +4784,30 @@
         "comments": [
           {
             "id": 953,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:08:34+00:00",
             "body_html": "",
             "reply_to": 952,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 954,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:08:34+00:00",
             "body_html": "",
             "reply_to": 952,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 955,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:08:34+00:00",
             "body_html": "",
             "reply_to": 952,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -6527,99 +4820,111 @@
         "comments": [
           {
             "id": 957,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:09:49+00:00",
             "body_html": "",
             "reply_to": 956,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 958,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:09:49+00:00",
             "body_html": "",
             "reply_to": 956,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 959,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:09:49+00:00",
             "body_html": "",
             "reply_to": 956,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 960,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:09:49+00:00",
             "body_html": "",
             "reply_to": 956,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 961,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:09:49+00:00",
             "body_html": "",
             "reply_to": 956,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 962,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:09:49+00:00",
             "body_html": "",
             "reply_to": 956,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 963,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:09:49+00:00",
             "body_html": "",
             "reply_to": 956,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 964,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:09:49+00:00",
             "body_html": "",
             "reply_to": 956,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 965,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:09:49+00:00",
             "body_html": "",
             "reply_to": 956,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 966,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:09:49+00:00",
             "body_html": "",
             "reply_to": 956,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 967,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:09:49+00:00",
             "body_html": "",
             "reply_to": 956,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 968,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T21:09:49+00:00",
             "body_html": "",
             "reply_to": 956,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -6640,11 +4945,12 @@
         "comments": [
           {
             "id": 971,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T23:26:44+00:00",
             "body_html": "",
             "reply_to": 970,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -6657,35 +4963,39 @@
         "comments": [
           {
             "id": 973,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T23:29:01+00:00",
             "body_html": "",
             "reply_to": 972,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 974,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T23:29:01+00:00",
             "body_html": "",
             "reply_to": 972,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 975,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T23:29:01+00:00",
             "body_html": "",
             "reply_to": 972,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 976,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-08T23:29:01+00:00",
             "body_html": "",
             "reply_to": 972,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -6822,7 +5132,8 @@
             "date": "2026-01-18T01:44:16+00:00",
             "body_html": "Это ещё неплохо. В России море деревень, где 1 житель числится - и после его смерти/переезда деревню просто упраздняют...",
             "reply_to": 1000,
-            "has_media": false
+            "has_media": false,
+            "by_channel": false
           }
         ]
       }
@@ -6891,11 +5202,12 @@
         "comments": [
           {
             "id": 1010,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:20:47+00:00",
             "body_html": "",
             "reply_to": 1009,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -6908,35 +5220,39 @@
         "comments": [
           {
             "id": 1012,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:24:13+00:00",
             "body_html": "",
             "reply_to": 1011,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1013,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:24:13+00:00",
             "body_html": "",
             "reply_to": 1011,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1014,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:24:13+00:00",
             "body_html": "",
             "reply_to": 1011,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1015,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:24:13+00:00",
             "body_html": "",
             "reply_to": 1011,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -6957,115 +5273,129 @@
         "comments": [
           {
             "id": 1018,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:30:25+00:00",
             "body_html": "",
             "reply_to": 1017,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1019,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:30:25+00:00",
             "body_html": "",
             "reply_to": 1017,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1020,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:30:25+00:00",
             "body_html": "",
             "reply_to": 1017,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1021,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:31:40+00:00",
             "body_html": "",
             "reply_to": 1017,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1022,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:31:40+00:00",
             "body_html": "",
             "reply_to": 1017,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1023,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:31:40+00:00",
             "body_html": "",
             "reply_to": 1017,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1024,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:31:40+00:00",
             "body_html": "",
             "reply_to": 1017,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1025,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:31:40+00:00",
             "body_html": "",
             "reply_to": 1017,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1026,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:31:40+00:00",
             "body_html": "",
             "reply_to": 1017,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1027,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:31:40+00:00",
             "body_html": "",
             "reply_to": 1017,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1028,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:31:40+00:00",
             "body_html": "",
             "reply_to": 1017,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1029,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:31:40+00:00",
             "body_html": "",
             "reply_to": 1017,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1030,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:31:40+00:00",
             "body_html": "",
             "reply_to": 1017,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1031,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:31:40+00:00",
             "body_html": "",
             "reply_to": 1017,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -7086,83 +5416,93 @@
         "comments": [
           {
             "id": 1034,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:38:03+00:00",
             "body_html": "",
             "reply_to": 1033,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1035,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:38:03+00:00",
             "body_html": "",
             "reply_to": 1033,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1036,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:38:03+00:00",
             "body_html": "",
             "reply_to": 1033,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1037,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:38:03+00:00",
             "body_html": "",
             "reply_to": 1033,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1038,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:38:03+00:00",
             "body_html": "",
             "reply_to": 1033,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1039,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:38:03+00:00",
             "body_html": "",
             "reply_to": 1033,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1040,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:38:03+00:00",
             "body_html": "",
             "reply_to": 1033,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1041,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:38:03+00:00",
             "body_html": "",
             "reply_to": 1033,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1042,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:38:03+00:00",
             "body_html": "",
             "reply_to": 1033,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1043,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:38:03+00:00",
             "body_html": "",
             "reply_to": 1033,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -7175,75 +5515,84 @@
         "comments": [
           {
             "id": 1045,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:48:23+00:00",
             "body_html": "",
             "reply_to": 1044,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1046,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:48:23+00:00",
             "body_html": "",
             "reply_to": 1044,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1047,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:48:23+00:00",
             "body_html": "",
             "reply_to": 1044,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1048,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:48:23+00:00",
             "body_html": "",
             "reply_to": 1044,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1049,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:48:23+00:00",
             "body_html": "",
             "reply_to": 1044,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1050,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:48:23+00:00",
             "body_html": "",
             "reply_to": 1044,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1051,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:48:23+00:00",
             "body_html": "",
             "reply_to": 1044,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1052,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:48:23+00:00",
             "body_html": "",
             "reply_to": 1044,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1053,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:48:23+00:00",
             "body_html": "",
             "reply_to": 1044,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -7256,43 +5605,48 @@
         "comments": [
           {
             "id": 1055,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:50:23+00:00",
             "body_html": "",
             "reply_to": 1054,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1056,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:50:23+00:00",
             "body_html": "",
             "reply_to": 1054,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1057,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:50:23+00:00",
             "body_html": "",
             "reply_to": 1054,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1058,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:50:23+00:00",
             "body_html": "",
             "reply_to": 1054,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1059,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-19T21:50:23+00:00",
             "body_html": "",
             "reply_to": 1054,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -7313,11 +5667,12 @@
         "comments": [
           {
             "id": 1062,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-20T12:52:01+00:00",
             "body_html": "",
             "reply_to": 1061,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -7330,27 +5685,30 @@
         "comments": [
           {
             "id": 1064,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-20T12:55:29+00:00",
             "body_html": "",
             "reply_to": 1063,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1065,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-20T12:55:29+00:00",
             "body_html": "",
             "reply_to": 1063,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1066,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-20T12:55:29+00:00",
             "body_html": "",
             "reply_to": 1063,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -7363,19 +5721,21 @@
         "comments": [
           {
             "id": 1068,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-20T12:56:45+00:00",
             "body_html": "",
             "reply_to": 1067,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1069,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-20T12:56:45+00:00",
             "body_html": "",
             "reply_to": 1067,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -7396,11 +5756,12 @@
         "comments": [
           {
             "id": 1072,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-20T13:06:34+00:00",
             "body_html": "",
             "reply_to": 1071,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -7413,11 +5774,12 @@
         "comments": [
           {
             "id": 1074,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-20T13:07:54+00:00",
             "body_html": "",
             "reply_to": 1073,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -7430,19 +5792,21 @@
         "comments": [
           {
             "id": 1076,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-20T13:10:32+00:00",
             "body_html": "",
             "reply_to": 1075,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1077,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-20T13:10:32+00:00",
             "body_html": "",
             "reply_to": 1075,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -7455,19 +5819,21 @@
         "comments": [
           {
             "id": 1079,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-20T13:13:03+00:00",
             "body_html": "",
             "reply_to": 1078,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1080,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-20T13:13:03+00:00",
             "body_html": "",
             "reply_to": 1078,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -7488,67 +5854,75 @@
         "comments": [
           {
             "id": 1084,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T02:42:33+00:00",
             "body_html": "",
             "reply_to": 1083,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1085,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T02:42:33+00:00",
             "body_html": "",
             "reply_to": 1083,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1086,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T02:42:33+00:00",
             "body_html": "",
             "reply_to": 1083,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1087,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T02:42:33+00:00",
             "body_html": "",
             "reply_to": 1083,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1088,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T02:42:33+00:00",
             "body_html": "",
             "reply_to": 1083,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1089,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T02:42:33+00:00",
             "body_html": "",
             "reply_to": 1083,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1090,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T02:42:33+00:00",
             "body_html": "",
             "reply_to": 1083,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1091,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T02:42:33+00:00",
             "body_html": "",
             "reply_to": 1083,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -7569,19 +5943,21 @@
         "comments": [
           {
             "id": 1094,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T02:46:50+00:00",
             "body_html": "",
             "reply_to": 1093,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1095,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T02:46:50+00:00",
             "body_html": "",
             "reply_to": 1093,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -7594,19 +5970,21 @@
         "comments": [
           {
             "id": 1097,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T02:51:36+00:00",
             "body_html": "",
             "reply_to": 1096,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1098,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T02:51:36+00:00",
             "body_html": "",
             "reply_to": 1096,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -7619,19 +5997,21 @@
         "comments": [
           {
             "id": 1100,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T02:52:31+00:00",
             "body_html": "",
             "reply_to": 1099,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1101,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T02:52:31+00:00",
             "body_html": "",
             "reply_to": 1099,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -7644,35 +6024,39 @@
         "comments": [
           {
             "id": 1103,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T02:55:47+00:00",
             "body_html": "",
             "reply_to": 1102,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1104,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T02:55:47+00:00",
             "body_html": "",
             "reply_to": 1102,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1105,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T02:55:47+00:00",
             "body_html": "",
             "reply_to": 1102,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1106,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T02:55:47+00:00",
             "body_html": "",
             "reply_to": 1102,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -7685,35 +6069,39 @@
         "comments": [
           {
             "id": 1108,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:00:52+00:00",
             "body_html": "",
             "reply_to": 1107,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1109,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:00:52+00:00",
             "body_html": "",
             "reply_to": 1107,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1110,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:00:52+00:00",
             "body_html": "",
             "reply_to": 1107,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1111,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:00:52+00:00",
             "body_html": "",
             "reply_to": 1107,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -7726,19 +6114,21 @@
         "comments": [
           {
             "id": 1113,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:03:34+00:00",
             "body_html": "",
             "reply_to": 1112,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1114,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:03:34+00:00",
             "body_html": "",
             "reply_to": 1112,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -7751,51 +6141,57 @@
         "comments": [
           {
             "id": 1116,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:13:11+00:00",
             "body_html": "",
             "reply_to": 1115,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1117,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:13:11+00:00",
             "body_html": "",
             "reply_to": 1115,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1118,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:13:11+00:00",
             "body_html": "",
             "reply_to": 1115,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1119,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:13:11+00:00",
             "body_html": "",
             "reply_to": 1115,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1120,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:13:11+00:00",
             "body_html": "",
             "reply_to": 1115,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1121,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:13:11+00:00",
             "body_html": "",
             "reply_to": 1115,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -7808,51 +6204,57 @@
         "comments": [
           {
             "id": 1123,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:16:15+00:00",
             "body_html": "",
             "reply_to": 1122,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1124,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:16:15+00:00",
             "body_html": "",
             "reply_to": 1122,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1125,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:16:15+00:00",
             "body_html": "",
             "reply_to": 1122,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1126,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:16:15+00:00",
             "body_html": "",
             "reply_to": 1122,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1127,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:16:15+00:00",
             "body_html": "",
             "reply_to": 1122,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1128,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:16:15+00:00",
             "body_html": "",
             "reply_to": 1122,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -7865,107 +6267,120 @@
         "comments": [
           {
             "id": 1130,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:20:46+00:00",
             "body_html": "",
             "reply_to": 1129,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1131,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:20:46+00:00",
             "body_html": "",
             "reply_to": 1129,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1132,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:20:46+00:00",
             "body_html": "",
             "reply_to": 1129,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1133,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:20:46+00:00",
             "body_html": "",
             "reply_to": 1129,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1134,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:20:46+00:00",
             "body_html": "",
             "reply_to": 1129,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1135,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:20:46+00:00",
             "body_html": "",
             "reply_to": 1129,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1136,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:20:46+00:00",
             "body_html": "",
             "reply_to": 1129,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1137,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:20:46+00:00",
             "body_html": "",
             "reply_to": 1129,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1138,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:20:46+00:00",
             "body_html": "",
             "reply_to": 1129,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1139,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:20:46+00:00",
             "body_html": "",
             "reply_to": 1129,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1140,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:20:46+00:00",
             "body_html": "",
             "reply_to": 1129,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1141,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:20:46+00:00",
             "body_html": "",
             "reply_to": 1129,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           },
           {
             "id": 1142,
-            "author": "Unknown author",
+            "author": "Vitaly Zdanevich channel Chat",
             "date": "2026-01-21T03:20:46+00:00",
             "body_html": "",
             "reply_to": 1129,
-            "has_media": true
+            "has_media": true,
+            "by_channel": true
           }
         ]
       }
@@ -15566,6 +13981,6 @@
       }
     ]
   },
-  "next_post_id": 350,
-  "newest_post_id": 2296
+  "next_post_id": 616,
+  "newest_post_id": 2306
 }

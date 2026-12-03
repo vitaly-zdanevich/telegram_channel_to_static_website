@@ -12,7 +12,7 @@ discussions_html = "<section class='discussions' aria-labelledby='comments-headi
 id = 1546
 day = "2026-03-29"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1546"
-og_image = "01.jpg"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1546-5353089436800980105.jpg"
 next_id = 1554
 next_title = ""
 next_body = "#abandone\n#church\n#Островно\n#belarus\n#globustut\n#year2005\nSource"
@@ -57,18 +57,18 @@ date = "2026-02-28"
 
 [Source](https://commons.wikimedia.org/wiki/File:060-0133_%D0%9E%D0%B1%D0%BE%D0%BB%D1%8C,_%D1%81%D0%BD%D1%8F%D1%82%D0%BE_24_%D0%B8%D1%8E%D0%BD%D1%8F_2005.jpg)
 
-{{ img(src="01.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1546-5353089436800980105.jpg") }}
 
-{{ img(src="02.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1547-5353089436800980106.jpg") }}
 
-{{ img(src="03.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1548-5353089436800980108.jpg") }}
 
-{{ img(src="04.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1549-5353089436800980107.jpg") }}
 
-{{ img(src="05.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1550-5353089436800980109.jpg") }}
 
-{{ img(src="06.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1551-5353089436800980111.jpg") }}
 
-{{ img(src="07.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1552-5353089436800980112.jpg") }}
 
-{{ img(src="08.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1553-5353089436800980110.jpg") }}

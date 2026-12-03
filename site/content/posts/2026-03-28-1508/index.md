@@ -44,4 +44,6 @@ date = "2025-03-16"
 
 {{ youtube(id="6N3QQHCBwVY") }}
 
+❤ 1
+
 {{ tag(t="video") }}

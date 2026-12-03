@@ -5,13 +5,12 @@ description = "game muonline By monarchsea.mu, source"
 
 [taxonomies]
 days = ["2026-10-08"]
-tags = ["game", "mu_online"]
+tags = ["game", "mu_online", "video"]
 
 [extra]
 id = 2186
 day = "2026-10-08"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2186"
-og_image = "01.jpg"
 next_id = 2187
 next_title = ""
 next_body = "#llm\n#interior\nBy bennu.estudio, source"
@@ -52,6 +51,6 @@ date = "2025-02-15"
 
 By [monarchsea.mu](https://www.instagram.com/monarchsea.mu/), [source](https://www.instagram.com/p/DS4NhqpjBa1/)
 
-![video](01.jpg)
+{{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/2186-01.mp4") }}
 
-*▶ video — 0:32*
+{{ tag(t="video") }}

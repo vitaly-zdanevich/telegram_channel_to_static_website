@@ -5,13 +5,12 @@ description = "tbilisi dayoflife russian art By sergeyprihodko, source"
 
 [taxonomies]
 days = ["2026-11-22"]
-tags = ["tbilisi", "day_of_life", "russian", "art"]
+tags = ["tbilisi", "day_of_life", "russian", "art", "video"]
 
 [extra]
 id = 2295
 day = "2026-11-22"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2295"
-og_image = "01.jpg"
 next_id = 2296
 next_title = ""
 next_body = "#thought\n#traveling - is looking at mostly ugly things.\nPopular places for travelers - like a plastic without spirit."
@@ -54,6 +53,6 @@ date = "2026-10-08"
 
 By [sergeyprihodko](https://www.instagram.com/sergeyprihodko/), [source](https://www.instagram.com/p/DeyueN0tucw/)
 
-![video](01.jpg)
+{{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/2295-01.mp4") }}
 
-*▶ video — 1:19*
+{{ tag(t="video") }}

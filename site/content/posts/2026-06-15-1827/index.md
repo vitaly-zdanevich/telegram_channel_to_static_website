@@ -11,7 +11,7 @@ tags = ["game", "beyound_good_and_evil", "pig", "evolution", "sequel", "pain"]
 id = 1827
 day = "2026-06-15"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1827"
-og_image = "01.jpg"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1827-5296268625792669788.jpg"
 next_id = 1829
 next_title = ""
 next_body = "#tech\n#psp\n#finalfantasy"
@@ -56,6 +56,6 @@ date = "2026-02-03"
 
 From official <https://www.ubisoft.com/en-us/game/beyond-good-and-evil-2>
 
-{{ img(src="01.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1827-5296268625792669788.jpg") }}
 
-{{ img(src="02.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1828-5296268625792669789.jpg") }}

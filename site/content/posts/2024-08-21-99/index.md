@@ -23,3 +23,5 @@ ids = [99, 100]
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-99-5348070522698719111.jpg") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-100-5348070522698719112.jpg") }}
+
+👍 1

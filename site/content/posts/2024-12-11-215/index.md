@@ -50,3 +50,5 @@ date = "2026-02-25"
 {{ tag(t="belarus") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-215-5391209139860005754.jpg") }}
+
+💔 2

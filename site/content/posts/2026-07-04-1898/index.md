@@ -11,7 +11,7 @@ tags = ["belarus", "architecture", "church", "photo", "abandone", "year_2005", "
 id = 1898
 day = "2026-07-04"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1898"
-og_image = "01.jpg"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1898-5352852041073629763.jpg"
 next_id = 1904
 next_title = ""
 next_body = "#belarus\n#волчин\n#architecture\n#photo\n#abandone\n#year2005\n#globustut\nSource"
@@ -57,14 +57,14 @@ date = "2026-07-04"
 
 Source
 
-{{ img(src="01.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1898-5352852041073629763.jpg") }}
 
-{{ img(src="02.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1899-5352852041073629764.jpg") }}
 
-{{ img(src="03.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1900-5352852041073629765.jpg") }}
 
-{{ img(src="04.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1901-5352852041073629766.jpg") }}
 
-{{ img(src="05.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1902-5352852041073629767.jpg") }}
 
-{{ img(src="06.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1903-5352852041073629768.jpg") }}

@@ -17,7 +17,7 @@ next_body = "...for the previous post\nSource\")"
 prev_id = 587
 prev_title = ""
 prev_body = "In 2024 to #steam were published 19000 #games, its 52 games per day.\nSource"
-views = 45
+views = 46
 ids = [588]
 
 [[extra.related]]
@@ -62,4 +62,4 @@ If you see "Failed to initialize video card" - try to enable Gamescope. Works wi
 
 <https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War>
 
-[📎 warhammer4000-dawn-of-war-demo.tar.xz](https://archive.org/download/warhammer4000-dawn-of-war-demo.tar/warhammer4000-dawn-of-war-demo.tar.xz)
+[📎 warhammer4000-dawn-of-war-demo.tar.xz](https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/588-01-warhammer4000-dawn-of-war-demo.tar.xz)

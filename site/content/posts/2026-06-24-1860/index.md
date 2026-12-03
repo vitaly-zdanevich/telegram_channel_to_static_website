@@ -5,12 +5,12 @@ description = "💗 Любимый Кобулети — это место вст
 
 [taxonomies]
 days = ["2026-06-24"]
+tags = ["video"]
 
 [extra]
 id = 1860
 day = "2026-06-24"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1860"
-og_image = "01.jpg"
 next_id = 1861
 next_title = ""
 next_body = "#26июня2026 (пт) 21.30-23:00 айтишная посиделка в Friends club\n#безоплаты\nДоклады:\n1. [Soft] «Telegram bot для RuTracker - который не только ищет, как прочие, но и скачивает» (💻 @vitalyzdanevich)\n2. [Soft] batbus.app - автобусы в Батуми. Итоги 2-х месяцев. (🧖🏼@marstut) PS: Если успеем\n➡️Расписание\n🗓 21:00-21:30 - Сбор\n💬 21:30-22:00 - Знакомимся с Крякой\n🍺22:00-22:10 - Запасаемся пивом/медовухой/кальяном\n👨‍🏫22:10 - 22:55 Конкурс мокрых маек Доклад\n🍺23:00-до последнего итишника - Разговоры о высоком/Игры в шахматы/Нетворкинг\n📍Адрес: Friends club (Мемеда Абашидзе, 57)\n⏰ 21:30-23:00\n💬 Все вопросы – в личку: @marstut"
@@ -20,7 +20,7 @@ prev_body = "#armiesofexigo\n#tool\nСофт\nТам к софту есть ин
 views = 19
 forwarded_from = "Батумчик 🌴 | Новости Батуми | Западная Грузия"
 forwarded_from_url = "https://t.me/batumchik/74709"
-forwarded_from_title = "Новостной канал о Батуми и западной Грузии на русском. Если тебе есть, что рассказать то пиши @tamari90 https://batumchik.ge · 21 292 subscribers"
+forwarded_from_title = "Новостной канал о Батуми и западной Грузии на русском. Если тебе есть, что рассказать то пиши @tamari90 https://batumchik.ge · 21 311 subscribers"
 ids = [1860]
 +++
 
@@ -28,6 +28,6 @@ ids = [1860]
 
 В кадрах: Кобулети, Цихисдзири и Чакви, природные заповедные территории, крепость Пэтра и деревянный дом-ода в селе Легва.
 
-![video](01.jpg)
+{{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/1860-01.mp4") }}
 
-*▶ video — 1:02*
+{{ tag(t="video") }}

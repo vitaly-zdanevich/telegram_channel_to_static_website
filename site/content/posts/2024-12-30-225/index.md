@@ -50,3 +50,5 @@ date = "2025-11-03"
 {{ tag(t="webdesign") }} <https://handbookhmm.ru/nwcomputing>
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-225-5444996905093424599.jpg") }}
+
+🙏 1

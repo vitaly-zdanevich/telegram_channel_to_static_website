@@ -21,7 +21,7 @@ prev_body = "Its real"
 views = 50
 forwarded_from = "Малоизвестное интересное"
 forwarded_from_url = "https://t.me/theworldisnoteasy/2010"
-forwarded_from_title = "Авторский взгляд через призму новейших исследований на наше понимание реальности, человеческой сущности и того, как ИИ меняет их. Зарегистрирован в РКН. Зеркало канала - https://dzen.ru/the_world_is_not_easy Рекламы и ВП в канале нет. Пиши… · 74 800 subscribers"
+forwarded_from_title = "Авторский взгляд через призму новейших исследований на наше понимание реальности, человеческой сущности и того, как ИИ меняет их. Зарегистрирован в РКН. Зеркало канала - https://dzen.ru/the_world_is_not_easy Рекламы и ВП в канале нет. Пиши… · 74 778 subscribers"
 ids = [237, 238]
 
 [[extra.related]]
@@ -71,3 +71,5 @@ date = "2024-08-25"
 {{ tag(t="LLM") }} {{ tag(t="КогнитивныеИскажения") }} {{ tag(t="ПолитическаяПредвзятость") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-238-5429357657858367725.jpg") }}
+
+🙏 1

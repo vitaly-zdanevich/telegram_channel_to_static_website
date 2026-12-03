@@ -57,3 +57,5 @@ Engraving by Gustave Doré, representing the departure of Aigues-Mortes of Louis
 [Source](https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9,_le_d%C3%A9part_de_Louis_IX_pour_la_croisade.jpg)
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-762-5229215222705359841.jpg") }}
+
+❤ 1

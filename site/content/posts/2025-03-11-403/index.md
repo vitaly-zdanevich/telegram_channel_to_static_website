@@ -17,7 +17,7 @@ next_body = "#video\n#ad\n#japan\n#ai\n#girl\n#virtual\nSource"
 prev_id = 402
 prev_title = ""
 prev_body = "Guess the country\nSource"
-views = 41
+views = 42
 ids = [403]
 
 [[extra.related]]

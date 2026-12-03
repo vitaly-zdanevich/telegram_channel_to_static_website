@@ -25,3 +25,5 @@ ids = [381]
 {{ tag(t="няшка") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-381-5330382915365889174.jpg") }}
+
+🥰 1

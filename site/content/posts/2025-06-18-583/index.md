@@ -53,3 +53,5 @@ date = "2026-05-05"
 {{ tag(t="ladder") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-583-5375476537215808962.jpg") }}
+
+❤ 1

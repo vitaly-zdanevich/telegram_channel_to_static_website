@@ -7,7 +7,7 @@ description = "Александр Исачёв, лишившись поддер�
 days = ["2025-10-01"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading-692'><h2 id='comments-heading-692'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-706'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/692?comment=706'><time datetime='2025-10-01T12:38:02+00:00'>2025-10-01 12:38 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/692?comment=706'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/692?comment=0'>Reply on Telegram</a></p></section>"
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-692'><h2 id='comments-heading-692'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-706'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/692?comment=706'><time datetime='2025-10-01T12:38:02+00:00'>2025-10-01 12:38 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/692?comment=706'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/692?comment=0'>Reply on Telegram</a></p></section>"
 id = 692
 day = "2025-10-01"
 tg_url = "https://t.me/vitaly_zdanevich_chan/692"
@@ -31,3 +31,5 @@ ids = [692]
 [Source](https://hvali.by/belorusskie-hudozhniki/aleksandr-isachev/)
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-692-5397696958543559379.jpg") }}
+
+🤯 1

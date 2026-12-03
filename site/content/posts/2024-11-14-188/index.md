@@ -36,3 +36,5 @@ date = "2026-05-13"
 Love such comments {{ tag(t="code") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-188-5310002453732779331.jpg") }}
+
+🙏 1

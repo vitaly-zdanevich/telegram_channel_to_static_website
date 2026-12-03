@@ -50,3 +50,5 @@ date = "2025-02-21"
 {{ tag(t="game") }} {{ tag(t="ui") }} {{ tag(t="path_of_exile2") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-224-5427298839515227193.jpg") }}
+
+🙏 1

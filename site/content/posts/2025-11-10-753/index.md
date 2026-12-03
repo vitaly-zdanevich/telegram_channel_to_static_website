@@ -55,3 +55,5 @@ date = "2025-11-11"
 <https://www.xboxexclusive.com/reviews/Blood_Wake>
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-753-5229215222705359666.jpg") }}
+
+🔥 1

@@ -11,7 +11,7 @@ tags = ["marketing", "llm", "landing"]
 id = 2216
 day = "2026-10-12"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2216"
-og_image = "01.jpg"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2216-5361789563073929694-y-964x1280-113938.jpg"
 next_id = 2218
 next_title = ""
 next_body = "#webdesing\n#typography"
@@ -52,6 +52,6 @@ date = "2026-05-25"
 {{ tag(t="landing") }}  
 [coderpad.io](http://coderpad.io/)
 
-{{ img(src="01.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2216-5361789563073929694-y-964x1280-113938.jpg") }}
 
-{{ img(src="02.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2217-5361789563073929695-y-1280x964-87958.jpg") }}

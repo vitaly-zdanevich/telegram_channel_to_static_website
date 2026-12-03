@@ -20,7 +20,7 @@ prev_body = "#embeded разработчики и 100 байт"
 views = 44
 forwarded_from = "Двач"
 forwarded_from_url = "https://t.me/dvachannel/74944"
-forwarded_from_title = "Официальный канал имиджборда 2ch.org Реклама в канале: @botishe Rutube: rutube.ru/u/ru2ch Max: max.ru/dvach Другие каналы: telegra.ph/2ch-11-27 Папка с нашими каналами: t.me/addlist/xRsCRjuZXQQ2YmM6 Предложка: @dvachmeme_bot · 964 824 subscribers"
+forwarded_from_title = "Официальный канал имиджборда 2ch.org Реклама в канале: @botishe Rutube: rutube.ru/u/ru2ch Max: max.ru/dvach Другие каналы: telegra.ph/2ch-11-27 Папка с нашими каналами: t.me/addlist/xRsCRjuZXQQ2YmM6 Предложка: @dvachmeme_bot · 964 476 subscribers"
 ids = [326, 327]
 +++
 

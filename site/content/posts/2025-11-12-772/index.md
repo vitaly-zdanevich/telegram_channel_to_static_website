@@ -8,7 +8,7 @@ days = ["2025-11-12"]
 tags = ["webdesign", "webdesign_old"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading-772'><h2 id='comments-heading-772'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-803'><div class='comment-meta'><span class='comment-author'>Unknown author</span> · <a href='https://t.me/vitaly_zdanevich_chan/772?comment=803'><time datetime='2025-11-12T04:37:58+00:00'>2025-11-12 04:37 +00:00</time></a></div><div class='comment-body'><a href='https://web.archive.org/web/20060613035813/http://www.gamebiz.com.au/review853.html' rel='nofollow ugc'>https://web.archive.org/web/20060613035813/http://www.gamebiz.com.au/review853.html</a></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/772?comment=803'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/772?comment=0'>Reply on Telegram</a></p></section>"
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-772'><h2 id='comments-heading-772'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-803'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/772?comment=803'><time datetime='2025-11-12T04:37:58+00:00'>2025-11-12 04:37 +00:00</time></a></div><div class='comment-body'><a href='https://web.archive.org/web/20060613035813/http://www.gamebiz.com.au/review853.html' rel='nofollow ugc'>https://web.archive.org/web/20060613035813/http://www.gamebiz.com.au/review853.html</a></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/772?comment=803'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/772?comment=0'>Reply on Telegram</a></p></section>"
 id = 772
 day = "2025-11-12"
 tg_url = "https://t.me/vitaly_zdanevich_chan/772"
@@ -52,3 +52,5 @@ date = "2025-11-10"
 {{ tag(t="webdesign_old") }}
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-772-5233194153422819325.jpg") }}
+
+🔥 1

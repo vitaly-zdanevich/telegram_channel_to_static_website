@@ -24,3 +24,5 @@ ids = [232]
 Its real
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-232-5451693721180561443.jpg") }}
+
+🙏 1

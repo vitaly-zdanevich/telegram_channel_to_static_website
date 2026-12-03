@@ -63,13 +63,13 @@ date = "2026-06-24"
 [logseq.com](http://logseq.com/) свободные заметки в markdown  
 [github.com/boo-yee/nixnote2](<http://github.com/boo-yee/nixnote2> "Nixnote - Evernote desktop client for Linux · 5 stars · Languages: C++ 97%, Java 1%, CMake 1% · 2731 commits · GPL-3.0 · last push 2025-10-08") FOSS клиент для Evernote на C++ и Qt  
 [github.com/vitaly-zdanevich/reeknote](<http://github.com/vitaly-zdanevich/reeknote> "Command-line Evernote client · 1 star · Languages: Rust 92%, Shell 5%, Python 2% · 93 commits · 3 open issues/PRs · GPL-3.0 · last push 2026-11-04") мой CLI на Rust  
-[github.com/syncthing/syncthing](<http://github.com/syncthing/syncthing> "Open Source Continuous File Synchronization · 91134 stars · Languages: Go 85%, HTML 7%, JavaScript 6% · 8237 commits · 5633 forks · 410 open issues/PRs · MPL-2.0 · last push 2026-12-01") FOSS синхронизация данных через ваши устройства  
+[github.com/syncthing/syncthing](<http://github.com/syncthing/syncthing> "Open Source Continuous File Synchronization · 91205 stars · Languages: Go 85%, HTML 7%, JavaScript 6% · 8237 commits · 5636 forks · 414 open issues/PRs · MPL-2.0 · last push 2026-12-01") FOSS синхронизация данных через ваши устройства  
 
 Бесплатный хостинг:  
 [aws.amazon.com/lambda](http://aws.amazon.com/lambda)  
 
 Про стили - чтобы сайты выгляди как надо вам а не дизайнеру:  
-[github.com/openstyles/stylus](<http://github.com/openstyles/stylus> "Stylus - Userstyles Manager · 7048 stars · Languages: JavaScript 83%, CSS 12%, HTML 5% · 5232 commits · 390 forks · 93 open issues/PRs · GPL-3.0 · last push 2026-11-29")  
+[github.com/openstyles/stylus](<http://github.com/openstyles/stylus> "Stylus - Userstyles Manager · 7052 stars · Languages: JavaScript 83%, CSS 12%, HTML 5% · 5235 commits · 389 forks · 93 open issues/PRs · GPL-3.0 · last push 2026-12-02")  
 [userstyles.world/user/vitaly-zdanevich](http://userstyles.world/user/vitaly-zdanevich)  
 [gitlab.com/vitaly-zdanevich-styles/evernote](http://gitlab.com/vitaly-zdanevich-styles/evernote)  
 
@@ -78,3 +78,5 @@ date = "2026-06-24"
 [https://youtu.be/IUXU2for6KI](<https://youtu.be/IUXU2for6KI> "Доклад про мой Telegram бот для Evernote")
 
 {{ youtube(id="IUXU2for6KI") }}
+
+❤‍🔥 2

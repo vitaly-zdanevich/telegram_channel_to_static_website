@@ -50,3 +50,5 @@ date = "2026-04-24"
 My second {{ tag(t="lutris") }} yaml for {{ tag(t="man2") }} <https://lutris.net/games/massive-assault-network-2/>
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-219-5399898773527849409.jpg") }}
+
+🙏 2

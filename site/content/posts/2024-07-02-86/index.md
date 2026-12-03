@@ -24,3 +24,5 @@ ids = [86]
 I moved `~/.vim` to `~/.config/vim`, you also can
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-86-5197437665916610129.jpg") }}
+
+❤ 1

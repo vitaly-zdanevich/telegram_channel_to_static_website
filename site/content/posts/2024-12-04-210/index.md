@@ -24,3 +24,5 @@ ids = [210]
 Reminder about data preservation
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-210-5370954237300827860.jpg") }}
+
+🙏 1

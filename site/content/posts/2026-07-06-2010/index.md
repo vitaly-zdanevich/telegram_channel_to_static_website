@@ -11,7 +11,7 @@ tags = ["belarus", "ружаны", "photo", "abandone", "castle", "year_2005", "
 id = 2010
 day = "2026-07-06"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2010"
-og_image = "01.jpg"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2010-5357386439911479628.jpg"
 next_id = 2020
 next_title = ""
 next_body = "#belarus\n#александровщина\n#photo\n#flowers\n#year2005\n#globustut\nSource"
@@ -57,22 +57,22 @@ date = "2026-03-08"
 
 [Source](https://commons.wikimedia.org/wiki/File:065-495_%D0%A0%D1%83%D0%B6%D0%B0%D0%BD%D1%8B,_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86,_%D1%81%D0%BD%D1%8F%D1%82%D0%BE_30_%D0%B8%D1%8E%D0%BB%D1%8F_2005.jpg)
 
-{{ img(src="01.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2010-5357386439911479628.jpg") }}
 
-{{ img(src="02.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2011-5357386439911479627.jpg") }}
 
-{{ img(src="03.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2012-5357386439911479629.jpg") }}
 
-{{ img(src="04.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2013-5357386439911479630.jpg") }}
 
-{{ img(src="05.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2014-5357386439911479631.jpg") }}
 
-{{ img(src="06.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2015-5357386439911479635.jpg") }}
 
-{{ img(src="07.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2016-5357386439911479634.jpg") }}
 
-{{ img(src="08.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2017-5357386439911479632.jpg") }}
 
-{{ img(src="09.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2018-5357386439911479633.jpg") }}
 
-{{ img(src="10.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2019-5357386439911479636.jpg") }}

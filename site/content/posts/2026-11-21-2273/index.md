@@ -54,4 +54,6 @@ By [alarabiya\_eng](https://www.instagram.com/alarabiya_eng/), [source](https://
 
 {{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/2273-01.mp4") }}
 
+😁 2
+
 {{ tag(t="video") }}

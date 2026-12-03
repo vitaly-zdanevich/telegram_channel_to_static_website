@@ -11,7 +11,7 @@ tags = ["steam", "linux"]
 id = 1494
 day = "2026-03-21"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1494"
-og_image = "01.jpg"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1494-5328095755090203908.jpg"
 next_id = 1496
 next_title = ""
 next_body = "#webdesign\n#belarus\n#belarussian\nпра жывёл"
@@ -51,6 +51,6 @@ date = "2025-06-26"
 
 <https://store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam?platform=linux>
 
-{{ img(src="01.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1494-5328095755090203908.jpg") }}
 
-{{ img(src="02.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1495-5328095755090203907.jpg") }}

@@ -11,7 +11,7 @@ tags = ["preservation", "commons", "llm"]
 id = 2230
 day = "2026-10-15"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2230"
-og_image = "01.jpg"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2230-5368752216161853934-y-1280x509-61236.jpg"
 next_id = 2233
 next_title = ""
 next_body = "#money\n#museum\n#moneymuseum\n#ruble\n#ruble1\n#history\n#scan\nSource"
@@ -54,8 +54,8 @@ I spent a lot of time uploading from [moneymuseum.by](http://moneymuseum.by/) (y
 You are welcome to validate the metadata quality:  
 <https://commons.wikimedia.org/wiki/Category:Uploaded_by_GPT-6-astra_by_Vitaly_Zdanevich>
 
-{{ img(src="01.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2230-5368752216161853934-y-1280x509-61236.jpg") }}
 
-{{ img(src="02.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2231-5370827385445490000-y-800x1280-208719.jpg") }}
 
-{{ img(src="03.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2232-5368752216161853935-y-800x1280-162701.jpg") }}

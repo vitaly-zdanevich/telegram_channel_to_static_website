@@ -25,3 +25,5 @@ ids = [337]
 [Source](https://www.facebook.com/photo/?fbid=1023751473134320&amp;set=a.457223746453765)
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-337-5240297161743265404.jpg") }}
+
+😁 1

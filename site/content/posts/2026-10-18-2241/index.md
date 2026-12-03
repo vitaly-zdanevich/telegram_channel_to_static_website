@@ -5,13 +5,12 @@ description = "ai spirit By bennettreloaded, source"
 
 [taxonomies]
 days = ["2026-10-18"]
-tags = ["ai", "spirit"]
+tags = ["ai", "spirit", "video"]
 
 [extra]
 id = 2241
 day = "2026-10-18"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2241"
-og_image = "01.jpg"
 next_id = 2242
 next_title = ""
 next_body = "#eso\n#spirit\n#life\n#death\nBy bennettreloaded, source"
@@ -52,6 +51,8 @@ date = "2024-08-25"
 
 By [bennettreloaded](https://www.instagram.com/bennettreloaded/), [source](https://www.instagram.com/p/DeX6aNaJpcw/)
 
-![video](01.jpg)
+{{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/2241-01.mp4") }}
 
-*▶ video — 2:55*
+❤ 1
+
+{{ tag(t="video") }}

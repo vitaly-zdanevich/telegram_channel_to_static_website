@@ -11,7 +11,7 @@ tags = ["map", "europe", "belarus", "sakartvelo", "russia", "year_1444"]
 id = 2246
 day = "2026-10-19"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2246"
-og_image = "01.jpg"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2246-5381841854845888490-y-1058x1280-438329.jpg"
 next_id = 2251
 next_title = ""
 next_body = "#logo looks like #ai\n#music"
@@ -57,12 +57,14 @@ date = "2025-06-21"
 From  
 <https://www.visualcapitalist.com/wp-content/uploads/2021/06/medieval-map-of-europe-in-1444.html>
 
-{{ img(src="01.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2246-5381841854845888490-y-1058x1280-438329.jpg") }}
 
-{{ img(src="02.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2247-5381841854845888492-y-800x1280-376769.jpg") }}
 
-{{ img(src="03.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2248-5381841854845888491-y-800x1280-332182.jpg") }}
 
-{{ img(src="04.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2249-5381841854845888494-y-800x1280-334410.jpg") }}
 
-{{ img(src="05.jpg") }}
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2250-5381841854845888493-y-800x1280-355830.jpg") }}
+
+👍 1

@@ -21,3 +21,5 @@ ids = [242]
 +++
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-242-5190416996410452233.jpg") }}
+
+🙏 1
