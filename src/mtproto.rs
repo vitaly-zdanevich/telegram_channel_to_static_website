@@ -183,6 +183,28 @@ fn image_download(media: &TlMedia) -> Result<ImageDownload> {
     })
 }
 
+/// Resolve exact size-aware download metadata (`precise: true` chunking) for
+/// any MTProto photo, document, or sticker.
+fn exact_media_download(media: &TlMedia) -> Result<ImageDownload> {
+    match media {
+        TlMedia::Photo(_) | TlMedia::Document(_) => image_download(media),
+        TlMedia::Sticker(sticker) => {
+            let dc_id = image_media_dc_id(media).context("sticker has no Telegram data center")?;
+            let location = sticker
+                .document
+                .to_raw_input_location()
+                .context("sticker has no Telegram download location")?;
+            Ok(ImageDownload {
+                location,
+                dc_id,
+                declared_bytes: sticker.document.size(),
+                photo_variant: None,
+            })
+        }
+        _ => bail!("unsupported exact-download media"),
+    }
+}
+
 #[derive(Debug, Clone, PartialEq, Eq, serde::Serialize, serde::Deserialize)]
 #[serde(tag = "kind", rename_all = "snake_case")]
 enum ReleasedImageSource {
@@ -770,7 +792,7 @@ where
     Ok(())
 }
 
-/// Owning Telegram data center for media handled by the original-image path.
+/// Owning Telegram data center for media handled by the exact-download path.
 fn image_media_dc_id(media: &TlMedia) -> Option<i32> {
     match media {
         TlMedia::Photo(photo) => photo.raw.photo.as_ref().and_then(|photo| match photo {
@@ -779,6 +801,17 @@ fn image_media_dc_id(media: &TlMedia) -> Option<i32> {
         }),
         TlMedia::Document(document) => {
             document
+                .raw
+                .document
+                .as_ref()
+                .and_then(|document| match document {
+                    tl::enums::Document::Document(document) => Some(document.dc_id),
+                    _ => None,
+                })
+        }
+        TlMedia::Sticker(sticker) => {
+            sticker
+                .document
                 .raw
                 .document
                 .as_ref()
@@ -954,9 +987,9 @@ async fn download_image_to_cache(
     Ok(())
 }
 
-/// Best-effort cache write for optional non-image MTProto media. A failure is
-/// isolated to that attachment so it cannot discard an already-staged image
-/// batch, and the temporary path prevents a partial file being reused later.
+/// Best-effort cache write for optional non-image MTProto media. Uses exact
+/// `precise: true` chunked downloads so Telegram never truncates files at the
+/// last 512 KiB boundary (or returns 0 bytes for files smaller than 512 KiB).
 async fn download_optional_media_to_cache(
     client: &Client,
     media: &TlMedia,
@@ -964,6 +997,18 @@ async fn download_optional_media_to_cache(
     message_id: i32,
     kind: &str,
 ) -> bool {
+    if let Ok(download) = exact_media_download(media) {
+        if let Some(parent) = destination.parent() {
+            let _ = tokio::fs::create_dir_all(parent).await;
+        }
+        match download_image_to_cache(client, &download, destination, message_id).await {
+            Ok(()) => return true,
+            Err(error) => {
+                tracing::warn!("message {message_id}: optional {kind} skipped: {error:#}");
+                return false;
+            }
+        }
+    }
     if destination.exists() {
         return true;
     }
@@ -2813,12 +2858,113 @@ mod tests {
     #[test]
     fn exact_image_download_shrinks_and_aligns_the_final_wire_request() {
         assert_eq!(image_download_wire_limit(1), 4_096);
+        assert_eq!(image_download_wire_limit(18_298), 20_480);
         assert_eq!(image_download_wire_limit(91_732), 94_208);
         assert_eq!(image_download_wire_limit(190_266), 192_512);
+        assert_eq!(image_download_wire_limit(236_678), 237_568);
         assert_eq!(
             image_download_wire_limit(IMAGE_DOWNLOAD_CHUNK_BYTES),
             IMAGE_DOWNLOAD_CHUNK_BYTES as i32
         );
+    }
+
+    #[test]
+    fn exact_media_download_handles_documents_and_stickers() {
+        let make_doc = |id: i64, mime: &str, size: i64, dc_id: i32, attrs| {
+            TlMedia::from_raw(tl::enums::MessageMedia::Document(
+                tl::types::MessageMediaDocument {
+                    nopremium: false,
+                    spoiler: false,
+                    video: false,
+                    round: false,
+                    voice: false,
+                    document: Some(
+                        tl::types::Document {
+                            id,
+                            access_hash: 1,
+                            file_reference: vec![1, 2, 3],
+                            date: 0,
+                            mime_type: mime.into(),
+                            size,
+                            thumbs: None,
+                            video_thumbs: None,
+                            dc_id,
+                            attributes: attrs,
+                        }
+                        .into(),
+                    ),
+                    alt_documents: None,
+                    video_cover: None,
+                    video_timestamp: None,
+                    ttl_seconds: None,
+                },
+            ))
+            .unwrap()
+        };
+
+        let video = make_doc(2630, "video/mp4", 9_673_862, 2, vec![]);
+        let video_dl = exact_media_download(&video).unwrap();
+        assert_eq!(video_dl.dc_id, 2);
+        assert_eq!(video_dl.declared_bytes, 9_673_862);
+        assert!(video_dl.photo_variant.is_none());
+
+        let sticker = make_doc(
+            2273,
+            "image/webp",
+            18_298,
+            4,
+            vec![tl::types::DocumentAttributeSticker {
+                mask: false,
+                alt: "😀".into(),
+                stickerset: tl::enums::InputStickerSet::Empty,
+                mask_coords: None,
+            }
+            .into()],
+        );
+        assert!(matches!(sticker, TlMedia::Sticker(_)));
+        let sticker_dl = exact_media_download(&sticker).unwrap();
+        assert_eq!(sticker_dl.dc_id, 4);
+        assert_eq!(sticker_dl.declared_bytes, 18_298);
+        assert!(sticker_dl.photo_variant.is_none());
+    }
+
+    #[tokio::test]
+    async fn exact_media_download_completes_comment_2630_and_sub_chunk_sizes() {
+        for declared_bytes in [9_673_862_u64, 18_298_u64] {
+            let path = std::env::temp_dir().join(format!(
+                "tg2zola-comment-media-{declared_bytes}-{}",
+                std::process::id()
+            ));
+            let _ = std::fs::remove_file(&path);
+            let requests = Arc::new(std::sync::Mutex::new(Vec::new()));
+            let fetch_requests = Arc::clone(&requests);
+
+            complete_exact_image_download(&path, declared_bytes, move |offset, logical_bytes| {
+                fetch_requests.lock().unwrap().push((
+                    offset,
+                    logical_bytes,
+                    image_download_wire_limit(logical_bytes),
+                ));
+                let chunk = (0..logical_bytes)
+                    .map(|index| ((offset + index as u64) % 251) as u8)
+                    .collect();
+                async move { Ok(chunk) }
+            })
+            .await
+            .unwrap();
+
+            let reqs = requests.lock().unwrap();
+            if declared_bytes == 9_673_862 {
+                assert_eq!(reqs.len(), 19);
+                assert_eq!(reqs[18], (9_437_184, 236_678, 237_568));
+            } else {
+                assert_eq!(reqs.len(), 1);
+                assert_eq!(reqs[0], (0, 18_298, 20_480));
+            }
+            let downloaded = std::fs::read(&path).unwrap();
+            assert_eq!(downloaded.len(), declared_bytes as usize);
+            std::fs::remove_file(path).unwrap();
+        }
     }
 
     #[test]

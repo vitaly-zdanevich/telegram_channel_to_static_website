@@ -197,7 +197,9 @@ fn apply_snapshot(
 const DISCUSSION_SYNC_BUDGET: Duration = Duration::from_secs(180);
 const DISCUSSION_METADATA_TIMEOUT: Duration = Duration::from_secs(15);
 const DISCUSSION_POST_TIMEOUT: Duration = Duration::from_secs(30);
-const DISCUSSION_MEDIA_TIMEOUT: Duration = Duration::from_secs(60);
+/// Per-file safety cap once a comment media download has started while sync
+/// budget remains (individual 512 KiB chunks still time out after 120s).
+const DISCUSSION_MEDIA_TIMEOUT: Duration = Duration::from_secs(900);
 
 /// Timeouts may have interrupted grammers' automatic flood-wait sleep; stop
 /// issuing further discussion requests in this sync pass.
@@ -705,7 +707,8 @@ struct MtprotoMediaOptions<'a> {
 }
 
 #[derive(Debug, Clone, PartialEq, Eq)]
-enum PlannedDocKind {
+enum PlannedMediaKind {
+    Photo,
     Audio { title: Option<String> },
     Video,
     Sticker,
@@ -714,19 +717,13 @@ enum PlannedDocKind {
 
 enum MtprotoMediaPlan {
     Reuse(CommentMedia),
-    DownloadImage {
+    Download {
+        kind: PlannedMediaKind,
         file: String,
         storage: CommentMediaStorage,
         media_id: i64,
         declared_bytes: i64,
         download: super::ImageDownload,
-    },
-    DownloadDocument {
-        kind: PlannedDocKind,
-        file: String,
-        storage: CommentMediaStorage,
-        media_id: i64,
-        declared_bytes: i64,
     },
     Unarchived {
         label: Option<String>,
@@ -861,7 +858,8 @@ fn plan_mtproto_comment_media(
                     });
                 }
             }
-            MtprotoMediaPlan::DownloadImage {
+            MtprotoMediaPlan::Download {
+                kind: PlannedMediaKind::Photo,
                 file,
                 storage,
                 media_id: photo.id(),
@@ -885,6 +883,9 @@ fn plan_mtproto_comment_media(
                 if !size_allowed_for(storage, size) {
                     return MtprotoMediaPlan::Unarchived { label: title };
                 }
+                let Ok(download) = super::exact_media_download(media) else {
+                    return MtprotoMediaPlan::Unarchived { label: title };
+                };
                 let file = comment_media_filename(peer_id, comment_id, 1, super::audio_ext(mime));
                 if let Some(reused) =
                     previous_matches_mtproto(previous, opts, &file, storage, doc.id(), size)
@@ -903,12 +904,13 @@ fn plan_mtproto_comment_media(
                         });
                     }
                 }
-                MtprotoMediaPlan::DownloadDocument {
-                    kind: PlannedDocKind::Audio { title },
+                MtprotoMediaPlan::Download {
+                    kind: PlannedMediaKind::Audio { title },
                     file,
                     storage,
                     media_id: doc.id(),
                     declared_bytes: size,
+                    download,
                 }
             } else if mime.starts_with("video/") {
                 if !opts.want_videos {
@@ -927,6 +929,9 @@ fn plan_mtproto_comment_media(
                 if !size_allowed_for(storage, size) {
                     return MtprotoMediaPlan::Unarchived { label: None };
                 }
+                let Ok(download) = super::exact_media_download(media) else {
+                    return MtprotoMediaPlan::Unarchived { label: None };
+                };
                 let file = comment_media_filename(peer_id, comment_id, 1, super::video_ext(mime));
                 if let Some(reused) =
                     previous_matches_mtproto(previous, opts, &file, storage, doc.id(), size)
@@ -944,12 +949,13 @@ fn plan_mtproto_comment_media(
                         });
                     }
                 }
-                MtprotoMediaPlan::DownloadDocument {
-                    kind: PlannedDocKind::Video,
+                MtprotoMediaPlan::Download {
+                    kind: PlannedMediaKind::Video,
                     file,
                     storage,
                     media_id: doc.id(),
                     declared_bytes: size,
+                    download,
                 }
             } else if let Some(ext) = opts
                 .want_photos
@@ -966,7 +972,7 @@ fn plan_mtproto_comment_media(
                 if !size_allowed_for(storage, size) {
                     return MtprotoMediaPlan::Unarchived { label };
                 }
-                let Ok(download) = super::image_download(media) else {
+                let Ok(download) = super::exact_media_download(media) else {
                     return MtprotoMediaPlan::Unarchived { label };
                 };
                 let file = comment_media_filename(peer_id, comment_id, 1, ext);
@@ -987,7 +993,8 @@ fn plan_mtproto_comment_media(
                         });
                     }
                 }
-                MtprotoMediaPlan::DownloadImage {
+                MtprotoMediaPlan::Download {
+                    kind: PlannedMediaKind::Photo,
                     file,
                     storage,
                     media_id: doc.id(),
@@ -1016,6 +1023,9 @@ fn plan_mtproto_comment_media(
                 if !size_allowed_for(storage, size) {
                     return MtprotoMediaPlan::Unarchived { label: Some(name) };
                 }
+                let Ok(download) = super::exact_media_download(media) else {
+                    return MtprotoMediaPlan::Unarchived { label: Some(name) };
+                };
                 let ext = archive_ext.unwrap_or_else(|| super::file_ext(&name));
                 let file = comment_media_filename(peer_id, comment_id, 1, &ext);
                 if let Some(reused) =
@@ -1035,12 +1045,13 @@ fn plan_mtproto_comment_media(
                         });
                     }
                 }
-                MtprotoMediaPlan::DownloadDocument {
-                    kind: PlannedDocKind::Document { name },
+                MtprotoMediaPlan::Download {
+                    kind: PlannedMediaKind::Document { name },
                     file,
                     storage,
                     media_id: doc.id(),
                     declared_bytes: size,
+                    download,
                 }
             }
         }
@@ -1052,6 +1063,9 @@ fn plan_mtproto_comment_media(
                 if !size_allowed_for(CommentMediaStorage::Local, size) {
                     return MtprotoMediaPlan::Unarchived { label: None };
                 }
+                let Ok(download) = super::exact_media_download(media) else {
+                    return MtprotoMediaPlan::Unarchived { label: None };
+                };
                 let ext = super::image_document_ext(mime, doc.name()).unwrap_or("webp");
                 let file = comment_media_filename(peer_id, comment_id, 1, ext);
                 if let Some(reused) = previous_matches_mtproto(
@@ -1064,12 +1078,13 @@ fn plan_mtproto_comment_media(
                 ) {
                     return MtprotoMediaPlan::Reuse(reused);
                 }
-                MtprotoMediaPlan::DownloadDocument {
-                    kind: PlannedDocKind::Sticker,
+                MtprotoMediaPlan::Download {
+                    kind: PlannedMediaKind::Sticker,
                     file,
                     storage: CommentMediaStorage::Local,
                     media_id: doc.id(),
                     declared_bytes: size,
+                    download,
                 }
             } else if mime.starts_with("video/") {
                 if !opts.want_videos {
@@ -1088,6 +1103,9 @@ fn plan_mtproto_comment_media(
                 if !size_allowed_for(storage, size) {
                     return MtprotoMediaPlan::Unarchived { label: None };
                 }
+                let Ok(download) = super::exact_media_download(media) else {
+                    return MtprotoMediaPlan::Unarchived { label: None };
+                };
                 let file = comment_media_filename(peer_id, comment_id, 1, super::video_ext(mime));
                 if let Some(reused) =
                     previous_matches_mtproto(previous, opts, &file, storage, doc.id(), size)
@@ -1105,12 +1123,13 @@ fn plan_mtproto_comment_media(
                         });
                     }
                 }
-                MtprotoMediaPlan::DownloadDocument {
-                    kind: PlannedDocKind::Video,
+                MtprotoMediaPlan::Download {
+                    kind: PlannedMediaKind::Video,
                     file,
                     storage,
                     media_id: doc.id(),
                     declared_bytes: size,
+                    download,
                 }
             } else {
                 MtprotoMediaPlan::Unarchived { label: None }
@@ -1127,43 +1146,33 @@ fn destination_for(site: &Path, storage: CommentMediaStorage, file: &str) -> std
     }
 }
 
-async fn download_comment_document(
+/// Download any MTProto comment media with exact `precise: true` chunking so
+/// Telegram never truncates files at the last 512 KiB boundary (or returns 0
+/// bytes for attachments smaller than 512 KiB).
+async fn download_comment_exact(
     client: &Client,
-    media: &TlMedia,
+    download: &super::ImageDownload,
     dest: &Path,
     declared_bytes: i64,
     comment_id: i32,
     until: tokio::time::Instant,
 ) -> Result<u64> {
-    if let Ok(meta) = tokio::fs::metadata(dest).await {
-        let len = meta.len();
-        if meta.is_file() && len > 0 && (declared_bytes <= 0 || len == declared_bytes as u64) {
-            return Ok(len);
-        }
-    }
     if let Some(parent) = dest.parent() {
         tokio::fs::create_dir_all(parent).await?;
     }
-    let ext = dest.extension().and_then(|e| e.to_str()).unwrap_or("media");
-    let part = dest.with_extension(format!("{ext}.part"));
-    let _ = tokio::fs::remove_file(&part).await;
-    let res = tokio::time::timeout_at(until, client.download_media(media, &part))
-        .await
-        .context("comment media download timed out")
-        .and_then(|r| r.map_err(anyhow::Error::from));
-    if let Err(error) = res {
-        let _ = tokio::fs::remove_file(&part).await;
-        return Err(error);
-    }
-    let bytes = tokio::fs::metadata(&part).await?.len();
-    if bytes == 0 || (declared_bytes > 0 && bytes != declared_bytes as u64) {
-        let _ = tokio::fs::remove_file(&part).await;
-        bail!("comment {comment_id}: downloaded {bytes} media bytes, expected {declared_bytes}");
-    }
-    tokio::fs::rename(&part, dest)
-        .await
-        .with_context(|| format!("finishing comment {comment_id} media"))?;
-    Ok(bytes)
+    tokio::time::timeout_at(
+        until,
+        super::download_image_to_cache(client, download, dest, comment_id),
+    )
+    .await
+    .context("comment media download timed out")
+    .and_then(|r| r)?;
+    let len = tokio::fs::metadata(dest).await?.len();
+    anyhow::ensure!(
+        len > 0 && (declared_bytes <= 0 || len == declared_bytes as u64),
+        "comment {comment_id}: downloaded {len} media bytes, expected {declared_bytes}"
+    );
+    Ok(len)
 }
 
 async fn archive_post_media(
@@ -1202,7 +1211,8 @@ async fn archive_post_media(
                                 source: Some(CommentMediaSource::Mtproto),
                             });
                         }
-                        MtprotoMediaPlan::DownloadImage {
+                        MtprotoMediaPlan::Download {
+                            kind,
                             file,
                             storage,
                             media_id,
@@ -1216,75 +1226,15 @@ async fn archive_post_media(
                                 }
                             } else {
                                 let dest = destination_for(opts.site, storage, &file);
-                                let until = deadline
-                                    .min(tokio::time::Instant::now() + DISCUSSION_MEDIA_TIMEOUT);
-                                let dl_res = async {
-                                    if let Some(parent) = dest.parent() {
-                                        tokio::fs::create_dir_all(parent).await?;
-                                    }
-                                    tokio::time::timeout_at(
-                                        until,
-                                        super::download_image_to_cache(
-                                            client, &download, &dest, comment.id,
-                                        ),
-                                    )
-                                    .await
-                                    .context("comment image download timed out")
-                                    .and_then(|r| r)?;
-                                    let len = tokio::fs::metadata(&dest).await?.len();
-                                    anyhow::ensure!(
-                                        len > 0
-                                            && (declared_bytes <= 0
-                                                || len == declared_bytes as u64),
-                                        "comment {}: invalid image bytes {len}",
-                                        comment.id
-                                    );
-                                    Ok::<u64, anyhow::Error>(len)
-                                }
-                                .await;
-                                match dl_res {
-                                    Ok(bytes) => comment.media.push(CommentMedia::Photo {
-                                        file,
-                                        storage,
-                                        source: Some(CommentMediaSource::Mtproto),
-                                        media_id: Some(media_id),
-                                        bytes: Some(bytes),
-                                        web_key: None,
-                                    }),
-                                    Err(err) => {
-                                        tracing::warn!(
-                                            "MTProto: comment {} image skipped: {err:#}",
-                                            comment.id
-                                        );
-                                        if let Some(saved) = previous_valid_archived(prev, opts) {
-                                            comment.media = saved;
-                                        }
-                                        if is_flood_wait(&err) {
-                                            rate_limit_error = Some(err);
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                        MtprotoMediaPlan::DownloadDocument {
-                            kind,
-                            file,
-                            storage,
-                            media_id,
-                            declared_bytes,
-                        } => {
-                            if rate_limit_error.is_some() || tokio::time::Instant::now() >= deadline
-                            {
-                                if let Some(saved) = previous_valid_archived(prev, opts) {
-                                    comment.media = saved;
-                                }
-                            } else {
-                                let dest = destination_for(opts.site, storage, &file);
-                                let until = deadline
-                                    .min(tokio::time::Instant::now() + DISCUSSION_MEDIA_TIMEOUT);
-                                match download_comment_document(
+                                // Once started within the sync budget, let the exact chunked
+                                // download finish (each 512 KiB chunk is still bounded by
+                                // IMAGE_DOWNLOAD_TIMEOUT and the whole file by
+                                // DISCUSSION_MEDIA_TIMEOUT) so large videos/archives don't
+                                // restart from zero on every run.
+                                let until = tokio::time::Instant::now() + DISCUSSION_MEDIA_TIMEOUT;
+                                match download_comment_exact(
                                     client,
-                                    tl_media,
+                                    &download,
                                     &dest,
                                     declared_bytes,
                                     comment.id,
@@ -1294,7 +1244,15 @@ async fn archive_post_media(
                                 {
                                     Ok(bytes) => {
                                         let item = match kind {
-                                            PlannedDocKind::Audio { title } => {
+                                            PlannedMediaKind::Photo => CommentMedia::Photo {
+                                                file,
+                                                storage,
+                                                source: Some(CommentMediaSource::Mtproto),
+                                                media_id: Some(media_id),
+                                                bytes: Some(bytes),
+                                                web_key: None,
+                                            },
+                                            PlannedMediaKind::Audio { title } => {
                                                 CommentMedia::Audio {
                                                     file,
                                                     storage,
@@ -1304,14 +1262,14 @@ async fn archive_post_media(
                                                     bytes: Some(bytes),
                                                 }
                                             }
-                                            PlannedDocKind::Video => CommentMedia::Video {
+                                            PlannedMediaKind::Video => CommentMedia::Video {
                                                 file,
                                                 storage,
                                                 source: Some(CommentMediaSource::Mtproto),
                                                 media_id: Some(media_id),
                                                 bytes: Some(bytes),
                                             },
-                                            PlannedDocKind::Sticker => CommentMedia::Sticker {
+                                            PlannedMediaKind::Sticker => CommentMedia::Sticker {
                                                 file,
                                                 storage,
                                                 source: Some(CommentMediaSource::Mtproto),
@@ -1319,7 +1277,7 @@ async fn archive_post_media(
                                                 bytes: Some(bytes),
                                                 web_key: None,
                                             },
-                                            PlannedDocKind::Document { name } => {
+                                            PlannedMediaKind::Document { name } => {
                                                 CommentMedia::Document {
                                                     file,
                                                     name,
@@ -1913,30 +1871,36 @@ mod tests {
             }) if file == "comment-200-2630-01.mp4"
         ));
 
-        // Video with mismatched byte size -> re-download into Release staging!
-        let video_changed = synthetic_doc(501, "video/mp4", 999_999, vec![]);
+        // Video with mismatched byte size -> re-download via exact chunking into Release staging!
+        let video_changed = synthetic_doc(501, "video/mp4", 9_673_862, vec![]);
         assert!(matches!(
             plan_mtproto_comment_media(200, 2630, &video_changed, None, &opts),
-            MtprotoMediaPlan::DownloadDocument {
-                kind: PlannedDocKind::Video,
+            MtprotoMediaPlan::Download {
+                kind: PlannedMediaKind::Video,
                 file,
                 storage: CommentMediaStorage::Release,
                 media_id: 501,
-                declared_bytes: 999_999,
+                declared_bytes: 9_673_862,
+                download,
             } if file == "comment-200-2630-01.mp4"
+                && download.dc_id == 2
+                && download.declared_bytes == 9_673_862
         ));
 
-        // Photo -> DownloadImage locally; once present + matching previous record -> Reuse!
+        // Photo -> Download locally; once present + matching previous record -> Reuse!
         let photo = synthetic_photo(701, 4200);
         assert!(matches!(
             plan_mtproto_comment_media(200, 10, &photo, None, &opts),
-            MtprotoMediaPlan::DownloadImage {
+            MtprotoMediaPlan::Download {
+                kind: PlannedMediaKind::Photo,
                 file,
                 storage: CommentMediaStorage::Local,
                 media_id: 701,
                 declared_bytes: 4200,
-                ..
+                download,
             } if file == "comment-200-10-01.jpg"
+                && download.dc_id == 2
+                && download.declared_bytes == 4200
         ));
         std::fs::write(
             local_media_path(&site, "comment-200-10-01.jpg"),
@@ -1981,21 +1945,26 @@ mod tests {
         );
         assert!(matches!(
             plan_mtproto_comment_media(200, 718, &audio, None, &opts),
-            MtprotoMediaPlan::DownloadDocument {
-                kind: PlannedDocKind::Audio { title: Some(t) },
+            MtprotoMediaPlan::Download {
+                kind: PlannedMediaKind::Audio { title: Some(t) },
                 file,
                 storage: CommentMediaStorage::Local,
+                download,
                 ..
-            } if file == "comment-200-718-01.mp3" && t == "тема креста — русский язык"
+            } if file == "comment-200-718-01.mp3"
+                && t == "тема креста — русский язык"
+                && download.dc_id == 2
+                && download.declared_bytes == 5_000
         ));
         let big_audio = synthetic_doc(703, "audio/mpeg", MAX_LOCAL_COMMENT_BYTES, vec![]);
         assert!(matches!(
             plan_mtproto_comment_media(200, 719, &big_audio, None, &opts),
-            MtprotoMediaPlan::DownloadDocument {
-                kind: PlannedDocKind::Audio { .. },
+            MtprotoMediaPlan::Download {
+                kind: PlannedMediaKind::Audio { .. },
                 storage: CommentMediaStorage::Release,
+                download,
                 ..
-            }
+            } if download.dc_id == 2 && download.declared_bytes == MAX_LOCAL_COMMENT_BYTES
         ));
 
         // `.tar.xz` document -> Release; normal PDF -> Local; >2 GiB -> Unarchived.
@@ -2010,12 +1979,16 @@ mod tests {
         );
         assert!(matches!(
             plan_mtproto_comment_media(200, 20, &tar, None, &opts),
-            MtprotoMediaPlan::DownloadDocument {
-                kind: PlannedDocKind::Document { name },
+            MtprotoMediaPlan::Download {
+                kind: PlannedMediaKind::Document { name },
                 file,
                 storage: CommentMediaStorage::Release,
+                download,
                 ..
-            } if file == "comment-200-20-01.tar.xz" && name == "dump.tar.xz"
+            } if file == "comment-200-20-01.tar.xz"
+                && name == "dump.tar.xz"
+                && download.dc_id == 2
+                && download.declared_bytes == 1024
         ));
         let huge = synthetic_doc(
             705,
@@ -2031,23 +2004,39 @@ mod tests {
             MtprotoMediaPlan::Unarchived { label: Some(l) } if l == "huge.bin"
         ));
 
-        // Static webp sticker -> Sticker; animated TGS sticker -> Unarchived.
+        // Static webp sticker -> Sticker; video webm sticker -> Video; animated TGS -> Unarchived.
         let sticker_attr = tl::types::DocumentAttributeSticker {
             mask: false,
             alt: "😀".into(),
             stickerset: tl::enums::InputStickerSet::Empty,
             mask_coords: None,
-        }
-        .into();
-        let webp_sticker = synthetic_doc(706, "image/webp", 2048, vec![sticker_attr]);
+        };
+        let webp_sticker =
+            synthetic_doc(706, "image/webp", 18_298, vec![sticker_attr.clone().into()]);
         assert!(matches!(
             plan_mtproto_comment_media(200, 22, &webp_sticker, None, &opts),
-            MtprotoMediaPlan::DownloadDocument {
-                kind: PlannedDocKind::Sticker,
+            MtprotoMediaPlan::Download {
+                kind: PlannedMediaKind::Sticker,
                 file,
                 storage: CommentMediaStorage::Local,
+                download,
                 ..
             } if file == "comment-200-22-01.webp"
+                && download.dc_id == 2
+                && download.declared_bytes == 18_298
+        ));
+        let webm_sticker = synthetic_doc(709, "video/webm", 52_864, vec![sticker_attr.into()]);
+        assert!(matches!(
+            plan_mtproto_comment_media(200, 26, &webm_sticker, None, &opts),
+            MtprotoMediaPlan::Download {
+                kind: PlannedMediaKind::Video,
+                file,
+                storage: CommentMediaStorage::Release,
+                download,
+                ..
+            } if file == "comment-200-26-01.webm"
+                && download.dc_id == 2
+                && download.declared_bytes == 52_864
         ));
         let tgs_sticker = synthetic_doc(
             707,
@@ -2069,7 +2058,7 @@ mod tests {
             MtprotoMediaPlan::Unarchived { label: None }
         ));
 
-        // Image document (pasted screenshot) -> DownloadImage.
+        // Image document (pasted screenshot) -> Download (Photo).
         let png_doc = synthetic_doc(
             708,
             "image/png",
@@ -2081,13 +2070,16 @@ mod tests {
         );
         assert!(matches!(
             plan_mtproto_comment_media(200, 24, &png_doc, None, &opts),
-            MtprotoMediaPlan::DownloadImage {
+            MtprotoMediaPlan::Download {
+                kind: PlannedMediaKind::Photo,
                 file,
                 storage: CommentMediaStorage::Local,
                 media_id: 708,
                 declared_bytes: 8192,
-                ..
+                download,
             } if file == "comment-200-24-01.png"
+                && download.dc_id == 2
+                && download.declared_bytes == 8192
         ));
 
         // Opt-outs turn uncached items into Unarchived.
