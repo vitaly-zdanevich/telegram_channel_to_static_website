@@ -103,7 +103,11 @@ pub fn slug_for(post: &Post) -> String {
 /// (the *whole* tag set, not a single tag). An inverted index keeps it near
 /// linear. Ties break toward a tighter match (candidate with fewer tags) then
 /// recency. A post with no tags — or no tag-sharing neighbour — gets none.
-pub fn compute_related(posts: &[Post], n: usize) -> Vec<Vec<(String, String, String)>> {
+pub fn compute_related(
+    posts: &[Post],
+    n: usize,
+    max_label_len: usize,
+) -> Vec<Vec<(String, String, String)>> {
     use std::collections::HashMap;
     let mut by_tag: HashMap<&str, Vec<usize>> = HashMap::new();
     for (i, p) in posts.iter().enumerate() {
@@ -138,7 +142,7 @@ pub fn compute_related(posts: &[Post], n: usize) -> Vec<Vec<(String, String, Str
                 .map(|(j, _)| {
                     (
                         slug_for(&posts[j]),
-                        related_label(&posts[j]),
+                        related_label(&posts[j], max_label_len),
                         posts[j].date.format("%Y-%m-%d").to_string(),
                     )
                 })
@@ -196,30 +200,24 @@ fn archive_org_url_for(links: &[String], filename: &str) -> Option<String> {
         .cloned()
 }
 
-/// Collapse whitespace, drop Markdown-active characters and cap length — safe to
-/// drop inside a `[label](url)`.
+/// Collapse whitespace, drop Markdown-active characters and cap length on a
+/// word boundary — safe to drop inside a `[label](url)`.
 fn md_link_label(text: &str, max: usize) -> String {
     let clean: String = text
-        .split_whitespace()
-        .collect::<Vec<_>>()
-        .join(" ")
         .chars()
         .filter(|c| !matches!(c, '[' | ']' | '(' | ')' | '*' | '_' | '`' | '<' | '>' | '|'))
-        .collect();
-    if clean.chars().count() > max {
-        format!(
-            "{}…",
-            clean.chars().take(max).collect::<String>().trim_end()
-        )
-    } else {
-        clean
-    }
+        .collect::<String>()
+        .split_whitespace()
+        .collect::<Vec<_>>()
+        .join(" ");
+    truncate_chars(&clean, max)
 }
 
-/// A short, link-safe label for a related post: its first line of text, or its
-/// `#id` when it's media-only. A trailing "Source" line (a forwarded post's
-/// backlink) is dropped — it's noise as a label.
-fn related_label(post: &Post) -> String {
+/// A label for a related post: its plain text with whitespace collapsed and
+/// capped at `max` characters on a word boundary, or its `#id` when it's
+/// media-only. A trailing "Source" line (a forwarded post's backlink) is
+/// dropped — it's noise as a label.
+fn related_label(post: &Post, max: usize) -> String {
     let text = post_text_plain(post);
     let mut lines: Vec<&str> = text.lines().collect();
     while lines
@@ -228,7 +226,12 @@ fn related_label(post: &Post) -> String {
     {
         lines.pop();
     }
-    let l = md_link_label(&lines.join(" "), 64);
+    let joined = lines
+        .join(" ")
+        .split_whitespace()
+        .collect::<Vec<_>>()
+        .join(" ");
+    let l = truncate_chars(&joined, max);
     if l.is_empty() {
         format!("#{}", post.primary_id)
     } else {
@@ -1234,8 +1237,10 @@ static TAG_SC: Lazy<Regex> =
 static HTML_TAG: Lazy<Regex> = Lazy::new(|| Regex::new(r"<[^>]+>").unwrap());
 static BR_TAG: Lazy<Regex> = Lazy::new(|| Regex::new(r"(?i)<br\s*/?>").unwrap());
 static SHORTCODE: Lazy<Regex> = Lazy::new(|| Regex::new(r"\{\{[^}]*\}\}").unwrap());
-static IMG_MD: Lazy<Regex> = Lazy::new(|| Regex::new(r"!\[[^\]]*\]\([^)]*\)").unwrap());
-static MD_LINK_LABEL: Lazy<Regex> = Lazy::new(|| Regex::new(r"\[([^\]]*)\]\([^)]*\)").unwrap());
+static IMG_MD: Lazy<Regex> =
+    Lazy::new(|| Regex::new(r"!\[[^\]]*\]\((?:\([^()]*\)|[^()])*\)").unwrap());
+static MD_LINK_LABEL: Lazy<Regex> =
+    Lazy::new(|| Regex::new(r"\[([^\]]*)\]\((?:\([^()]*\)|[^()])*\)").unwrap());
 
 /// Strip a Markdown body to plain text: keep hashtag words + link text, drop
 /// shortcodes, images, URLs and markup. Line breaks are left intact; the caller
@@ -1514,13 +1519,16 @@ fn strip_platform_links(body: &str, link: &Regex) -> String {
 }
 
 fn truncate_chars(s: &str, max: usize) -> String {
-    if s.chars().count() <= max {
+    let mut chars = s.chars();
+    let mut t: String = chars.by_ref().take(max).collect();
+    let Some(next) = chars.next() else {
         return s.to_string();
-    }
-    let mut t: String = s.chars().take(max).collect();
-    if let Some(pos) = t.rfind(' ') {
-        if pos > max / 2 {
-            t.truncate(pos);
+    };
+    if !next.is_whitespace() {
+        if let Some(pos) = t.rfind(' ') {
+            if t[..pos].chars().count() > max / 2 {
+                t.truncate(pos);
+            }
         }
     }
     format!("{}…", t.trim_end())
@@ -2647,7 +2655,7 @@ mod tests {
             mk(4, &[]),
         ];
         posts[1].date = chrono::DateTime::parse_from_rfc3339("2026-12-31T12:00:00+00:00").unwrap();
-        let rel = compute_related(&posts, 5);
+        let rel = compute_related(&posts, 5, 200);
         // a's neighbours: b (2 shared) before c (1 shared); d excluded (0).
         assert_eq!(rel[0].len(), 2);
         assert_eq!(rel[0][0].0, slug_for(&posts[1]));
@@ -2711,7 +2719,39 @@ mod tests {
     fn related_label_drops_trailing_source() {
         let mut p = post_with_body("Cool clip\n\n[Source](https://t.me/x/1)");
         p.primary_id = 9;
-        assert_eq!(related_label(&p), "Cool clip");
+        assert_eq!(related_label(&p, 200), "Cool clip");
+    }
+
+    #[test]
+    fn related_label_respects_cap_keeps_parens_and_breaks_on_word_boundary() {
+        let mut p = post_with_body(
+            "> Georgian man (Zaal Sikharulidze) with falcon wearing Chokha on Tbilisoba festival\n\n\
+             {{ tag(t=\"sakartvelo\") }}\n{{ tag(t=\"fashion\") }}\n{{ tag(t=\"chokha\") }}\n\n\
+             [Source](https://commons.wikimedia.org/wiki/File:Georgian_(604).jpg)",
+        );
+        p.primary_id = 618;
+        assert_eq!(
+            related_label(&p, 200),
+            "Georgian man (Zaal Sikharulidze) with falcon wearing Chokha on Tbilisoba festival #sakartvelo #fashion #chokha"
+        );
+        // Tight cap breaks on a word boundary instead of cutting "Tbilisoba" mid-word.
+        assert_eq!(
+            related_label(&p, 68),
+            "Georgian man (Zaal Sikharulidze) with falcon wearing Chokha on…"
+        );
+        // Word ending right at the cap stays intact when followed by whitespace.
+        assert_eq!(
+            truncate_chars(
+                "Percent of people who think their culture is superior to others #map",
+                63
+            ),
+            "Percent of people who think their culture is superior to others…"
+        );
+        // Multibyte UTF-8 compares char counts rather than byte offsets.
+        assert_eq!(
+            truncate_chars("Привет длинноесловобезпробелов", 20),
+            "Привет длинноесловоб…"
+        );
     }
 
     #[test]

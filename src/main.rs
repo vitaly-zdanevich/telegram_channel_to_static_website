@@ -387,7 +387,7 @@ struct GenerateArgs {
     #[arg(long)]
     posts_per_page: Option<usize>,
 
-    /// Max post-title length in characters before truncation (default 200).
+    /// Max post-title and related-label length in characters before truncation (default 200).
     /// When a title is truncated its full first sentence is kept in the body.
     #[arg(long)]
     title_max_len: Option<usize>,
@@ -984,7 +984,7 @@ async fn run(mut s: Settings, init_site: bool) -> Result<()> {
 
     // Related posts (opt-in): rank each post's neighbours by shared-tag overlap.
     if s.related {
-        let related = render::compute_related(&posts, 5);
+        let related = render::compute_related(&posts, 5, s.title_max_len);
         for (p, r) in posts.iter_mut().zip(related) {
             p.related = r;
         }

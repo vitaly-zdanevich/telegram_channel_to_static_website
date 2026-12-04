@@ -142,7 +142,7 @@ pub struct FileConfig {
     pub pages: Option<String>,
     /// Number of full posts per page on the home feed (default 20).
     pub posts_per_page: Option<usize>,
-    /// Max post-title length in characters before it's truncated (default 200).
+    /// Max post-title and related-label length in characters before truncation (default 200).
     pub title_max_len: Option<usize>,
     /// Background colors (any CSS color). Defaults: dark `#000000`, light `#ffffff`.
     pub background_dark: Option<String>,

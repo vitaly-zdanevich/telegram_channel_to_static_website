@@ -1106,7 +1106,7 @@ fn zola_build_produces_expected_html() {
             p.tags.push("video".to_string());
         }
     }
-    let related = render::compute_related(&posts, 5);
+    let related = render::compute_related(&posts, 5, s.title_max_len);
     for (post, related_posts) in posts.iter_mut().zip(related) {
         post.related = related_posts;
     }
