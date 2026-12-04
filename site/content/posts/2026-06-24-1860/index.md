@@ -20,7 +20,7 @@ prev_body = "#armiesofexigo\n#tool\nСофт\nТам к софту есть ин
 views = 19
 forwarded_from = "Батумчик 🌴 | Новости Батуми | Западная Грузия"
 forwarded_from_url = "https://t.me/batumchik/74709"
-forwarded_from_title = "Новостной канал о Батуми и западной Грузии на русском. Если тебе есть, что рассказать то пиши @tamari90 https://batumchik.ge · 21 311 subscribers"
+forwarded_from_title = "Новостной канал о Батуми и западной Грузии на русском. Если тебе есть, что рассказать то пиши @tamari90 https://batumchik.ge · 21 310 subscribers"
 ids = [1860]
 +++
 

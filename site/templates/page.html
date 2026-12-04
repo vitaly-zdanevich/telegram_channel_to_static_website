@@ -28,7 +28,7 @@
 	{% endif %}
   </article>
   {# Discussion snapshots render on post pages and full-post views, never in feeds or title-only listings. #}
-  {% if page.extra.discussions_html %}{{ page.extra.discussions_html | safe }}{% endif %}
+  {% if page.extra.discussions_html %}{{ page.extra.discussions_html | replace(from='src="/comment-media/', to='src="' ~ get_url(path='/comment-media', trailing_slash=false) ~ '/') | replace(from='href="/comment-media/', to='href="' ~ get_url(path='/comment-media', trailing_slash=false) ~ '/') | safe }}{% endif %}
   {% if page.extra.related %}
   <nav class="related">
     <strong>{{ config.extra.i18n.related }}:</strong>

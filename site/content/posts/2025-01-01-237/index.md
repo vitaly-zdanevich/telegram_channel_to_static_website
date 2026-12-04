@@ -21,7 +21,7 @@ prev_body = "Its real"
 views = 50
 forwarded_from = "Малоизвестное интересное"
 forwarded_from_url = "https://t.me/theworldisnoteasy/2010"
-forwarded_from_title = "Авторский взгляд через призму новейших исследований на наше понимание реальности, человеческой сущности и того, как ИИ меняет их. Зарегистрирован в РКН. Зеркало канала - https://dzen.ru/the_world_is_not_easy Рекламы и ВП в канале нет. Пиши… · 74 778 subscribers"
+forwarded_from_title = "Авторский взгляд через призму новейших исследований на наше понимание реальности, человеческой сущности и того, как ИИ меняет их. Зарегистрирован в РКН. Зеркало канала - https://dzen.ru/the_world_is_not_easy Рекламы и ВП в канале нет. Пиши… · 74 770 subscribers"
 ids = [237, 238]
 
 [[extra.related]]

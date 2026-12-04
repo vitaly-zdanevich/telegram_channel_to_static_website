@@ -52,6 +52,6 @@ date = "2024-04-27"
 {{ tag(t="mascon") }}  
 {{ tag(t="design") }}  
 
-[https://github.com/TecharoHQ/anubis](<https://github.com/TecharoHQ/anubis> "Weighs the soul of incoming HTTP requests to stop AI crawlers · 24579 stars · Languages: Go 83%, TypeScript 5%, Shell 4% · 983 commits · 846 forks · 425 open issues/PRs · MIT · last push 2026-12-02")
+[https://github.com/TecharoHQ/anubis](<https://github.com/TecharoHQ/anubis> "Weighs the soul of incoming HTTP requests to stop AI crawlers · 24605 stars · Languages: Go 83%, TypeScript 5%, Shell 4% · 983 commits · 847 forks · 428 open issues/PRs · MIT · last push 2026-12-02")
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-805-5350719435192339794-y-841x838-73080.jpg") }}

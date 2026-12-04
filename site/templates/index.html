@@ -14,7 +14,7 @@
       {% if config.extra.tags_footer and page.taxonomies.tags %}
         <p class="tags">{% for t in page.taxonomies.tags %}<a href="{{ get_taxonomy_url(kind='tags', name=t) }}">#{{ t }}</a> {% endfor %}</p>
       {% endif %}
-      {% if page.extra.discussions_html %}{{ page.extra.discussions_html | safe }}{% endif %}
+      {% if page.extra.discussions_html %}{{ page.extra.discussions_html | replace(from='src="/comment-media/', to='src="' ~ get_url(path='/comment-media', trailing_slash=false) ~ '/') | replace(from='href="/comment-media/', to='href="' ~ get_url(path='/comment-media', trailing_slash=false) ~ '/') | safe }}{% endif %}
     </article>
   {% endfor %}
   <nav class="pager">

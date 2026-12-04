@@ -20,7 +20,7 @@ prev_body = "Пройти тест, узнай кто ты\n#psy\n#old\n#test\nS
 views = 42
 forwarded_from = "Батумчик 🌴 | Новости Батуми | Западная Грузия"
 forwarded_from_url = "https://t.me/batumchik/59247"
-forwarded_from_title = "Новостной канал о Батуми и западной Грузии на русском. Если тебе есть, что рассказать то пиши @tamari90 https://batumchik.ge · 21 311 subscribers"
+forwarded_from_title = "Новостной канал о Батуми и западной Грузии на русском. Если тебе есть, что рассказать то пиши @tamari90 https://batumchik.ge · 21 310 subscribers"
 ids = [468]
 +++
 

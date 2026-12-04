@@ -20,7 +20,7 @@ prev_body = "#webdesign\n#pink\n#hellokitty\n#oldweb"
 views = 11
 forwarded_from = "Daniilak — Канал"
 forwarded_from_url = "https://t.me/daniilak/1903"
-forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 9 157 subscribers"
+forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 9 087 subscribers"
 ids = [1394]
 
 [[extra.related]]

@@ -20,7 +20,7 @@ prev_body = ""
 views = 34
 forwarded_from = "Игромания"
 forwarded_from_url = "https://t.me/igromania/80802"
-forwarded_from_title = "Официальный канал «Игромании» 🎮 Новости игровой индустрии, обзоры, рецензии, аналитика, трейлеры и всё самое интересное из мира видеоигр и гейминга. Сайт: igromania.ru Купить журналы: https://clck.ru/3Vaipx Наш чат: https://t.me/+W16us31sM… · 59 003 subscribers"
+forwarded_from_title = "Официальный канал «Игромании» 🎮 Новости игровой индустрии, обзоры, рецензии, аналитика, трейлеры и всё самое интересное из мира видеоигр и гейминга. Сайт: igromania.ru Купить журналы: https://clck.ru/3Vaipx Наш чат: https://t.me/+W16us31sM… · 59 012 subscribers"
 ids = [724, 725]
 
 [[extra.related]]

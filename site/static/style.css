@@ -198,6 +198,10 @@ article.post:only-of-type .post-meta::before {
 .comment-body blockquote { margin: .5rem 0; padding-left: .75rem; border-left: 2px solid var(--border); }
 .comment-body details { display: inline-block; }
 .comment-body summary { cursor: pointer; }
+.comment-media { margin-top: .4rem; display: flex; flex-direction: column; gap: .4rem; }
+.comment-media img, .comment-media video { max-width: 100%; height: auto; }
+.comment-media .comment-sticker { max-width: 192px; max-height: 192px; width: auto; }
+.comment-media-title { margin: 0; font-size: .85em; font-style: italic; color: var(--muted); }
 .pager { display: flex; justify-content: space-between; margin: 2rem 0; }
 .post-nav { display: flex; justify-content: space-between; gap: 1rem; margin: 1.5rem 0 0; padding-top: 1rem; margin-top: auto; }
 .tg-link { margin-top: 1rem; }
