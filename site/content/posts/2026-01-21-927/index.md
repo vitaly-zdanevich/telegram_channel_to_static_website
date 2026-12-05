@@ -24,7 +24,7 @@ ids = [927]
 
 [[extra.related]]
 path = "@/posts/2026-01-21-924/index.md"
-label = "#belarus #monument #christianity #virginmary #nature #village #y…"
+label = "#belarus #monument #christianity #virginmary #nature #village #year2005 #globustut"
 date = "2026-01-21"
 
 [[extra.related]]
@@ -39,7 +39,7 @@ date = "2026-03-01"
 
 [[extra.related]]
 path = "@/posts/2026-02-28-1258/index.md"
-label = "#cross #monument #belarus #globustut #year2005 Source,%D1%81%D0%…"
+label = "#cross #monument #belarus #globustut #year2005"
 date = "2026-02-28"
 
 [[extra.related]]

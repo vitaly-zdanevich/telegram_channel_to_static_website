@@ -23,7 +23,7 @@ ids = [720]
 
 [[extra.related]]
 path = "@/posts/2025-11-04-735/index.md"
-label = "If WebArchive have it - it still not in Google - you cannot sear…"
+label = "If WebArchive have it - it still not in Google - you cannot search the website. But you can try to download the website and host it for free on Gitlab/Github. #archivation #website"
 date = "2025-11-04"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2025-05-13"
 
 [[extra.related]]
 path = "@/posts/2025-10-21-712/index.md"
-label = "#webdesign, 2696 game reviews on Working from 2001 4.26k subscri…"
+label = "#webdesign, 2696 game reviews on Working from 2001 4.26k subscribers on YouTube #games"
 date = "2025-10-21"
 +++
 

@@ -17,7 +17,7 @@ next_title = ""
 next_body = "#design\n#artlebedev\nSource"
 prev_id = 756
 prev_title = ""
-prev_body = "#painting\n#bible\n#gustavedore\nThe Bible panorama, or The Holy Scriptures in picture and story\nSource(14598336348).jpg)"
+prev_body = "#painting\n#bible\n#gustavedore\nThe Bible panorama, or The Holy Scriptures in picture and story\nSource"
 views = 27
 ids = [757]
 

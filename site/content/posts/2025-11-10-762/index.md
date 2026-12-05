@@ -38,7 +38,7 @@ date = "2025-11-10"
 
 [[extra.related]]
 path = "@/posts/2025-11-10-763/index.md"
-label = "#painting #gustavedore Géraint et Enide sortant de la forêt Pier…"
+label = "#painting #gustavedore Géraint et Enide sortant de la forêt Pierre noire, lavis brun, rehauts de blanc - 42,2 x 32,2 cm"
 date = "2025-11-10"
 
 [[extra.related]]

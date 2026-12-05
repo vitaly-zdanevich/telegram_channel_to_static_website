@@ -23,7 +23,7 @@ ids = [2270]
 
 [[extra.related]]
 path = "@/posts/2026-10-15-2230/index.md"
-label = "I spent a lot of time uploading from moneymuseum.by you can open…"
+label = "I spent a lot of time uploading from moneymuseum.by (you can open this website only from Belarus - also a good case about #preservation, right?) to #commons, and yesterday I tried #llm GPT-6-Astra -…"
 date = "2026-10-15"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2025-06-19"
 
 [[extra.related]]
 path = "@/posts/2026-03-02-1306/index.md"
-label = "Magic that I can say #codex to download all scan - and I get it,…"
+label = "Magic that I can say #codex to download all scan - and I get it, for #commons"
 date = "2026-03-02"
 +++
 

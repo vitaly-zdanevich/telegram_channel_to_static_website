@@ -22,22 +22,22 @@ ids = [1823]
 
 [[extra.related]]
 path = "@/posts/2026-03-02-1308/index.md"
-label = "Wow in #kitty we can switch to a prev active tab: map ctrl+alt+p…"
+label = "Wow in #kitty we can switch to a prev active tab: map ctrl+alt+p gototab -1 # Go to prev active tab"
 date = "2026-03-02"
 
 [[extra.related]]
 path = "@/posts/2026-02-24-1136/index.md"
-label = "In #kitty terminal you can use independent clipboard: map ctrl+s…"
+label = "In #kitty terminal you can use independent clipboard: map ctrl+space copytobuffer a1 map ctrl+shift+space pastefrombuffer a1 # Kitty clipboard - independent from the system one"
 date = "2026-02-24"
 
 [[extra.related]]
 path = "@/posts/2025-10-21-713/index.md"
-label = "In #kitty terminal you can always highlight something, for examp…"
+label = "In #kitty terminal you can always highlight something, for example \"error\" in any case: map f2 togglemarker itext 1 error mark1foreground black mark1background red Reload the config with Ctrl-Shift-F5…"
 date = "2025-10-21"
 
 [[extra.related]]
 path = "@/posts/2026-10-13-2227/index.md"
-label = "#toy #craft #love Source Elly Vishnevsky www.vishnya.etsy.com ww…"
+label = "#toy #craft #love Source Elly Vishnevsky www.vishnya.etsy.com www.vishnya.com"
 date = "2026-10-13"
 
 [[extra.related]]

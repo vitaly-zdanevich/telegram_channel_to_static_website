@@ -33,7 +33,7 @@ date = "2025-04-11"
 
 [[extra.related]]
 path = "@/posts/2026-04-12-1636/index.md"
-label = "#linux #france #news France to ditch Windows for Linux to reduce…"
+label = "#linux #france #news France to ditch Windows for Linux to reduce reliance on US tech France is trying to move on from Microsoft Windows. The country said it plans to move some of its government…"
 date = "2026-04-12"
 
 [[extra.related]]

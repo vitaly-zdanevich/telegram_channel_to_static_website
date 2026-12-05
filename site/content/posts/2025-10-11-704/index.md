@@ -27,12 +27,12 @@ date = "2025-09-30"
 
 [[extra.related]]
 path = "@/posts/2025-11-04-735/index.md"
-label = "If WebArchive have it - it still not in Google - you cannot sear…"
+label = "If WebArchive have it - it still not in Google - you cannot search the website. But you can try to download the website and host it for free on Gitlab/Github. #archivation #website"
 date = "2025-11-04"
 
 [[extra.related]]
 path = "@/posts/2026-11-21-2281/index.md"
-label = "#future #dystopia #year2036 Хитин-протеиновая биомасса By angelf…"
+label = "#future #dystopia #year2036 Хитин-протеиновая биомасса By angelfrombobruisk, source"
 date = "2026-11-21"
 
 [[extra.related]]

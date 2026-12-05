@@ -22,7 +22,7 @@ ids = [2092]
 
 [[extra.related]]
 path = "@/posts/2025-08-26-635/index.md"
-label = "#gamedev #homm3 I’ve told this tale numerous times as an industr…"
+label = "#gamedev #homm3 I’ve told this tale numerous times as an industry ‘war story’. I don’t know if I would consider it ‘funny’. At the very least, most might consider it ‘amusing’. We were crunching on…"
 date = "2025-08-26"
 
 [[extra.related]]

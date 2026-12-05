@@ -22,27 +22,27 @@ ids = [2067]
 
 [[extra.related]]
 path = "@/posts/2026-05-16-1762/index.md"
-label = "#лекция про мой #telegram #бот для #evernote #stillyoungbar #bat…"
+label = "#лекция про мой #telegram #бот для #evernote #stillyoungbar #batumi Репозиторий проекта: Создано через #llm Codex gpt-5.5 xhigh, часов за 10. Сначала на Питоне - а потом попросил переписать на Расте -…"
 date = "2026-05-16"
 
 [[extra.related]]
 path = "@/posts/2026-08-09-2139/index.md"
-label = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, Яндек…"
+label = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, ЯндексМузыки, аудиокниг, радио Лёгкий аудио плеер с подписками из разных источников, плейлистами, фингерпринтингом на MusicBrainz, локальными…"
 date = "2026-08-09"
 
 [[extra.related]]
 path = "@/posts/2025-08-05-614/index.md"
-label = "#telegram bot that sends to email, its mean to #evernote too! @s…"
+label = "#telegram bot that sends to email, its mean to #evernote too! @selfmailbot Article from author"
 date = "2025-08-05"
 
 [[extra.related]]
 path = "@/posts/2026-07-01-1881/index.md"
-label = "Моя #лекция про мой #telegrambot для #rutracker - не только ищет…"
+label = "Моя #лекция про мой #telegrambot для #rutracker - не только ищет но и скачивает, на #oraclecloud #torrent #friendsbar Обзор, и про техническую реализацию. Source Evernote"
 date = "2026-07-01"
 
 [[extra.related]]
 path = "@/posts/2026-06-30-1873/index.md"
-label = "#batumi #aksiarodak #year2024 #my #лекция #wikimediacommons #pre…"
+label = "#batumi #aksiarodak #year2024 #my #лекция #wikimediacommons #preservation Запіс ад снежня 2024. План лекцыі і ўсе спасылкі"
 date = "2026-06-30"
 +++
 
@@ -60,9 +60,9 @@ date = "2026-06-30"
 
 [reeknote evernote cli](<https://github.com/vitaly-zdanevich/reeknote> "Command-line Evernote client · 1 star · Languages: Rust 92%, Shell 5%, Python 2% · 93 commits · 3 open issues/PRs · GPL-3.0 · last push 2026-11-04")  
 
-[Мой синхронизатор Телеграм канала в сайт](<https://github.com/vitaly-zdanevich/telegram_channel_to_static_website> "Sync a public Telegram channel into a self-contained Zola static website — no bot, token, or API; or full with MTProto, also with single HT… · 11 stars · Languages: Rust 98%, JavaScript 2% · 159 commits · 3 forks · 2 open issues/PRs · MIT · last push 2026-12-03")  
+[Мой синхронизатор Телеграм канала в сайт](<https://github.com/vitaly-zdanevich/telegram_channel_to_static_website> "Sync a public Telegram channel into a self-contained Zola static website — no bot, token, or API; or full with MTProto, also with single HT… · 11 stars · Languages: Rust 98%, JavaScript 2% · 161 commits · 3 forks · 2 open issues/PRs · MIT · last push 2026-12-04")  
 
-To Evernote: [Pinterest](<https://github.com/vitaly-zdanevich/pinterest-saves-to-evernote> "GitHub Action that automatically saves your Pinterest pins to Evernote, unofficial · 0 stars · Languages: Rust 100% · 54 commits · last push 2026-10-09"), [Wikipedia](<https://github.com/vitaly-zdanevich/wikipedia_diffs_to_evernote> "Daily GitHub Action that syncs a Wikipedia user's edits to Evernote — one note per edit (clickable editor, date, size change, diff link, an… · 0 stars · Languages: Python 100% · 47 commits · MIT · last push 2026-12-03"), [YandexMusic](<https://github.com/vitaly-zdanevich/yandex-music-likes-to-evernote> "Rust CLI to export newly liked Yandex Music tracks to Evernote notes · 0 stars · Languages: Rust 100% · 44 commits · GPL-3.0 · last push 2026-09-27")  
+To Evernote: [Pinterest](<https://github.com/vitaly-zdanevich/pinterest-saves-to-evernote> "GitHub Action that automatically saves your Pinterest pins to Evernote, unofficial · 0 stars · Languages: Rust 100% · 56 commits · last push 2026-12-05"), [Wikipedia](<https://github.com/vitaly-zdanevich/wikipedia_diffs_to_evernote> "Daily GitHub Action that syncs a Wikipedia user's edits to Evernote — one note per edit (clickable editor, date, size change, diff link, an… · 0 stars · Languages: Python 100% · 48 commits · MIT · last push 2026-12-04"), [YandexMusic](<https://github.com/vitaly-zdanevich/yandex-music-likes-to-evernote> "Rust CLI to export newly liked Yandex Music tracks to Evernote notes · 0 stars · Languages: Rust 100% · 44 commits · GPL-3.0 · last push 2026-09-27")  
 
 [qt6 Evernote app](<https://github.com/vitaly-zdanevich/nixnote2> "Nixnote - Evernote desktop client for Linux · 0 stars · Languages: C++ 98%, CMake 1%, QMake 0% · 2792 commits · GPL-3.0 · last push 2026-07-16")  
 

@@ -23,12 +23,12 @@ ids = [2050, 2051, 2052, 2053, 2054, 2055, 2056, 2057, 2058, 2059]
 
 [[extra.related]]
 path = "@/posts/2026-03-25-1503/index.md"
-label = "#wikipedia #wikimediacommons Пишите авторам контентов - иногда о…"
+label = "#wikipedia #wikimediacommons Пишите авторам контентов - иногда они соглашаются сделать его Creative Commons"
 date = "2026-03-25"
 
 [[extra.related]]
 path = "@/posts/2026-01-11-871/index.md"
-label = "Wow on #wikimediacommons we can write #sql, for example to get r…"
+label = "Wow on #wikimediacommons we can write #sql, for example to get red categories with files, for a specific user"
 date = "2026-01-11"
 
 [[extra.related]]

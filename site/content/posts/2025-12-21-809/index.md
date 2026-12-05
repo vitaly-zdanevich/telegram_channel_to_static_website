@@ -38,7 +38,7 @@ date = "2024-04-27"
 
 [[extra.related]]
 path = "@/posts/2026-03-05-1334/index.md"
-label = "#bash I love #cli, scripts, and sometimes I want my script to ac…"
+label = "#bash I love #cli, scripts, and sometimes I want my script to accept an argument that is the same as the folder name. How to pass that current folder name to the script? upload.py file.pdf --category…"
 date = "2026-03-05"
 
 [[extra.related]]

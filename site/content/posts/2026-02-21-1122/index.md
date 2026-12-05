@@ -33,13 +33,18 @@ date = "2026-02-22"
 
 [[extra.related]]
 path = "@/posts/2025-08-29-644/index.md"
-label = "#stat #wikipedia #ai Wikipedia's traffic has fallen by 23% in th…"
+label = "#stat #wikipedia #ai Wikipedia's traffic has fallen by 23% in three years"
 date = "2025-08-29"
 
 [[extra.related]]
 path = "@/posts/2025-06-13-569/index.md"
 label = "#stat #oscar #books #dantealigieri"
 date = "2025-06-13"
+
+[[extra.related]]
+path = "@/posts/2026-12-04-2307/index.md"
+label = "#stat #yandexmusic #nightwish #tatu #complexnumbers But mostly: #podzorova"
+date = "2026-12-04"
 +++
 
 {{ tag(t="mmo") }} {{ tag(t="myst") }} {{ tag(t="stat") }}  

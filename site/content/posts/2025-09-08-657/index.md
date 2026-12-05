@@ -24,12 +24,12 @@ ids = [657]
 
 [[extra.related]]
 path = "@/posts/2026-10-09-2201/index.md"
-label = "#golang What will be printed? package main import  \"fmt\"  func m…"
+label = "#golang What will be printed? package main import ( \"fmt\" ) func main() { foo := 1 defer fmt.Println(foo) Up(&foo) defer fmt.Println(foo) } func Up(bar int) { bar = bar + 1 } Answer: 2 1 And now -…"
 date = "2026-10-09"
 
 [[extra.related]]
 path = "@/posts/2026-10-09-2199/index.md"
-label = "#golang #race package main import \"fmt\" func main { var done boo…"
+label = "#golang #race package main import \"fmt\" func main() { var done bool var msg string go func() { msg = \"hello\" done = true }() for !done { } fmt.Println(msg) } Can you imagine - sometimes will be…"
 date = "2026-10-09"
 
 [[extra.related]]

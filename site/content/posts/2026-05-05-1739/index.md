@@ -28,12 +28,12 @@ date = "2025-04-29"
 
 [[extra.related]]
 path = "@/posts/2026-06-24-1853/index.md"
-label = "#llm wow of today 1 Fixed broken audio recording - when the iPho…"
+label = "#llm wow of today 1) Fixed broken audio recording - when the iPhone turned off 2) I put this audio to the #shotcut video editor - and said - sync cuts and keyframe dots"
 date = "2026-06-24"
 
 [[extra.related]]
 path = "@/posts/2026-10-13-2227/index.md"
-label = "#toy #craft #love Source Elly Vishnevsky www.vishnya.etsy.com ww…"
+label = "#toy #craft #love Source Elly Vishnevsky www.vishnya.etsy.com www.vishnya.com"
 date = "2026-10-13"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2026-09-16"
 
 [[extra.related]]
 path = "@/posts/2026-06-27-1868/index.md"
-label = "#love #toy #breakup Eсли тяжело засыпать одному - можно обнимать…"
+label = "#love #toy #breakup Eсли тяжело засыпать одному - можно обнимать кота-батота, представляя что это близкий человек - так засыпать спокойнее."
 date = "2026-06-27"
 +++
 

@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2024-08-29T22:09:14+00:00
-description = "Moss: Book 2: one of the best VR game. I played on Meta Quest 2. And here - one of the most dramatic episode of the game industry. Usual gameplay is interrupted by painful death of the main…"
+description = "Moss: Book 2: one of the best VR game. I played on Meta Quest 2. And here - one of the most dramatic episode of the game industry. Usual gameplay is interrupted by painful death of the main character.…"
 
 [taxonomies]
 days = ["2024-08-29"]

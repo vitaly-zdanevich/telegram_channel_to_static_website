@@ -32,12 +32,12 @@ date = "2026-02-05"
 
 [[extra.related]]
 path = "@/posts/2024-04-27-38/index.md"
-label = "I love - developed in 2004 - but nobody sell it anymore in 2024.…"
+label = "I love - developed in 2004 - but nobody sell it anymore in 2024. I wrote to developers - looks like nobody cares. This is how we are loosing books, music, games. Now this game will not start on many…"
 date = "2024-04-27"
 
 [[extra.related]]
 path = "@/posts/2026-04-12-1636/index.md"
-label = "#linux #france #news France to ditch Windows for Linux to reduce…"
+label = "#linux #france #news France to ditch Windows for Linux to reduce reliance on US tech France is trying to move on from Microsoft Windows. The country said it plans to move some of its government…"
 date = "2026-04-12"
 
 [[extra.related]]

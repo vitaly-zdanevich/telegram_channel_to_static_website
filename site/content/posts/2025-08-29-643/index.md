@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2025-08-29T07:21:00+00:00
-description = "How heroesofmightandmagic3 developed - from diaries of Gregory Fulton: Everyone in the game industry knows the term \"crunch time.\" Those not in the industry may ask, \"What is crunch time?\" Long…"
+description = "How heroesofmightandmagic3 developed - from diaries of Gregory Fulton: Everyone in the game industry knows the term \"crunch time.\" Those not in the industry may ask, \"What is crunch time?\" Long hours:…"
 
 [taxonomies]
 days = ["2025-08-29"]

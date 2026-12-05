@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2025-07-25T04:52:03+00:00
-description = "music musicvideo temakresta travel elephants tinder year2023 Золото рейна Source\")"
+description = "music musicvideo temakresta travel elephants tinder year2023 Золото рейна Source"
 
 [taxonomies]
 days = ["2025-07-25"]
@@ -16,13 +16,13 @@ next_title = ""
 next_body = "#retro\n#cd\n#vhs\nSource"
 prev_id = 610
 prev_title = ""
-prev_body = "Can you imagine #userstyle with so much configs tweaks for last.fm. · 3 stars · Languages: CSS 100% · 39 commits · 1 fork · last push 2026-10-11\")\n#lastfm"
+prev_body = "Can you imagine #userstyle with so much configs\n#lastfm"
 views = 120
 ids = [611]
 
 [[extra.related]]
 path = "@/posts/2025-10-08-703/index.md"
-label = "Звуковик имеет тягу к изучению языков, потому что имеет ощущение…"
+label = "Звуковик имеет тягу к изучению языков, потому что имеет ощущение, что возможно на другом языке сможет выразить свои нехватки - Юрий Бурлан Photo my, from Safranbolu"
 date = "2025-10-08"
 
 [[extra.related]]
@@ -32,7 +32,7 @@ date = "2025-06-02"
 
 [[extra.related]]
 path = "@/posts/2025-05-11-518/index.md"
-label = "The life was quiet all around A cute little island Nice and non-…"
+label = "The life was quiet all around A cute little island Nice and non-violent But everything turned upside down When a new guy came to town We got along, he showed me ways To craft and test things That cut…"
 date = "2025-05-11"
 
 [[extra.related]]

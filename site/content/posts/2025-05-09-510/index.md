@@ -43,7 +43,7 @@ date = "2026-02-05"
 
 [[extra.related]]
 path = "@/posts/2026-01-20-907/index.md"
-label = "wow I can edit #wikipedia in #vim, thanks to to #git pull/push a…"
+label = "wow I can edit #wikipedia in #vim, thanks to to #git pull/push and for autocompletion"
 date = "2026-01-20"
 +++
 

@@ -24,6 +24,11 @@ ids = [2165]
 path = "@/posts/2026-10-28-2254/index.md"
 label = "#contactee #podzorova Пообщались с инопланетянами."
 date = "2026-10-28"
+
+[[extra.related]]
+path = "@/posts/2026-12-04-2307/index.md"
+label = "#stat #yandexmusic #nightwish #tatu #complexnumbers But mostly: #podzorova"
+date = "2026-12-04"
 +++
 
 {{ tag(t="contactee") }}  

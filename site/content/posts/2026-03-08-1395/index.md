@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-03-08T15:42:57+00:00
-description = "Да, нейросети упрощают разработку. Нет, профессия программиста останется. Для тех, кто боится за профессию: хайп Объектно Ориентированного Программирования, Сентябрь 1991. Кстати, на фоне ассемблера…"
+description = "Да, нейросети упрощают разработку. Нет, профессия программиста останется. Для тех, кто боится за профессию: хайп Объектно Ориентированного Программирования, Сентябрь 1991. Кстати, на фоне ассемблера и…"
 
 [taxonomies]
 days = ["2026-03-08"]
@@ -20,7 +20,7 @@ prev_body = "Кто-то сделал полноценный 3D-симулято
 views = 11
 forwarded_from = "запуск завтра"
 forwarded_from_url = "https://t.me/ctodaily/2017"
-forwarded_from_title = "Будни технического директора @samatg (ex-CTO Meduza, Bookmate, Pure) заказать услуги @samatg · чатик @ctodailychat · архив https://ctodaily.org · подкаст https://zapuskzavtra.com · 36 911 subscribers"
+forwarded_from_title = "Будни технического директора @samatg (ex-CTO Meduza, Bookmate, Pure) заказать услуги @samatg · чатик @ctodailychat · архив https://ctodaily.org · подкаст https://zapuskzavtra.com · 37 808 subscribers"
 ids = [1395]
 +++
 

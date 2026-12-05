@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-01-01T06:44:22+00:00
-description = "botanic botanicillustration SourceBHL287631.jpg)"
+description = "botanic botanicillustration Source"
 
 [taxonomies]
 days = ["2026-01-01"]

@@ -21,7 +21,7 @@ prev_body = "Its real"
 views = 50
 forwarded_from = "Малоизвестное интересное"
 forwarded_from_url = "https://t.me/theworldisnoteasy/2010"
-forwarded_from_title = "Авторский взгляд через призму новейших исследований на наше понимание реальности, человеческой сущности и того, как ИИ меняет их. Зарегистрирован в РКН. Зеркало канала - https://dzen.ru/the_world_is_not_easy Рекламы и ВП в канале нет. Пиши… · 74 770 subscribers"
+forwarded_from_title = "Авторский взгляд через призму новейших исследований на наше понимание реальности, человеческой сущности и того, как ИИ меняет их. Зарегистрирован в РКН. Зеркало канала - https://dzen.ru/the_world_is_not_easy Рекламы и ВП в канале нет. Пиши… · 74 772 subscribers"
 ids = [237, 238]
 
 [[extra.related]]
@@ -46,7 +46,7 @@ date = "2025-01-10"
 
 [[extra.related]]
 path = "@/posts/2024-08-25-128/index.md"
-label = "suno.com is great - the best service for songs generation. Suppo…"
+label = "suno.com is great - the best service for songs generation. Supports russian too. Original song and #ai generated"
 date = "2024-08-25"
 +++
 

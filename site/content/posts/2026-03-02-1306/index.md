@@ -23,12 +23,12 @@ ids = [1306]
 
 [[extra.related]]
 path = "@/posts/2026-12-01-2306/index.md"
-label = "Tried #openai #dot - their virtual machine on the cloud: unrelia…"
+label = "Tried #openai #dot - their virtual machine on the cloud: unreliable, because it stops after around 20 minutes of work, so I will continue batch #commons uploading from the local #codex"
 date = "2026-12-01"
 
 [[extra.related]]
 path = "@/posts/2026-10-12-2212/index.md"
-label = "Status update about my \"media center\" Youta TUI audio player for…"
+label = "Status update about my \"media center\" Youta (TUI audio player for Youtube and other sources). It was a productive few months about this project that I love. With #llm - the development is so fast. Its…"
 date = "2026-10-12"
 
 [[extra.related]]

@@ -23,27 +23,27 @@ ids = [1850, 1851]
 
 [[extra.related]]
 path = "@/posts/2026-08-09-2139/index.md"
-label = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, Яндек…"
+label = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, ЯндексМузыки, аудиокниг, радио Лёгкий аудио плеер с подписками из разных источников, плейлистами, фингерпринтингом на MusicBrainz, локальными…"
 date = "2026-08-09"
 
 [[extra.related]]
 path = "@/posts/2026-05-05-1740/index.md"
-label = "#armiesofexigo: моя #лекция об игре, в Батуми #stillyoungbar Так…"
+label = "#armiesofexigo: моя #лекция об игре, в Батуми #stillyoungbar Также скачать эту заброшенную игру можно тут Все ссылки на это #видео"
 date = "2026-05-05"
 
 [[extra.related]]
 path = "@/posts/2026-07-01-1881/index.md"
-label = "Моя #лекция про мой #telegrambot для #rutracker - не только ищет…"
+label = "Моя #лекция про мой #telegrambot для #rutracker - не только ищет но и скачивает, на #oraclecloud #torrent #friendsbar Обзор, и про техническую реализацию. Source Evernote"
 date = "2026-07-01"
 
 [[extra.related]]
 path = "@/posts/2026-06-30-1873/index.md"
-label = "#batumi #aksiarodak #year2024 #my #лекция #wikimediacommons #pre…"
+label = "#batumi #aksiarodak #year2024 #my #лекция #wikimediacommons #preservation Запіс ад снежня 2024. План лекцыі і ўсе спасылкі"
 date = "2026-06-30"
 
 [[extra.related]]
 path = "@/posts/2026-05-16-1762/index.md"
-label = "#лекция про мой #telegram #бот для #evernote #stillyoungbar #bat…"
+label = "#лекция про мой #telegram #бот для #evernote #stillyoungbar #batumi Репозиторий проекта: Создано через #llm Codex gpt-5.5 xhigh, часов за 10. Сначала на Питоне - а потом попросил переписать на Расте -…"
 date = "2026-05-16"
 +++
 

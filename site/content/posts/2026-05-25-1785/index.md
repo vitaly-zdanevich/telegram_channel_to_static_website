@@ -22,17 +22,17 @@ ids = [1785]
 
 [[extra.related]]
 path = "@/posts/2026-05-16-1762/index.md"
-label = "#лекция про мой #telegram #бот для #evernote #stillyoungbar #bat…"
+label = "#лекция про мой #telegram #бот для #evernote #stillyoungbar #batumi Репозиторий проекта: Создано через #llm Codex gpt-5.5 xhigh, часов за 10. Сначала на Питоне - а потом попросил переписать на Расте -…"
 date = "2026-05-16"
 
 [[extra.related]]
 path = "@/posts/2026-10-12-2212/index.md"
-label = "Status update about my \"media center\" Youta TUI audio player for…"
+label = "Status update about my \"media center\" Youta (TUI audio player for Youtube and other sources). It was a productive few months about this project that I love. With #llm - the development is so fast. Its…"
 date = "2026-10-12"
 
 [[extra.related]]
 path = "@/posts/2026-05-18-1780/index.md"
-label = "What a time - multiple #llm doing multiple projects, in parallel…"
+label = "What a time - multiple #llm doing multiple projects, in parallel..."
 date = "2026-05-18"
 
 [[extra.related]]

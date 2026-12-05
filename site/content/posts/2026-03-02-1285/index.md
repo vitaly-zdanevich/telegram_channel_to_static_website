@@ -33,7 +33,7 @@ date = "2026-03-01"
 
 [[extra.related]]
 path = "@/posts/2026-03-07-1349/index.md"
-label = "#house #abandone #belarus #globustut #year2005 Source,%D1%81%D0%…"
+label = "#house #abandone #belarus #globustut #year2005"
 date = "2026-03-07"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2026-07-04"
 
 [[extra.related]]
 path = "@/posts/2026-02-28-1259/index.md"
-label = "#woodencart #village #rural #belarus #globustut #year2005 Source…"
+label = "#woodencart #village #rural #belarus #globustut #year2005"
 date = "2026-02-28"
 +++
 

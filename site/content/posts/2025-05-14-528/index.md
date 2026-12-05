@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2025-05-14T01:47:37+00:00
-description = "mount archive (zip, rar and others) as read-only fuse, love it fuse-archive f.rar /mnt/ · 265 stars · Languages: C++ 51%, Python 39%, Roff 7% · 495 commits · 31 forks · Apache-2.0 · archived · last…"
+description = "mount archive (zip, rar and others) as read-only fuse, love it fuse-archive f.rar /mnt/"
 
 [taxonomies]
 days = ["2025-05-14"]

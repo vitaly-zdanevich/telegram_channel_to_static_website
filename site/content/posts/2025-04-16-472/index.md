@@ -22,7 +22,7 @@ ids = [472]
 
 [[extra.related]]
 path = "@/posts/2024-07-01-83/index.md"
-label = "Local off-the-grid social network with chat, on #blockchain so y…"
+label = "Local (off-the-grid) social network with chat, on #blockchain (so you cannot edit your messages), looks like abandoned You can use this without internet."
 date = "2024-07-01"
 +++
 

@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-10-12T09:06:44+00:00
-description = "Status update about my \"media center\" Youta (TUI audio player for Youtube and other sources). TUI audio player for YouTube (also Music) through yt-dlp, Bandcamp, Apple Podcasts and RSS, with local… ·…"
+description = "Status update about my \"media center\" Youta (TUI audio player for Youtube and other sources). [ \"Low-resource (it mean no fan noise) TUI audio player for YouTube (also Music) through yt-dlp, Bandcamp,…"
 
 [taxonomies]
 days = ["2026-10-12"]
@@ -23,22 +23,22 @@ ids = [2212]
 
 [[extra.related]]
 path = "@/posts/2026-08-09-2139/index.md"
-label = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, Яндек…"
+label = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, ЯндексМузыки, аудиокниг, радио Лёгкий аудио плеер с подписками из разных источников, плейлистами, фингерпринтингом на MusicBrainz, локальными…"
 date = "2026-08-09"
 
 [[extra.related]]
 path = "@/posts/2026-05-21-1784/index.md"
-label = "My new project built with #llm #codex #gpt-5.5 xhigh: #bot for #…"
+label = "My new project built with #llm #codex #gpt-5.5 xhigh: #bot for #telegram - to search and listen to #youtube"
 date = "2026-05-21"
 
 [[extra.related]]
 path = "@/posts/2026-04-30-1729/index.md"
-label = "Asked #codex gpt-5.5 xhigh to rewrite #geeknote #cli of #evernot…"
+label = "Asked #codex gpt-5.5 xhigh to rewrite #geeknote (#cli of #evernote) to #rust, a few iterations - and I got #reeknote - faster geeknote."
 date = "2026-04-30"
 
 [[extra.related]]
 path = "@/posts/2026-05-06-1745/index.md"
-label = "My another hobby project, made with #llm / #codex: converter of…"
+label = "My another hobby project, made with #llm / #codex: converter of #wikipedia dumps into #man / #roff format, on #rust (because I love performance): for a #terminal, #offline reading. #love it, still…"
 date = "2026-05-06"
 
 [[extra.related]]

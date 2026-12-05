@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2025-01-29T05:53:49+00:00
-description = "One of my hobbies - creating so called userstyles - custom CSS for me. I remember beautiful words about personalized medicine, movies and everything, but common web design is... many websites still…"
+description = "One of my hobbies - creating so called userstyles - custom CSS for me. I remember beautiful words about personalized medicine, movies and everything, but common web design is... many websites still do…"
 
 [taxonomies]
 days = ["2025-01-29"]

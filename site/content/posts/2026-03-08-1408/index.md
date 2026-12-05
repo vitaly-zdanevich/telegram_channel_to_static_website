@@ -20,7 +20,7 @@ prev_body = "Норвежский стартап 1X начал принимат�
 views = 15
 forwarded_from = "Daniilak — Канал"
 forwarded_from_url = "https://t.me/daniilak/1530"
-forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 9 087 subscribers"
+forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 9 003 subscribers"
 ids = [1408]
 +++
 

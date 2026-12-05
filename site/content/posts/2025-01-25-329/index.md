@@ -23,17 +23,17 @@ ids = [329]
 
 [[extra.related]]
 path = "@/posts/2025-08-26-635/index.md"
-label = "#gamedev #homm3 I’ve told this tale numerous times as an industr…"
+label = "#gamedev #homm3 I’ve told this tale numerous times as an industry ‘war story’. I don’t know if I would consider it ‘funny’. At the very least, most might consider it ‘amusing’. We were crunching on…"
 date = "2025-08-26"
 
 [[extra.related]]
 path = "@/posts/2025-10-26-726/index.md"
-label = "#logo #homm3 #newworldcomputing From the YouTube commend: Quite…"
+label = "#logo #homm3 #newworldcomputing From the YouTube commend: Quite possibly the most stylish and badass game company intros"
 date = "2025-10-26"
 
 [[extra.related]]
 path = "@/posts/2025-08-30-648/index.md"
-label = "Horn of the Abyss: кампания Под Весёлым Роджером 1: Пираты и пал…"
+label = "Horn of the Abyss: кампания Под Весёлым Роджером 1: Пираты и пальмы #game #homm3 #hornoftheabyss"
 date = "2025-08-30"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2025-05-13"
 
 [[extra.related]]
 path = "@/posts/2025-11-04-734/index.md"
-label = "#my #video #game #strategy #homm3 #hota #onebadday Heroes of Mig…"
+label = "#my #video #game #strategy #homm3 #hota #onebadday Heroes of Might and Magic 3: map \"One Bad Day\": hard, 2 people VS AI, defeat No comments. Horn of the Abyss 1.7.1 Playing through Conty on Gentoo…"
 date = "2025-11-04"
 +++
 

@@ -29,12 +29,12 @@ date = "2026-03-29"
 
 [[extra.related]]
 path = "@/posts/2026-03-16-1475/index.md"
-label = "#abandone #belarus #globustut #year2005 Source,%D1%81%D0%BD%D1%8…"
+label = "#abandone #belarus #globustut #year2005"
 date = "2026-03-16"
 
 [[extra.related]]
 path = "@/posts/2026-03-08-1387/index.md"
-label = "#columns #belarus #globustut #year2005 Source,%D1%81%D0%BD%D1%8F…"
+label = "#columns #belarus #globustut #year2005"
 date = "2026-03-08"
 
 [[extra.related]]

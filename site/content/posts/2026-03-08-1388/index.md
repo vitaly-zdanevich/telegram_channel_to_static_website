@@ -18,7 +18,7 @@ next_title = ""
 next_body = "#building\n#orange\n#новогрудок\n#belarus\n#globustut\n#year2005\nSource"
 prev_id = 1387
 prev_title = ""
-prev_body = "#columns\n#belarus\n#globustut\n#year2005\nSource,%D1%81%D0%BD%D1%8F%D1%82%D0%BE29%D0%BC%D0%B0%D1%8F2005.jpg)"
+prev_body = "#columns\n#belarus\n#globustut\n#year2005\nSource"
 views = 11
 ids = [1388]
 
@@ -29,7 +29,7 @@ date = "2026-03-15"
 
 [[extra.related]]
 path = "@/posts/2026-03-08-1372/index.md"
-label = "#architecture #orange #columns #belarus #globustut #year2005 Sou…"
+label = "#architecture #orange #columns #belarus #globustut #year2005"
 date = "2026-03-08"
 
 [[extra.related]]

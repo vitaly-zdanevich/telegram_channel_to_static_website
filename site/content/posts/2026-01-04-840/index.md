@@ -22,7 +22,7 @@ ids = [840]
 
 [[extra.related]]
 path = "@/posts/2024-11-25-199/index.md"
-label = "The stand-alone expansion Homeworld: Cataclysm was not announced…"
+label = "The stand-alone expansion Homeworld: Cataclysm was not announced for a remake, despite the outspoken interest of Gearbox, as they were unable to find the original source code #preservation #game #lost"
 date = "2024-11-25"
 
 [[extra.related]]
@@ -37,12 +37,12 @@ date = "2026-02-15"
 
 [[extra.related]]
 path = "@/posts/2025-11-21-787/index.md"
-label = "#preservation #game #groundcontrol #wwiii From the game Ground C…"
+label = "#preservation #game #groundcontrol #wwiii From the game Ground Control released in 2000 Today we know only that The Order of the New Dawn was founded by a small coalition of men and women of Faith,…"
 date = "2025-11-21"
 
 [[extra.related]]
 path = "@/posts/2025-08-16-629/index.md"
-label = "On January 29, 2015, about 15 years after the original release o…"
+label = "On January 29, 2015, about 15 years after the original release of Heroes of Might & Magic III, Ubisoft released a new high-definition version of the game compatible with PCs as well as Android and iOS…"
 date = "2025-08-16"
 +++
 

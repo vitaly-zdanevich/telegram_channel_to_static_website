@@ -14,10 +14,10 @@ tg_url = "https://t.me/vitaly_zdanevich_chan/621"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-621-5240341610359813629.jpg"
 next_id = 622
 next_title = ""
-next_body = "#scene\nAREA 5150: demo for the original IBM PC (4.77MHz 8088), CGA video (RGBI monitor), PC speaker, 570K+ free RAM.\nThis is the party version, released by CRTC+Hornet on 6 Aug. at Evoke 2022, voted 1st in the Alternative Demo compo.\nVideo capture from the real hardware by Jim Leonard (Trixter). For best fidelity, watch @ 60fps at the highest resolution supported by your display.\nVileR: code ■ graphics\nreenigne: code ■ hardware ■ tools\nUtterChaos: code\nTrixter: loader ■ decomp ■ wrangler\nShiru1bit: music\ncTrix: music\nphoenix: additional support\nSource / IBM PC+CGA Demo, Hardware Capture\")"
+next_body = "#scene\nAREA 5150: demo for the original IBM PC (4.77MHz 8088), CGA video (RGBI monitor), PC speaker, 570K+ free RAM.\nThis is the party version, released by CRTC+Hornet on 6 Aug. at Evoke 2022, voted 1st in the Alternative Demo compo.\nVideo capture from the real hardware by Jim Leonard (Trixter). For best fidelity, watch @ 60fps at the highest resolution supported by your display.\nVileR: code ■ graphics\nreenigne: code ■ hardware ■ tools\nUtterChaos: code\nTrixter: loader ■ decomp ■ wrangler\nShiru1bit: music\ncTrix: music\nphoenix: additional support\nSource"
 prev_id = 620
 prev_title = ""
-prev_body = "#money\n#ussr\n#design\nSource.png)"
+prev_body = "#money\n#ussr\n#design\nSource"
 views = 37
 ids = [621]
 

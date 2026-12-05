@@ -22,7 +22,7 @@ ids = [601]
 
 [[extra.related]]
 path = "@/posts/2025-11-10-762/index.md"
-label = "#painting #angel #ship #gustavedore Engraving by Gustave Doré, r…"
+label = "#painting #angel #ship #gustavedore Engraving by Gustave Doré, representing the departure of Aigues-Mortes of Louis IX for the crusade"
 date = "2025-11-10"
 +++
 

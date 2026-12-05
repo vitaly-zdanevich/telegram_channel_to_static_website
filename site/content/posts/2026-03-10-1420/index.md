@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-03-10T16:33:17+00:00
-description = "church inside table lacecurtain doubledoor bucket belarus globustut year2005 Source,%D1%81%D0%BD%D1%8F%D1%82%D0%BE29%D0%BC%D0%B0%D1%8F2005.jpg)"
+description = "church inside table lacecurtain doubledoor bucket belarus globustut year2005 Source"
 
 [taxonomies]
 days = ["2026-03-10"]
@@ -43,7 +43,7 @@ date = "2026-03-12"
 
 [[extra.related]]
 path = "@/posts/2026-03-07-1342/index.md"
-label = "#church #abandone #belarus #globustut #year2005 Source,%D0%BA%D0…"
+label = "#church #abandone #belarus #globustut #year2005"
 date = "2026-03-07"
 +++
 

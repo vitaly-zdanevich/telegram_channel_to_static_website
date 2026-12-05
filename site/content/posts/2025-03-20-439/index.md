@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2025-03-20T01:19:01+00:00
-description = "korea ai aivideo starwars demonflyingfox Source\")"
+description = "korea ai aivideo starwars demonflyingfox Source"
 
 [taxonomies]
 days = ["2025-03-20"]
@@ -16,7 +16,7 @@ next_title = ""
 next_body = "#music\n#car\nОна: включай любую музыку, я всё слушаю\nMick Gordon - BFG division from #doom3\nSource"
 prev_id = 438
 prev_title = ""
-prev_body = "#dieantwoord\nSource\")"
+prev_body = "#dieantwoord\nSource"
 views = 73
 ids = [439]
 

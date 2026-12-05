@@ -22,7 +22,7 @@ ids = [791]
 
 [[extra.related]]
 path = "@/posts/2025-11-24-792/index.md"
-label = "#game #strategy #rtt #groundcontrol The #bishop defector death -…"
+label = "#game #strategy #rtt #groundcontrol The #bishop defector death - dramatic moment, from minute 9"
 date = "2025-11-24"
 
 [[extra.related]]
@@ -32,17 +32,17 @@ date = "2025-11-23"
 
 [[extra.related]]
 path = "@/posts/2025-11-21-787/index.md"
-label = "#preservation #game #groundcontrol #wwiii From the game Ground C…"
+label = "#preservation #game #groundcontrol #wwiii From the game Ground Control released in 2000 Today we know only that The Order of the New Dawn was founded by a small coalition of men and women of Faith,…"
 date = "2025-11-21"
 
 [[extra.related]]
 path = "@/posts/2025-06-01-545/index.md"
-label = "Vector TD: map BEGINNER: SWITCH BACK. Tower defense, playing PSP…"
+label = "Vector TD: map BEGINNER: SWITCH BACK. Tower defense, playing PSP on Linux, through Lutris - PPSSPP Defeat on level 44 Conty 1.28 Lutris 0.5.19 PPSSPP 1.14.4 #game #strategy #psp #towerdefense #music"
 date = "2025-06-01"
 
 [[extra.related]]
 path = "@/posts/2025-11-20-786/index.md"
-label = "Armies of Exigo: campaign: Fallen: 6: Teonia. Hard, victory Play…"
+label = "Armies of Exigo: campaign: Fallen: 6: Teonia. Hard, victory Playing on Linux through Lutris, Conty. Game version 1.4 #game #strategy #rts #year2004 #armiesofexigo #fallen #teonia"
 date = "2025-11-20"
 +++
 

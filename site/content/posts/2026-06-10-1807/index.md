@@ -24,7 +24,7 @@ ids = [1807, 1808, 1809, 1810, 1811, 1812, 1813, 1814, 1815, 1816]
 
 [[extra.related]]
 path = "@/posts/2026-10-13-2227/index.md"
-label = "#toy #craft #love Source Elly Vishnevsky www.vishnya.etsy.com ww…"
+label = "#toy #craft #love Source Elly Vishnevsky www.vishnya.etsy.com www.vishnya.com"
 date = "2026-10-13"
 
 [[extra.related]]
@@ -34,7 +34,7 @@ date = "2026-09-16"
 
 [[extra.related]]
 path = "@/posts/2026-06-27-1868/index.md"
-label = "#love #toy #breakup Eсли тяжело засыпать одному - можно обнимать…"
+label = "#love #toy #breakup Eсли тяжело засыпать одному - можно обнимать кота-батота, представляя что это близкий человек - так засыпать спокойнее."
 date = "2026-06-27"
 
 [[extra.related]]
@@ -44,7 +44,7 @@ date = "2026-02-25"
 
 [[extra.related]]
 path = "@/posts/2026-02-21-1120/index.md"
-label = "#ai #codex #love Codex, using it almost every day, recently solv…"
+label = "#ai #codex #love Codex, using it almost every day, recently solved a few long lasting technical problems thanks to him."
 date = "2026-02-21"
 +++
 

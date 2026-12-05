@@ -27,7 +27,7 @@ date = "2026-08-09"
 
 [[extra.related]]
 path = "@/posts/2026-07-29-2098/index.md"
-label = "#war The #radio broadcasts of Hanoi Hannah during the #vietnamwa…"
+label = "#war The #radio broadcasts of Hanoi Hannah during the #vietnamwar . By istorymae"
 date = "2026-07-29"
 
 [[extra.related]]
@@ -42,7 +42,7 @@ date = "2025-01-11"
 
 [[extra.related]]
 path = "@/posts/2025-02-21-372/index.md"
-label = "Most Shocking Second a Day Video Still The Most Shocking Second…"
+label = "Most Shocking Second a Day Video Still The Most Shocking Second A Day #ad #uk #war #girl"
 date = "2025-02-21"
 +++
 

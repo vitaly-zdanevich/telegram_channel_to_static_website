@@ -42,7 +42,7 @@ date = "2025-12-30"
 
 [[extra.related]]
 path = "@/posts/2025-08-29-644/index.md"
-label = "#stat #wikipedia #ai Wikipedia's traffic has fallen by 23% in th…"
+label = "#stat #wikipedia #ai Wikipedia's traffic has fallen by 23% in three years"
 date = "2025-08-29"
 +++
 

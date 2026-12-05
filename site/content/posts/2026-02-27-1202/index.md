@@ -32,17 +32,17 @@ date = "2026-05-25"
 
 [[extra.related]]
 path = "@/posts/2026-01-26-948/index.md"
-label = "#css Wow I did a good ::selection for my #evernote style a::sele…"
+label = "#css Wow I did a good ::selection for my #evernote style a::selection { color: lightblue; text-decoration: underline solid blue 5px; }"
 date = "2026-01-26"
 
 [[extra.related]]
 path = "@/posts/2025-08-05-614/index.md"
-label = "#telegram bot that sends to email, its mean to #evernote too! @s…"
+label = "#telegram bot that sends to email, its mean to #evernote too! @selfmailbot Article from author"
 date = "2025-08-05"
 
 [[extra.related]]
 path = "@/posts/2026-08-09-2121/index.md"
-label = "My new #project: #userscript for #instagram for likes page - to…"
+label = "My new #project: #userscript for #instagram for likes page - to be able to play here, and download. This is interesting that many web services from rich companies - are still in a poor quality,…"
 date = "2026-08-09"
 +++
 

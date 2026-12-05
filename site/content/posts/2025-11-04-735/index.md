@@ -23,7 +23,7 @@ ids = [735]
 
 [[extra.related]]
 path = "@/posts/2025-10-25-720/index.md"
-label = "Downloaded by #wget a dying website indiegamewebsite.com The com…"
+label = "Downloaded by #wget a dying website indiegamewebsite.com The command: wget --mirror --convert-links --adjust-extension --page-requisites --no-parent --no-host-directories Telegram limit is 4GB, to…"
 date = "2025-10-25"
 
 [[extra.related]]
@@ -38,7 +38,7 @@ date = "2025-10-19"
 
 [[extra.related]]
 path = "@/posts/2025-08-16-627/index.md"
-label = "Она окончила Ленинградский университет по специальности искусств…"
+label = "Она окончила Ленинградский университет по специальности искусствовед за несколько лет до войны и вскоре стала куратором Павловского дворца-музея. Когда же немцы оказались рядом и стало ясно, что не…"
 date = "2025-08-16"
 
 [[extra.related]]

@@ -33,7 +33,7 @@ date = "2026-05-12"
 
 [[extra.related]]
 path = "@/posts/2024-06-30-82/index.md"
-label = "I contribute to #wikipedia and other projects on #mediawiki engi…"
+label = "I contribute to #wikipedia and other projects on #mediawiki engine and other wikis like #mdn. When I talk with somebody about his technical problem - sometimes I say something like \"...and when you…"
 date = "2024-06-30"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2026-04-01"
 
 [[extra.related]]
 path = "@/posts/2026-10-15-2236/index.md"
-label = "#linux #screenshot #imitation #windows2000 #internetexplorer #ph…"
+label = "#linux #screenshot #imitation #windows2000 #internetexplorer #photoshot #photocraft #linuxorgru"
 date = "2026-10-15"
 +++
 

@@ -23,7 +23,7 @@ ids = [707]
 
 [[extra.related]]
 path = "@/posts/2025-10-25-720/index.md"
-label = "Downloaded by #wget a dying website indiegamewebsite.com The com…"
+label = "Downloaded by #wget a dying website indiegamewebsite.com The command: wget --mirror --convert-links --adjust-extension --page-requisites --no-parent --no-host-directories Telegram limit is 4GB, to…"
 date = "2025-10-25"
 
 [[extra.related]]
@@ -38,19 +38,19 @@ date = "2025-05-13"
 
 [[extra.related]]
 path = "@/posts/2025-11-04-735/index.md"
-label = "If WebArchive have it - it still not in Google - you cannot sear…"
+label = "If WebArchive have it - it still not in Google - you cannot search the website. But you can try to download the website and host it for free on Gitlab/Github. #archivation #website"
 date = "2025-11-04"
 
 [[extra.related]]
 path = "@/posts/2025-10-21-712/index.md"
-label = "#webdesign, 2696 game reviews on Working from 2001 4.26k subscri…"
+label = "#webdesign, 2696 game reviews on Working from 2001 4.26k subscribers on YouTube #games"
 date = "2025-10-21"
 +++
 
 {{ tag(t="archivation") }}  
 {{ tag(t="games") }}  
 
-Trying to {{ tag(t="zim") }} it [https://github.com/openzim/zimit](<https://github.com/openzim/zimit> "Make a ZIM file from any Web site and surf offline! · 876 stars · Languages: Python 91%, Dockerfile 9% · 559 commits · 53 forks · 82 open issues/PRs · GPL-3.0 · last push 2026-12-01")  
+Trying to {{ tag(t="zim") }} it [https://github.com/openzim/zimit](<https://github.com/openzim/zimit> "Make a ZIM file from any Web site and surf offline! · 877 stars · Languages: Python 95%, Dockerfile 5% · 570 commits · 54 forks · 83 open issues/PRs · GPL-3.0 · last push 2026-12-04")  
 
 [https://gamechronicles.com](https://gamechronicles.com/)
 

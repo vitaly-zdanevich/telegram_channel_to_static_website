@@ -23,7 +23,7 @@ ids = [931, 932]
 
 [[extra.related]]
 path = "@/posts/2025-05-14-529/index.md"
-label = "I avoid mentioning that I run gentoo But when I have to, I try t…"
+label = "I avoid mentioning that I run gentoo But when I have to, I try to explain that customizing things down to the source code couldn't be any closer to the true™ spirit of linux if you tried, and it's a…"
 date = "2025-05-14"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2026-02-22"
 
 [[extra.related]]
 path = "@/posts/2026-05-28-1800/index.md"
-label = "#remapped unused button on my laptop to #git #push, #i3 command:…"
+label = "#remapped unused button on my laptop to #git #push, #i3 command: bindsym XF86Launch1 exec --no-startup-id xdotool type \"git push\" && xdotool key Return How get to know the button code: on #gentoo you…"
 date = "2026-05-28"
 +++
 

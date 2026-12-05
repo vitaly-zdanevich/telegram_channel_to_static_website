@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2025-06-26T21:32:52+00:00
-description = "...for the previous post Source\")"
+description = "...for the previous post Source"
 
 [taxonomies]
 days = ["2025-06-26"]

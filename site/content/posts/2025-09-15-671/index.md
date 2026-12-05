@@ -32,12 +32,12 @@ date = "2024-06-11"
 
 [[extra.related]]
 path = "@/posts/2023-08-12-29/index.md"
-label = "#film #nightwatch Night Watch: episode with witch, in the beginn…"
+label = "#film #nightwatch Night Watch: episode with witch, in the beginning"
 date = "2023-08-12"
 
 [[extra.related]]
 path = "@/posts/2023-07-11-21/index.md"
-label = "#film #nightwatch Love these episodes from Night Watch Ночной До…"
+label = "#film #nightwatch Love these episodes from Night Watch (Ночной Дозор)"
 date = "2023-07-11"
 
 [[extra.related]]

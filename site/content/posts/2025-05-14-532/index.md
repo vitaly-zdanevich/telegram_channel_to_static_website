@@ -38,7 +38,7 @@ date = "2025-05-13"
 
 [[extra.related]]
 path = "@/posts/2025-02-21-374/index.md"
-label = "Банк Империал - Конрад III #ad is old, around 2000 year? This ba…"
+label = "Банк Империал - Конрад III #ad is old, around 2000 year? This bank is not exists anymore."
 date = "2025-02-21"
 
 [[extra.related]]

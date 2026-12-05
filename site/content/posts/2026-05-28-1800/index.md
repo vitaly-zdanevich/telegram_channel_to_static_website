@@ -22,7 +22,7 @@ ids = [1800]
 
 [[extra.related]]
 path = "@/posts/2026-01-22-931/index.md"
-label = "I am on #gentoo because it compiles for my CPU -march=native and…"
+label = "I am on #gentoo because it compiles for my CPU (-march=native and other flags - not generic x64, but I did not measure the performance numbers), and another point - USE flags and the ability to apply…"
 date = "2026-01-22"
 
 [[extra.related]]
@@ -42,7 +42,7 @@ date = "2025-06-27"
 
 [[extra.related]]
 path = "@/posts/2025-05-14-529/index.md"
-label = "I avoid mentioning that I run gentoo But when I have to, I try t…"
+label = "I avoid mentioning that I run gentoo But when I have to, I try to explain that customizing things down to the source code couldn't be any closer to the true™ spirit of linux if you tried, and it's a…"
 date = "2025-05-14"
 +++
 

@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-02-28T09:04:04+00:00
-description = "cementery belarus globustut year2005 Source,%D1%81%D0%BD%D1%8F%D1%82%D0%BE7%D0%BC%D0%B0%D1%8F2005.jpg)"
+description = "cementery belarus globustut year2005 Source"
 
 [taxonomies]
 days = ["2026-02-28"]
@@ -14,10 +14,10 @@ tg_url = "https://t.me/vitaly_zdanevich_chan/1255"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1255-5264957012829738509.jpg"
 next_id = 1258
 next_title = ""
-next_body = "#cross\n#monument\n#belarus\n#globustut\n#year2005\nSource,%D1%81%D0%BD%D1%8F%D1%82%D0%BE7%D0%BC%D0%B0%D1%8F2005.jpg)"
+next_body = "#cross\n#monument\n#belarus\n#globustut\n#year2005\nSource"
 prev_id = 1248
 prev_title = ""
-prev_body = "#cementery\n#belarus\n#globustut\n#year2005\nSource,%D1%81%D0%BD%D1%8F%D1%82%D0%BE7%D0%BC%D0%B0%D1%8F2005.jpg)"
+prev_body = "#cementery\n#belarus\n#globustut\n#year2005\nSource"
 views = 7
 ids = [1255, 1256, 1257]
 
@@ -28,12 +28,12 @@ date = "2026-03-08"
 
 [[extra.related]]
 path = "@/posts/2026-02-28-1248/index.md"
-label = "#cementery #belarus #globustut #year2005 Source,%D1%81%D0%BD%D1%…"
+label = "#cementery #belarus #globustut #year2005"
 date = "2026-02-28"
 
 [[extra.related]]
 path = "@/posts/2026-03-07-1350/index.md"
-label = "#cementery #abandone #belarus #globustut #year2005 Source,%D1%81…"
+label = "#cementery #abandone #belarus #globustut #year2005"
 date = "2026-03-07"
 
 [[extra.related]]

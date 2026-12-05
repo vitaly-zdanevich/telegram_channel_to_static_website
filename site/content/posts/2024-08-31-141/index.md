@@ -38,7 +38,7 @@ date = "2025-09-01"
 
 [[extra.related]]
 path = "@/posts/2025-08-09-619/index.md"
-label = "Returned to uploading of artifacts from moneymuseum.by, through…"
+label = "Returned to uploading of artifacts from moneymuseum.by, through my new web extension, and again - sometime I see the beauty #money #moneymuseum"
 date = "2025-08-09"
 
 [[extra.related]]

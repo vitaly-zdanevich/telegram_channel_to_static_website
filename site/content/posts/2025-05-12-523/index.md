@@ -33,12 +33,12 @@ date = "2024-12-11"
 
 [[extra.related]]
 path = "@/posts/2026-02-04-1081/index.md"
-label = "#preservation #belarus geo block I uploaded a lot from to Common…"
+label = "#preservation #belarus geo block I uploaded a lot from to Commons, and will continue."
 date = "2026-02-04"
 
 [[extra.related]]
 path = "@/posts/2026-02-03-1080/index.md"
-label = "#ussr #history Сегодня их существует пять плюс три молитвенных д…"
+label = "#ussr #history Сегодня их существует пять плюс три молитвенных дома. А ведь еще в 1939 году, до прихода коммунистов, мечетей по стране было больше сорока"
 date = "2026-02-03"
 
 [[extra.related]]

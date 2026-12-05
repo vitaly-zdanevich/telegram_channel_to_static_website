@@ -23,12 +23,12 @@ ids = [1695, 1696, 1697, 1698, 1699, 1700, 1701, 1702]
 
 [[extra.related]]
 path = "@/posts/2026-06-30-1873/index.md"
-label = "#batumi #aksiarodak #year2024 #my #лекция #wikimediacommons #pre…"
+label = "#batumi #aksiarodak #year2024 #my #лекция #wikimediacommons #preservation Запіс ад снежня 2024. План лекцыі і ўсе спасылкі"
 date = "2026-06-30"
 
 [[extra.related]]
 path = "@/posts/2026-08-09-2139/index.md"
-label = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, Яндек…"
+label = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, ЯндексМузыки, аудиокниг, радио Лёгкий аудио плеер с подписками из разных источников, плейлистами, фингерпринтингом на MusicBrainz, локальными…"
 date = "2026-08-09"
 
 [[extra.related]]
@@ -38,7 +38,7 @@ date = "2026-06-21"
 
 [[extra.related]]
 path = "@/posts/2025-03-14-410/index.md"
-label = "Girl with a Pearl Earring #art Artwork by Olga Pavolga Shot by T…"
+label = "Girl with a Pearl Earring #art Artwork by Olga Pavolga Shot by Thatch John Yuyi “Will We Be Safer” by Glen Wexler Painting by Nigel Van Wieck Photography by Sebastian Sellner"
 date = "2025-03-14"
 
 [[extra.related]]

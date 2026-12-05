@@ -33,12 +33,12 @@ date = "2025-11-17"
 
 [[extra.related]]
 path = "@/posts/2025-03-11-403/index.md"
-label = "I have custom CSS for a dozen of web services. Custom CSS for #f…"
+label = "I have custom CSS for a dozen of web services. Custom CSS for #firefox UI. Custom system UI (#i3). Love it. Black, minimal."
 date = "2025-03-11"
 
 [[extra.related]]
 path = "@/posts/2026-04-15-1640/index.md"
-label = "#firefox #webextension: after #tab close - switch to the previou…"
+label = "#firefox #webextension: after #tab close - switch to the previously active tab"
 date = "2026-04-15"
 
 [[extra.related]]

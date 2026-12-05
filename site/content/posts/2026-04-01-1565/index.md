@@ -38,7 +38,7 @@ date = "2026-06-16"
 
 [[extra.related]]
 path = "@/posts/2026-05-13-1759/index.md"
-label = "Fix my #style for #mdn, #screenshot before and after Sad that UI…"
+label = "Fix my #style for #mdn, #screenshot before and after Sad that UI customization is rare."
 date = "2026-05-13"
 
 [[extra.related]]

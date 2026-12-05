@@ -24647,6 +24647,48 @@
         "height": 719,
         "bytes": 108465
       }
+    },
+    {
+      "message_id": 2307,
+      "media_id": 5231160331789346132,
+      "declared_bytes": 87097,
+      "tag": "images-2000",
+      "asset": "telegram-image-2307-5231160331789346132-y-720x1280-87097.jpg",
+      "bytes": 87097,
+      "photo_variant": {
+        "kind": "y",
+        "width": 720,
+        "height": 1280,
+        "bytes": 87097
+      }
+    },
+    {
+      "message_id": 2308,
+      "media_id": 5231346862219011140,
+      "declared_bytes": 92186,
+      "tag": "images-2000",
+      "asset": "telegram-image-2308-5231346862219011140-y-720x1280-92186.jpg",
+      "bytes": 92186,
+      "photo_variant": {
+        "kind": "y",
+        "width": 720,
+        "height": 1280,
+        "bytes": 92186
+      }
+    },
+    {
+      "message_id": 2309,
+      "media_id": 5231346862219011141,
+      "declared_bytes": 83052,
+      "tag": "images-2000",
+      "asset": "telegram-image-2309-5231346862219011141-y-720x1280-83052.jpg",
+      "bytes": 83052,
+      "photo_variant": {
+        "kind": "y",
+        "width": 720,
+        "height": 1280,
+        "bytes": 83052
+      }
     }
   ]
 }

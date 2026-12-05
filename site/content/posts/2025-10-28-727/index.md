@@ -17,7 +17,7 @@ next_title = ""
 next_body = "#design\n#purple\n#gamepad\n#gamecube\nSource"
 prev_id = 726
 prev_title = ""
-prev_body = "#logo\n#homm3\n#newworldcomputing\nFrom the YouTube commend:\nQuite possibly the most stylish and badass game company intros\n\"New World Computing (2002)\")\nSource\") \"New World Computing (2002)\")"
+prev_body = "#logo\n#homm3\n#newworldcomputing\nFrom the YouTube commend:\nQuite possibly the most stylish and badass game company intros\n[ \"New World Computing (2002)\")\n[Source]( \"New World Computing (2002)\")"
 views = 26
 ids = [727]
 

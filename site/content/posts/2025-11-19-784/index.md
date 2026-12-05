@@ -28,12 +28,12 @@ date = "2026-10-20"
 
 [[extra.related]]
 path = "@/posts/2025-08-30-647/index.md"
-label = "#film #music #russia #korolishut s1e5, scene about a new girl Ol…"
+label = "#film #music #russia #korolishut s1e5, scene about a new girl Olga"
 date = "2025-08-30"
 
 [[extra.related]]
 path = "@/posts/2025-08-30-646/index.md"
-label = "#film #music #russia #korolishut s1e5, start of the episode - li…"
+label = "#film #music #russia #korolishut s1e5, start of the episode - live show"
 date = "2025-08-30"
 
 [[extra.related]]

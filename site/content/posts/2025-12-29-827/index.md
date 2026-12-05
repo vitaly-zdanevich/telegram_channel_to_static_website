@@ -23,7 +23,7 @@ ids = [827]
 
 [[extra.related]]
 path = "@/posts/2026-11-04-2259/index.md"
-label = "#ram #altman #ussr #parody Крестьянин! Отдавай свою оперативную…"
+label = "#ram #altman #ussr #parody Крестьянин! Отдавай свою оперативную память красноармейцам, она нужна в дата центрах!"
 date = "2026-11-04"
 
 [[extra.related]]

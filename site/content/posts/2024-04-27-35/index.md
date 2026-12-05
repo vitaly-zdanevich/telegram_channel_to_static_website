@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2024-04-27T07:27:05+00:00
-description = "Forked and fixed my lovely Geeknote. After so many years as a user - now it my · 14 stars · Languages: Python 98%, Ruby 2% · 1029 commits · 7 open issues/PRs · GPL-3.0 · last push 2026-07-16\")"
+description = "Forked and fixed my lovely Geeknote. After so many years as a user - now it my"
 
 [taxonomies]
 days = ["2024-04-27"]

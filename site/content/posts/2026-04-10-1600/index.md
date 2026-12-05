@@ -28,7 +28,7 @@ date = "2026-06-19"
 
 [[extra.related]]
 path = "@/posts/2024-11-13-186/index.md"
-label = "#game #abandone Весной 2009 года озвучивание проекта передали дв…"
+label = "#game #abandone Весной 2009 года озвучивание проекта передали двум компаниям TriHorn Productions и Gaijin Sound. В мае 2010 проект был показан на КРИ 2010 и победил в номинации «Лучшая игровая…"
 date = "2024-11-13"
 
 [[extra.related]]
@@ -38,12 +38,12 @@ date = "2026-02-25"
 
 [[extra.related]]
 path = "@/posts/2026-07-01-1880/index.md"
-label = "#belarus #abandone #trees #year2015 Source.jpg"
+label = "#belarus #abandone #trees #year2015"
 date = "2026-07-01"
 
 [[extra.related]]
 path = "@/posts/2026-03-16-1475/index.md"
-label = "#abandone #belarus #globustut #year2005 Source,%D1%81%D0%BD%D1%8…"
+label = "#abandone #belarus #globustut #year2005"
 date = "2026-03-16"
 +++
 

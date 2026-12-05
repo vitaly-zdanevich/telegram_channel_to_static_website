@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-01-18T20:56:46+00:00
-description = "Storing my configs in git (gitlab, because its open - github is not). Dozens of repos. I recommend you. And I love that Gitlab creates a repo if it does not exist, private by default - so I can…"
+description = "Storing my configs in git (gitlab, because its open - github is not). Dozens of repos. I recommend you. And I love that Gitlab creates a repo if it does not exist, private by default - so I can backup…"
 
 [taxonomies]
 days = ["2026-01-18"]
@@ -17,7 +17,7 @@ next_title = ""
 next_body = "#webdesign\n#arctic\n#year2004\narcticdigitalnomads.com"
 prev_id = 891
 prev_title = ""
-prev_body = "#belarus\n#population\n#village\nSource#%D0%9D%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5)"
+prev_body = "#belarus\n#population\n#village\nSource"
 views = 16
 ids = [892]
 
@@ -38,7 +38,7 @@ date = "2025-05-27"
 
 [[extra.related]]
 path = "@/posts/2026-05-15-1761/index.md"
-label = "I love #ci so much that for the first time I depleted free 400 m…"
+label = "I love #ci so much that for the first time I depleted free 400 minutes per month, on #gitlab, on my FOSS non-commercial projects."
 date = "2026-05-15"
 
 [[extra.related]]

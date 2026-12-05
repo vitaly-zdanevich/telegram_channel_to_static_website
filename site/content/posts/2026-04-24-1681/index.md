@@ -28,7 +28,7 @@ date = "2024-12-22"
 
 [[extra.related]]
 path = "@/posts/2026-06-24-1856/index.md"
-label = "#armiesofexigo #tool Софт Там к софту есть инструкции но вот еще…"
+label = "#armiesofexigo #tool Софт Там к софту есть инструкции но вот еще своими словами написал в файле list.LST все пути к игровым файлам === чтобы извлечь все файлы в консоли: \"tools/ork/orkdumper/orkdec\"…"
 date = "2026-06-24"
 
 [[extra.related]]

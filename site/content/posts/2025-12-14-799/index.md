@@ -33,12 +33,12 @@ date = "2026-11-21"
 
 [[extra.related]]
 path = "@/posts/2026-02-04-1081/index.md"
-label = "#preservation #belarus geo block I uploaded a lot from to Common…"
+label = "#preservation #belarus geo block I uploaded a lot from to Commons, and will continue."
 date = "2026-02-04"
 
 [[extra.related]]
 path = "@/posts/2025-10-21-712/index.md"
-label = "#webdesign, 2696 game reviews on Working from 2001 4.26k subscri…"
+label = "#webdesign, 2696 game reviews on Working from 2001 4.26k subscribers on YouTube #games"
 date = "2025-10-21"
 
 [[extra.related]]

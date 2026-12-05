@@ -38,12 +38,12 @@ date = "2026-05-06"
 
 [[extra.related]]
 path = "@/posts/2025-09-29-684/index.md"
-label = "#patch for #telegram for wide messages --- a/Telegram/SourceFile…"
+label = "#patch for #telegram for wide messages --- a/Telegram/SourceFiles/ui/chat/chat.style 2024-08-02 09:26:52.899323105 +0700 +++ b/Telegram/SourceFiles/ui/chat/chat.style 2024-08-02 09:27:23.226355858…"
 date = "2025-09-29"
 
 [[extra.related]]
 path = "@/posts/2025-06-13-571/index.md"
-label = "#livecoding #batman #binarysearch #leetcode with games :"
+label = "#livecoding #batman #binarysearch #leetcode with games :("
 date = "2025-06-13"
 +++
 

@@ -28,7 +28,7 @@ date = "2026-09-16"
 
 [[extra.related]]
 path = "@/posts/2024-08-31-141/index.md"
-label = "1910 Russian Empire 100 rubles bill with Tzar Catherina portrait…"
+label = "1910 Russian Empire 100 rubles bill with Tzar Catherina portrait #money"
 date = "2024-08-31"
 
 [[extra.related]]

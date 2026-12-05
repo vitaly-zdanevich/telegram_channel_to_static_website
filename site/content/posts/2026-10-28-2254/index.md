@@ -23,8 +23,13 @@ ids = [2254]
 
 [[extra.related]]
 path = "@/posts/2026-09-19-2165/index.md"
-label = "#contactee #podzorova #silbet 294 Воинствующая оппозиция в галак…"
+label = "#contactee #podzorova #silbet 294 Воинствующая оппозиция в галактике - рептилоид с планеты Хорика через контактёра Василия. Философ Хоршумаг с милитаризованной планеты рептилоидов, не входящей в…"
 date = "2026-09-19"
+
+[[extra.related]]
+path = "@/posts/2026-12-04-2307/index.md"
+label = "#stat #yandexmusic #nightwish #tatu #complexnumbers But mostly: #podzorova"
+date = "2026-12-04"
 +++
 
 {{ tag(t="contactee") }}  

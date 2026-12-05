@@ -39,12 +39,12 @@ date = "2026-06-12"
 
 [[extra.related]]
 path = "@/posts/2026-05-18-1779/index.md"
-label = "--- /home/vitaly/.gemini/tmp/prime-world/chats -----------------…"
+label = "--- /home/vitaly/.gemini/tmp/prime-world/chats ---------------------------------------------------------------------------------------------------------------------------------------------------------…"
 date = "2026-05-18"
 
 [[extra.related]]
 path = "@/posts/2026-03-25-1503/index.md"
-label = "#wikipedia #wikimediacommons Пишите авторам контентов - иногда о…"
+label = "#wikipedia #wikimediacommons Пишите авторам контентов - иногда они соглашаются сделать его Creative Commons"
 date = "2026-03-25"
 +++
 

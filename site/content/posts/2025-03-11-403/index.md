@@ -27,7 +27,7 @@ date = "2024-07-21"
 
 [[extra.related]]
 path = "@/posts/2026-02-04-1083/index.md"
-label = "Why #facebook is so slow : #firefox"
+label = "Why #facebook is so slow :( #firefox"
 date = "2026-02-04"
 
 [[extra.related]]
@@ -37,7 +37,7 @@ date = "2025-11-17"
 
 [[extra.related]]
 path = "@/posts/2026-04-15-1640/index.md"
-label = "#firefox #webextension: after #tab close - switch to the previou…"
+label = "#firefox #webextension: after #tab close - switch to the previously active tab"
 date = "2026-04-15"
 
 [[extra.related]]

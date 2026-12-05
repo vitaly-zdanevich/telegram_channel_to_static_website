@@ -22,7 +22,7 @@ ids = [2199]
 
 [[extra.related]]
 path = "@/posts/2026-10-09-2201/index.md"
-label = "#golang What will be printed? package main import  \"fmt\"  func m…"
+label = "#golang What will be printed? package main import ( \"fmt\" ) func main() { foo := 1 defer fmt.Println(foo) Up(&foo) defer fmt.Println(foo) } func Up(bar int) { bar = bar + 1 } Answer: 2 1 And now -…"
 date = "2026-10-09"
 
 [[extra.related]]
@@ -32,17 +32,17 @@ date = "2026-06-12"
 
 [[extra.related]]
 path = "@/posts/2026-05-18-1779/index.md"
-label = "--- /home/vitaly/.gemini/tmp/prime-world/chats -----------------…"
+label = "--- /home/vitaly/.gemini/tmp/prime-world/chats ---------------------------------------------------------------------------------------------------------------------------------------------------------…"
 date = "2026-05-18"
 
 [[extra.related]]
 path = "@/posts/2025-09-08-657/index.md"
-label = "#golang #utf8 const s = \"สวัสดี\" fmt.Println\"Len:\", lens // Len:…"
+label = "#golang #utf8 const s = \"สวัสดี\" fmt.Println(\"Len:\", len(s)) // Len: 18"
 date = "2025-09-08"
 
 [[extra.related]]
 path = "@/posts/2025-09-02-655/index.md"
-label = "#chatgpt 5: Escape shell $ as $$ inside Makefile recipes #gemini…"
+label = "#chatgpt 5: Escape shell $ as $$ inside Makefile recipes #gemini: No, you should not use RESP=$$() for command substitution. Your original syntax was correct."
 date = "2025-09-02"
 +++
 

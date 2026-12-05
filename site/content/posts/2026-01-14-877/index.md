@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-01-14T18:20:55+00:00
-description = "belarus church globustut abandone Source.%D0%A4%D1%80%D0%B0%D0%B3%D0%BC%D1%8D%D0%BD%D1%82%D1%8B.07.jpg)"
+description = "belarus church globustut abandone Source"
 
 [taxonomies]
 days = ["2026-01-14"]
@@ -28,7 +28,7 @@ date = "2026-02-25"
 
 [[extra.related]]
 path = "@/posts/2026-03-07-1342/index.md"
-label = "#church #abandone #belarus #globustut #year2005 Source,%D0%BA%D0…"
+label = "#church #abandone #belarus #globustut #year2005"
 date = "2026-03-07"
 
 [[extra.related]]

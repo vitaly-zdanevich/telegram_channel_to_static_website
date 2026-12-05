@@ -38,12 +38,12 @@ date = "2025-04-11"
 
 [[extra.related]]
 path = "@/posts/2024-04-27-38/index.md"
-label = "I love - developed in 2004 - but nobody sell it anymore in 2024.…"
+label = "I love - developed in 2004 - but nobody sell it anymore in 2024. I wrote to developers - looks like nobody cares. This is how we are loosing books, music, games. Now this game will not start on many…"
 date = "2024-04-27"
 
 [[extra.related]]
 path = "@/posts/2026-02-05-1097/index.md"
-label = "I love #display aspect ratio 16x10 because I have the special sp…"
+label = "I love #display aspect ratio 16x10 because I have the special space for #youtube #ui, when most videos are 16x9"
 date = "2026-02-05"
 +++
 

@@ -33,7 +33,7 @@ date = "2026-04-14"
 
 [[extra.related]]
 path = "@/posts/2026-11-22-2287/index.md"
-label = "#scan #book #design #history #christianity Uploading from nlb.by…"
+label = "#scan #book #design #history #christianity Uploading from nlb.by"
 date = "2026-11-22"
 
 [[extra.related]]

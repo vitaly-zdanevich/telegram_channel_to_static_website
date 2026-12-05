@@ -29,12 +29,12 @@ date = "2026-04-24"
 
 [[extra.related]]
 path = "@/posts/2025-04-18-474/index.md"
-label = "#archiving #preservation #internetarchive #jasonscott #man #hat…"
+label = "#archiving #preservation #internetarchive #jasonscott #man #hat #harddrives Jason Scott, Internet Archive employee, photo in color From"
 date = "2025-04-18"
 
 [[extra.related]]
 path = "@/posts/2026-10-12-2212/index.md"
-label = "Status update about my \"media center\" Youta TUI audio player for…"
+label = "Status update about my \"media center\" Youta (TUI audio player for Youtube and other sources). It was a productive few months about this project that I love. With #llm - the development is so fast. Its…"
 date = "2026-10-12"
 +++
 

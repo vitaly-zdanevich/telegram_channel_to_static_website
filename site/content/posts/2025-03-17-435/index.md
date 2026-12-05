@@ -17,7 +17,7 @@ next_title = ""
 next_body = "#dieantwoord\nSource"
 prev_id = 434
 prev_title = ""
-prev_body = "#music\n#dieantwoord\nSource\")"
+prev_body = "#music\n#dieantwoord\nSource"
 views = 49
 ids = [435]
 

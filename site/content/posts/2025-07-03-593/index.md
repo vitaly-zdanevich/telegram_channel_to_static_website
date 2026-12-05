@@ -23,7 +23,7 @@ ids = [593]
 
 [[extra.related]]
 path = "@/posts/2026-10-13-2227/index.md"
-label = "#toy #craft #love Source Elly Vishnevsky www.vishnya.etsy.com ww…"
+label = "#toy #craft #love Source Elly Vishnevsky www.vishnya.etsy.com www.vishnya.com"
 date = "2026-10-13"
 
 [[extra.related]]
@@ -38,12 +38,12 @@ date = "2026-07-29"
 
 [[extra.related]]
 path = "@/posts/2026-06-27-1868/index.md"
-label = "#love #toy #breakup Eсли тяжело засыпать одному - можно обнимать…"
+label = "#love #toy #breakup Eсли тяжело засыпать одному - можно обнимать кота-батота, представляя что это близкий человек - так засыпать спокойнее."
 date = "2026-06-27"
 
 [[extra.related]]
 path = "@/posts/2026-06-10-1807/index.md"
-label = "#love this #extension - #highlight predefined list of words, on…"
+label = "#love this #extension - #highlight predefined list of words, on predefined URLs."
 date = "2026-06-10"
 +++
 

@@ -16,7 +16,7 @@ next_title = ""
 next_body = "#psp\n#vita\n#game\nSource"
 prev_id = 2067
 prev_title = ""
-prev_body = "Моя #лекция про #evernote проекты, #saas, #everpublich на #zola - для публикации ноутбука в статический сайт, без #api\n#friendsbar\n#batumi\neverpublich.my\nПатч для больших стикеров в #telegram\n#titleonhover\nreeknote evernote cli\nМой синхронизатор Телеграм канала в сайт\nTo Evernote: Pinterest, Wikipedia, YandexMusic\nqt6 Evernote app\nrepack of the Evernote app\nYouTube\nВсе линки"
+prev_body = "Моя #лекция про #evernote проекты, #saas, #everpublich на #zola - для публикации ноутбука в статический сайт, без #api\n#friendsbar\n#batumi\neverpublich.my\nПатч для больших стикеров в #telegram\n#titleonhover\nreeknote evernote cli\nМой синхронизатор Телеграм канала в сайт\nTo Evernote: Pinterest, [Wikipedia]( \"Daily GitHub Action that syncs a Wikipedia user's edits to Evernote — one note per edit (clickable editor, date, size change, diff link, an… · 0 stars · Languages: Python 100% · 48 commits · MIT · last push 2026-12-04\"), YandexMusic\nqt6 Evernote app\nrepack of the Evernote app\nYouTube\nВсе линки"
 views = 23
 ids = [2069]
 

@@ -42,7 +42,7 @@ date = "2025-03-08"
 
 [[extra.related]]
 path = "@/posts/2025-06-26-588/index.md"
-label = "#game #demo #warhammer #dawnofwar #2004 If you see \"Failed to in…"
+label = "#game #demo #warhammer #dawnofwar #2004 If you see \"Failed to initialize video card\" - try to enable Gamescope. Works with Wine 8 for me."
 date = "2025-06-26"
 +++
 

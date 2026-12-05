@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2025-10-21T19:54:18+00:00
-description = "In kitty terminal) you can always highlight something, for example \"error\" in any case: map f2 togglemarker itext 1 error mark1foreground black mark1background red Reload the config with…"
+description = "In kitty terminal you can always highlight something, for example \"error\" in any case: map f2 togglemarker itext 1 error mark1foreground black mark1background red Reload the config with Ctrl-Shift-F5…"
 
 [taxonomies]
 days = ["2025-10-21"]
@@ -22,22 +22,22 @@ ids = [713]
 
 [[extra.related]]
 path = "@/posts/2026-03-02-1308/index.md"
-label = "Wow in #kitty we can switch to a prev active tab: map ctrl+alt+p…"
+label = "Wow in #kitty we can switch to a prev active tab: map ctrl+alt+p gototab -1 # Go to prev active tab"
 date = "2026-03-02"
 
 [[extra.related]]
 path = "@/posts/2026-02-24-1136/index.md"
-label = "In #kitty terminal you can use independent clipboard: map ctrl+s…"
+label = "In #kitty terminal you can use independent clipboard: map ctrl+space copytobuffer a1 map ctrl+shift+space pastefrombuffer a1 # Kitty clipboard - independent from the system one"
 date = "2026-02-24"
 
 [[extra.related]]
 path = "@/posts/2026-06-12-1821/index.md"
-label = "Make #tree clickable, tested in #kitty Replace to #eza eza --tre…"
+label = "Make #tree clickable, tested in #kitty Replace to #eza eza --tree --hyperlink With this .config/kitty/open-actions.conf protocol file ext cpp,cc,cxx,c++,hpp,hh,hxx,h++,c,h,java fragmentmatches [0-9]+…"
 date = "2026-06-12"
 
 [[extra.related]]
 path = "@/posts/2026-06-13-1823/index.md"
-label = "#shell #productivity #love my mg alias - clickable #grep in #kit…"
+label = "#shell #productivity #love my mg alias - clickable #grep in #kitty - opens file and line in Vim: # Grep, click to link - open in Vim, exact line mg() { kitty +kitten hyperlinkedgrep --smart-case -C 9…"
 date = "2026-06-13"
 +++
 

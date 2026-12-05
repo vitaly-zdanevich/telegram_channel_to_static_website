@@ -37,7 +37,7 @@ date = "2026-10-08"
 
 [[extra.related]]
 path = "@/posts/2026-05-18-1780/index.md"
-label = "What a time - multiple #llm doing multiple projects, in parallel…"
+label = "What a time - multiple #llm doing multiple projects, in parallel..."
 date = "2026-05-18"
 
 [[extra.related]]

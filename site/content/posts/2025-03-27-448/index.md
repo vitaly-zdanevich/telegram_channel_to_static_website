@@ -23,7 +23,7 @@ ids = [448]
 
 [[extra.related]]
 path = "@/posts/2025-11-06-743/index.md"
-label = "Emotional reasoning is a cognitive process by which an individua…"
+label = "Emotional reasoning is a cognitive process by which an individual concludes that their emotional reaction proves something is true, despite contrary empirical evidence. Emotional reasoning creates an…"
 date = "2025-11-06"
 
 [[extra.related]]
@@ -38,7 +38,7 @@ date = "2026-06-30"
 
 [[extra.related]]
 path = "@/posts/2026-02-03-1080/index.md"
-label = "#ussr #history Сегодня их существует пять плюс три молитвенных д…"
+label = "#ussr #history Сегодня их существует пять плюс три молитвенных дома. А ведь еще в 1939 году, до прихода коммунистов, мечетей по стране было больше сорока"
 date = "2026-02-03"
 
 [[extra.related]]

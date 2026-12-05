@@ -28,7 +28,7 @@ date = "2026-08-05"
 
 [[extra.related]]
 path = "@/posts/2025-11-11-769/index.md"
-label = "#mp3 #hardware #sandisc Sexy Girls Fun Gadgets Stuff Magazine, 2…"
+label = "#mp3 #hardware #sandisc Sexy Girls Fun Gadgets Stuff Magazine, 256 MB, the year 2008."
 date = "2025-11-11"
 +++
 

@@ -14,7 +14,7 @@ tg_url = "https://t.me/vitaly_zdanevich_chan/1945"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1500/telegram-image-1945-5355134640097794705.jpg"
 next_id = 1951
 next_title = ""
-next_body = "#belarus\n#ленино\n#photo\n#architecture\n#abandone\n#year2005\n#globustut\nSource,%D1%81%D0%BD%D1%8F%D1%82%D0%BE7%D0%B8%D1%8E%D0%BB%D1%8F2005.jpg)"
+next_body = "#belarus\n#ленино\n#photo\n#architecture\n#abandone\n#year2005\n#globustut\nSource"
 prev_id = 1940
 prev_title = ""
 prev_body = "#belarus\n#хальч\n#photo\n#architecture\n#abandone\n#year2005\n#globustut\nSource"
@@ -23,12 +23,12 @@ ids = [1945, 1946, 1947, 1948, 1949, 1950]
 
 [[extra.related]]
 path = "@/posts/2026-07-04-1925/index.md"
-label = "#belarus #gomel #photo #architecture #church #year2005 #globustu…"
+label = "#belarus #gomel #photo #architecture #church #year2005 #globustut"
 date = "2026-07-04"
 
 [[extra.related]]
 path = "@/posts/2026-07-04-1898/index.md"
-label = "#belarus #architecture #church #photo #abandone #year2005 #globu…"
+label = "#belarus #architecture #church #photo #abandone #year2005 #globustut"
 date = "2026-07-04"
 
 [[extra.related]]

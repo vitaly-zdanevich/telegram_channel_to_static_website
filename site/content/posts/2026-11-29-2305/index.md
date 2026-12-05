@@ -17,7 +17,7 @@ next_body = "Tried #openai #dot - their virtual machine on the cloud: unreliable
 prev_id = 2304
 prev_title = ""
 prev_body = "#ai\n#aiimages\n#timetraveler\nBy kadrianenyia, source"
-views = 6
+views = 8
 ids = [2305]
 
 [[extra.related]]

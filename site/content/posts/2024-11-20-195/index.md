@@ -14,7 +14,7 @@ tg_url = "https://t.me/vitaly_zdanevich_chan/195"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-195-5325686926973462534.jpg"
 next_id = 196
 next_title = ""
-next_body = "#space\n#film #extract Lost in Space) from 1998, movie ending, love it\n#lostinspace"
+next_body = "#space\n#film #extract Lost in Space from 1998, movie ending, love it\n#lostinspace"
 prev_id = 194
 prev_title = ""
 prev_body = "About games preservation"
@@ -23,7 +23,7 @@ ids = [195]
 
 [[extra.related]]
 path = "@/posts/2026-05-13-1759/index.md"
-label = "Fix my #style for #mdn, #screenshot before and after Sad that UI…"
+label = "Fix my #style for #mdn, #screenshot before and after Sad that UI customization is rare."
 date = "2026-05-13"
 +++
 

@@ -22,7 +22,7 @@ ids = [2157]
 
 [[extra.related]]
 path = "@/posts/2024-08-31-141/index.md"
-label = "1910 Russian Empire 100 rubles bill with Tzar Catherina portrait…"
+label = "1910 Russian Empire 100 rubles bill with Tzar Catherina portrait #money"
 date = "2024-08-31"
 
 [[extra.related]]
@@ -37,7 +37,7 @@ date = "2025-09-01"
 
 [[extra.related]]
 path = "@/posts/2025-08-09-619/index.md"
-label = "Returned to uploading of artifacts from moneymuseum.by, through…"
+label = "Returned to uploading of artifacts from moneymuseum.by, through my new web extension, and again - sometime I see the beauty #money #moneymuseum"
 date = "2025-08-09"
 
 [[extra.related]]

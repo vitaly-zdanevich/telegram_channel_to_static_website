@@ -22,7 +22,7 @@ ids = [647]
 
 [[extra.related]]
 path = "@/posts/2025-08-30-646/index.md"
-label = "#film #music #russia #korolishut s1e5, start of the episode - li…"
+label = "#film #music #russia #korolishut s1e5, start of the episode - live show"
 date = "2025-08-30"
 
 [[extra.related]]

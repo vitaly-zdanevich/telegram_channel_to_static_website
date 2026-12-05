@@ -27,12 +27,12 @@ date = "2026-06-12"
 
 [[extra.related]]
 path = "@/posts/2026-05-18-1779/index.md"
-label = "--- /home/vitaly/.gemini/tmp/prime-world/chats -----------------…"
+label = "--- /home/vitaly/.gemini/tmp/prime-world/chats ---------------------------------------------------------------------------------------------------------------------------------------------------------…"
 date = "2026-05-18"
 
 [[extra.related]]
 path = "@/posts/2026-03-11-1421/index.md"
-label = "#chatgpt #jews › Идиш был одним из государственных языков БССР?…"
+label = "#chatgpt #jews › Идиш был одним из государственных языков БССР? • Да. В ранней БССР идиш (тогда часто писали «еврейский язык») был одним из официальных языков вместе с белорусским, русским и польским.…"
 date = "2026-03-11"
 
 [[extra.related]]
@@ -42,7 +42,7 @@ date = "2025-02-11"
 
 [[extra.related]]
 path = "@/posts/2026-10-09-2199/index.md"
-label = "#golang #race package main import \"fmt\" func main { var done boo…"
+label = "#golang #race package main import \"fmt\" func main() { var done bool var msg string go func() { msg = \"hello\" done = true }() for !done { } fmt.Println(msg) } Can you imagine - sometimes will be…"
 date = "2026-10-09"
 +++
 

@@ -22,27 +22,27 @@ ids = [1336]
 
 [[extra.related]]
 path = "@/posts/2026-06-24-1864/index.md"
-label = "And another #bash #alias: # Better word movement: treat aaabbbcc…"
+label = "And another #bash #alias: # Better word movement: treat aaabbbccc as ONE word # Ctrl + Left → move left by \"word\" (including underscores) # Ctrl + Right → move right by \"word\" (including underscores)…"
 date = "2026-06-24"
 
 [[extra.related]]
 path = "@/posts/2026-06-24-1863/index.md"
-label = "My new #bash #alias bind '\"ej\": \"!#:$ e^\"' # Alt J repeats prev…"
+label = "My new #bash #alias bind '\"ej\": \"!#:$ e^\"' # Alt J repeats prev word # This is useful when, for example, you want to rename a file, # for example - to adjust it file extension. /.inputrc syntax is…"
 date = "2026-06-24"
 
 [[extra.related]]
 path = "@/posts/2026-03-05-1334/index.md"
-label = "#bash I love #cli, scripts, and sometimes I want my script to ac…"
+label = "#bash I love #cli, scripts, and sometimes I want my script to accept an argument that is the same as the folder name. How to pass that current folder name to the script? upload.py file.pdf --category…"
 date = "2026-03-05"
 
 [[extra.related]]
 path = "@/posts/2026-02-10-1103/index.md"
-label = "My new #bash alias: one function to go to the next folder like f…"
+label = "My new #bash alias: one function to go to the next folder (like from 2025 to 2026, from aaa to bbb) and the second one to #cd to prev: cdn() { local cur next cur=\"$(basename \"$PWD\")\" next=\"$( find ..…"
 date = "2026-02-10"
 
 [[extra.related]]
 path = "@/posts/2026-03-05-1335/index.md"
-label = "I use #bash history Ctrl-R a lot, also with #fzf and other helpe…"
+label = "I use #bash history Ctrl-R a lot, also with #fzf and other helpers, and have bash aliases, that are just one letter, and I do not want to pollute my bash #history with it, so I found the solution -…"
 date = "2026-03-05"
 +++
 

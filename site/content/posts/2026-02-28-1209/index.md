@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-02-28T01:16:46+00:00
-description = "column belarus abandone globustut year2005 Source,%D0%B1%D1%80%D0%B0%D0%BC%D0%B0,%D1%81%D0%BD%D1%8F%D1%82%D0%BE30%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F2005.jpg)"
+description = "column belarus abandone globustut year2005 Source"
 
 [taxonomies]
 days = ["2026-02-28"]
@@ -14,7 +14,7 @@ tg_url = "https://t.me/vitaly_zdanevich_chan/1209"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1209-5264957012829738043.jpg"
 next_id = 1212
 next_title = ""
-next_body = "#grave\n#abandone\n#belarus\n#globustut\n#year2005\nSource,%D1%81%D0%BD%D1%8F%D1%82%D0%BE30%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F2005.jpg)"
+next_body = "#grave\n#abandone\n#belarus\n#globustut\n#year2005\nSource"
 prev_id = 1208
 prev_title = ""
 prev_body = "#belarus\n#abandone\n#globustut\n#year2005\nSource"
@@ -23,7 +23,7 @@ ids = [1209, 1210, 1211]
 
 [[extra.related]]
 path = "@/posts/2026-03-16-1475/index.md"
-label = "#abandone #belarus #globustut #year2005 Source,%D1%81%D0%BD%D1%8…"
+label = "#abandone #belarus #globustut #year2005"
 date = "2026-03-16"
 
 [[extra.related]]

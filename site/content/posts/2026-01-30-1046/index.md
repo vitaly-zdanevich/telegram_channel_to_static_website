@@ -23,7 +23,7 @@ ids = [1046, 1047, 1048, 1049, 1050, 1051]
 
 [[extra.related]]
 path = "@/posts/2026-03-07-1342/index.md"
-label = "#church #abandone #belarus #globustut #year2005 Source,%D0%BA%D0…"
+label = "#church #abandone #belarus #globustut #year2005"
 date = "2026-03-07"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2026-03-29"
 
 [[extra.related]]
 path = "@/posts/2026-01-30-1058/index.md"
-label = "#belarus #architecture #abandone #winter #year2005 #globustut Fr…"
+label = "#belarus #architecture #abandone #winter #year2005 #globustut From"
 date = "2026-01-30"
 +++
 

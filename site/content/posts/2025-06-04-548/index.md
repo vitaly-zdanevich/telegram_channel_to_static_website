@@ -28,7 +28,7 @@ date = "2026-01-25"
 
 [[extra.related]]
 path = "@/posts/2026-02-16-1114/index.md"
-label = "#python Same #dot - different meaning for f in os.listdir'.' if…"
+label = "#python Same #dot - different meaning for f in os.listdir('.') if not f.startswith('.')"
 date = "2026-02-16"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2025-06-04"
 
 [[extra.related]]
 path = "@/posts/2026-01-16-887/index.md"
-label = "#commons: #count uploads from a specific user for a period of ti…"
+label = "#commons: #count uploads from a specific user for a period of time, #python: import requests user = 'Globustut' start = '2026-01-20T00:00:00Z' # newer end = '2026-01-01T00:00:00Z' # older params = {…"
 date = "2026-01-16"
 +++
 

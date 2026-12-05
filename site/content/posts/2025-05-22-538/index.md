@@ -22,17 +22,17 @@ ids = [538]
 
 [[extra.related]]
 path = "@/posts/2025-02-15-367/index.md"
-label = "#turkey #istanbul #video #my Animation on building by projectors…"
+label = "#turkey #istanbul #video #my Animation on building by projectors, love it."
 date = "2025-02-15"
 
 [[extra.related]]
 path = "@/posts/2025-11-04-734/index.md"
-label = "#my #video #game #strategy #homm3 #hota #onebadday Heroes of Mig…"
+label = "#my #video #game #strategy #homm3 #hota #onebadday Heroes of Might and Magic 3: map \"One Bad Day\": hard, 2 people VS AI, defeat No comments. Horn of the Abyss 1.7.1 Playing through Conty on Gentoo…"
 date = "2025-11-04"
 
 [[extra.related]]
 path = "@/posts/2025-08-29-642/index.md"
-label = "Heroes of Might and Magic 3: карта \"Изумрудные острова\": средняя…"
+label = "Heroes of Might and Magic 3: карта \"Изумрудные острова\": средняя сложность, 2 человека VS AI: победа No comments. Horn of the Abyss 1.7.3 Playing through Conty on Gentoo Linux no-multilib profile Part…"
 date = "2025-08-29"
 
 [[extra.related]]
@@ -64,10 +64,10 @@ date = "2026-02-05"
 
 <https://commons.wikimedia.org/wiki/Commons:Upload_tools>  
 
-Мой тикет про segmentation fault [https://github.com/darktable-org/darktable/issues/18819](<https://github.com/darktable-org/darktable/issues/18819> "darktable is an open source photography workflow application and raw developer · 13558 stars · Languages: C 87%, Lua 5%, C++ 3% · 48865 commits · 1538 forks · 642 open issues/PRs · GPL-3.0 · last push 2026-12-03")  
+Мой тикет про segmentation fault [https://github.com/darktable-org/darktable/issues/18819](<https://github.com/darktable-org/darktable/issues/18819> "darktable is an open source photography workflow application and raw developer · 13560 stars · Languages: C 87%, Lua 5%, C++ 3% · 48896 commits · 1538 forks · 637 open issues/PRs · GPL-3.0 · last push 2026-12-05")  
 
 Моя тема для Darktable <https://gitlab.com/vitaly-zdanevich-configs/darktable/-/blob/master/user.css>  
 
-Плагин для загрузки в Wikipedia Commons для Darktable [https://github.com/trougnouf/dtMediaWiki](<https://github.com/trougnouf/dtMediaWiki> "Wikimedia Commons export plugin for darktable · 15 stars · Languages: Lua 92%, Python 8% · 131 commits · 4 forks · 11 open issues/PRs · GPL-3.0 · last push 2026-10-15")
+Плагин для загрузки в Wikipedia Commons для Darktable [https://github.com/trougnouf/dtMediaWiki](<https://github.com/trougnouf/dtMediaWiki> "Wikimedia Commons export plugin for darktable · 15 stars · Languages: Lua 92%, Python 8% · 132 commits · 4 forks · 11 open issues/PRs · GPL-3.0 · last push 2026-12-05")
 
 {{ video_ext(url="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/538-01.mp4") }}

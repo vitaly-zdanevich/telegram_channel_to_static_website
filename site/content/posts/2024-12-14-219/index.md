@@ -43,7 +43,7 @@ date = "2025-01-15"
 
 [[extra.related]]
 path = "@/posts/2026-04-24-1678/index.md"
-label = "#armiesofexigo: #fallen 7: The First Seal: hard: victory #rts -…"
+label = "#armiesofexigo: #fallen 7: The First Seal: hard: victory #rts - like #warcraft3. Game version 1.4 Playing on Gentoo Linux through #lutris, #conty, free download of this abandoned game at Full: All…"
 date = "2026-04-24"
 +++
 

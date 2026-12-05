@@ -22,17 +22,17 @@ ids = [1118]
 
 [[extra.related]]
 path = "@/posts/2026-04-30-1729/index.md"
-label = "Asked #codex gpt-5.5 xhigh to rewrite #geeknote #cli of #evernot…"
+label = "Asked #codex gpt-5.5 xhigh to rewrite #geeknote (#cli of #evernote) to #rust, a few iterations - and I got #reeknote - faster geeknote."
 date = "2026-04-30"
 
 [[extra.related]]
 path = "@/posts/2026-05-13-1758/index.md"
-label = "Wow my #reeknote #evernote #cli can now play audio and show imag…"
+label = "Wow my #reeknote (#evernote #cli) can now play audio and show images, in a terminal"
 date = "2026-05-13"
 
 [[extra.related]]
 path = "@/posts/2025-12-27-819/index.md"
-label = "#preservation #wikimediacommons #pywikibot #my Created a new too…"
+label = "#preservation #wikimediacommons #pywikibot #my Created a new tool: #python wrapper for Pywikibot to make uploading to Wikimedia Commons from #cli simpler"
 date = "2025-12-27"
 
 [[extra.related]]

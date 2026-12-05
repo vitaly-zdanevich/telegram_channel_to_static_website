@@ -23,27 +23,27 @@ ids = [1729]
 
 [[extra.related]]
 path = "@/posts/2026-05-13-1758/index.md"
-label = "Wow my #reeknote #evernote #cli can now play audio and show imag…"
+label = "Wow my #reeknote (#evernote #cli) can now play audio and show images, in a terminal"
 date = "2026-05-13"
 
 [[extra.related]]
 path = "@/posts/2026-02-20-1118/index.md"
-label = "#python My #geeknote #evernote #cli now available on PyPI"
+label = "#python My #geeknote (#evernote #cli) now available on PyPI"
 date = "2026-02-20"
 
 [[extra.related]]
 path = "@/posts/2026-10-12-2212/index.md"
-label = "Status update about my \"media center\" Youta TUI audio player for…"
+label = "Status update about my \"media center\" Youta (TUI audio player for Youtube and other sources). It was a productive few months about this project that I love. With #llm - the development is so fast. Its…"
 date = "2026-10-12"
 
 [[extra.related]]
 path = "@/posts/2026-04-27-1687/index.md"
-label = "#my #evernote #telegrambot #awslambda #ai #codex #gpt5 Article a…"
+label = "#my #evernote #telegrambot #awslambda #ai #codex #gpt5 Article about it"
 date = "2026-04-27"
 
 [[extra.related]]
 path = "@/posts/2026-05-06-1745/index.md"
-label = "My another hobby project, made with #llm / #codex: converter of…"
+label = "My another hobby project, made with #llm / #codex: converter of #wikipedia dumps into #man / #roff format, on #rust (because I love performance): for a #terminal, #offline reading. #love it, still…"
 date = "2026-05-06"
 +++
 

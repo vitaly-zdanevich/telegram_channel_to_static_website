@@ -28,7 +28,7 @@ date = "2025-06-08"
 
 [[extra.related]]
 path = "@/posts/2026-04-15-1640/index.md"
-label = "#firefox #webextension: after #tab close - switch to the previou…"
+label = "#firefox #webextension: after #tab close - switch to the previously active tab"
 date = "2026-04-15"
 +++
 
@@ -37,6 +37,6 @@ date = "2026-04-15"
 {{ tag(t="security") }}  
 {{ tag(t="webextension") }}  
 
-[https://github.com/extesy/hoverzoom/discussions/670](<https://github.com/extesy/hoverzoom/discussions/670> "Google Chrome extension for zooming images on mouse hover · 2101 stars · Languages: JavaScript 91%, CSS 6%, HTML 2% · 2168 commits · 227 forks · 244 open issues/PRs · MIT · last push 2026-12-01")
+[https://github.com/extesy/hoverzoom/discussions/670](<https://github.com/extesy/hoverzoom/discussions/670> "Google Chrome extension for zooming images on mouse hover · 2098 stars · Languages: JavaScript 91%, CSS 6%, HTML 2% · 2168 commits · 227 forks · 244 open issues/PRs · MIT · last push 2026-12-01")
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-444-5406954455607405651.jpg") }}

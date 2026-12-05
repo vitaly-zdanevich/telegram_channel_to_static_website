@@ -11278,6 +11278,16 @@
             "body_html": "",
             "reply_to": 2214,
             "has_media": true,
+            "media": [
+              {
+                "kind": "video",
+                "file": "comment-2033173701-2722-01.mp4",
+                "storage": "release",
+                "source": "mtproto",
+                "media_id": 5420519147282932778,
+                "bytes": 27112584
+              }
+            ],
             "by_channel": false
           },
           {
@@ -11287,6 +11297,17 @@
             "body_html": "Мой архив",
             "reply_to": 2214,
             "has_media": true,
+            "media": [
+              {
+                "kind": "document",
+                "file": "comment-2033173701-2723-01.rar",
+                "name": "Armies of Exigo.rar",
+                "storage": "release",
+                "source": "mtproto",
+                "media_id": 5420519147282932803,
+                "bytes": 965351001
+              }
+            ],
             "by_channel": false
           },
           {
@@ -11626,6 +11647,16 @@
             "body_html": "From <a href='https://www.youtube.com/watch?v=qD3gWhl66Ng'>https://www.youtube.com/watch?v=qD3gWhl66Ng</a>",
             "reply_to": 2266,
             "has_media": true,
+            "media": [
+              {
+                "kind": "audio",
+                "file": "comment-2033173701-2267-01.m4a",
+                "title": "Halo 3 ODST - Light Of Aidan [qD3gWhl66Ng].m4a",
+                "source": "mtproto",
+                "media_id": 5312462679263190891,
+                "bytes": 2438008
+              }
+            ],
             "by_channel": true
           }
         ]
@@ -11674,6 +11705,15 @@
             "body_html": "",
             "reply_to": 2272,
             "has_media": true,
+            "media": [
+              {
+                "kind": "sticker",
+                "file": "comment-2033173701-2273-01.webp",
+                "source": "mtproto",
+                "media_id": 5195174904890166654,
+                "bytes": 18298
+              }
+            ],
             "by_channel": true
           },
           {
@@ -11683,6 +11723,16 @@
             "body_html": "",
             "reply_to": 2272,
             "has_media": true,
+            "media": [
+              {
+                "kind": "video",
+                "file": "comment-2033173701-2274-01.webm",
+                "storage": "release",
+                "source": "mtproto",
+                "media_id": 5368302253453118893,
+                "bytes": 253942
+              }
+            ],
             "by_channel": true
           },
           {
@@ -11692,6 +11742,16 @@
             "body_html": "",
             "reply_to": 2272,
             "has_media": true,
+            "media": [
+              {
+                "kind": "video",
+                "file": "comment-2033173701-2275-01.webm",
+                "storage": "release",
+                "source": "mtproto",
+                "media_id": 5199587597239750567,
+                "bytes": 237682
+              }
+            ],
             "by_channel": true
           },
           {
@@ -11701,6 +11761,15 @@
             "body_html": "",
             "reply_to": 2272,
             "has_media": true,
+            "media": [
+              {
+                "kind": "sticker",
+                "file": "comment-2033173701-2276-01.webp",
+                "source": "mtproto",
+                "media_id": 5362049176207135855,
+                "bytes": 8826
+              }
+            ],
             "by_channel": true
           },
           {
@@ -11710,6 +11779,15 @@
             "body_html": "",
             "reply_to": 2272,
             "has_media": true,
+            "media": [
+              {
+                "kind": "sticker",
+                "file": "comment-2033173701-2277-01.webp",
+                "source": "mtproto",
+                "media_id": 5377429557173330396,
+                "bytes": 30292
+              }
+            ],
             "by_channel": true
           },
           {
@@ -11719,6 +11797,15 @@
             "body_html": "",
             "reply_to": 2272,
             "has_media": true,
+            "media": [
+              {
+                "kind": "sticker",
+                "file": "comment-2033173701-2279-01.webp",
+                "source": "mtproto",
+                "media_id": 452032143829240432,
+                "bytes": 52864
+              }
+            ],
             "by_channel": true
           }
         ]
@@ -13365,6 +13452,16 @@
             "body_html": "By <a href='https://www.instagram.com/aleka.s/'>aleka.s</a>, <a href='https://www.instagram.com/p/Db5B0uzMfhC/'>source</a>",
             "reply_to": 2629,
             "has_media": true,
+            "media": [
+              {
+                "kind": "video",
+                "file": "comment-2033173701-2630-01.mp4",
+                "storage": "release",
+                "source": "mtproto",
+                "media_id": 5299037612223277690,
+                "bytes": 9673862
+              }
+            ],
             "by_channel": true
           }
         ]

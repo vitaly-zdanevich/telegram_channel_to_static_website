@@ -24,17 +24,17 @@ ids = [1567]
 
 [[extra.related]]
 path = "@/posts/2026-04-09-1599/index.md"
-label = "My first blog #post to #wikimediadiff, about #wikimediacommons,…"
+label = "My first blog #post to #wikimediadiff, about #wikimediacommons, #preservation Also at"
 date = "2026-04-09"
 
 [[extra.related]]
 path = "@/posts/2025-12-27-819/index.md"
-label = "#preservation #wikimediacommons #pywikibot #my Created a new too…"
+label = "#preservation #wikimediacommons #pywikibot #my Created a new tool: #python wrapper for Pywikibot to make uploading to Wikimedia Commons from #cli simpler"
 date = "2025-12-27"
 
 [[extra.related]]
 path = "@/posts/2026-06-30-1873/index.md"
-label = "#batumi #aksiarodak #year2024 #my #лекция #wikimediacommons #pre…"
+label = "#batumi #aksiarodak #year2024 #my #лекция #wikimediacommons #preservation Запіс ад снежня 2024. План лекцыі і ўсе спасылкі"
 date = "2026-06-30"
 
 [[extra.related]]
@@ -44,7 +44,7 @@ date = "2026-11-21"
 
 [[extra.related]]
 path = "@/posts/2026-03-25-1503/index.md"
-label = "#wikipedia #wikimediacommons Пишите авторам контентов - иногда о…"
+label = "#wikipedia #wikimediacommons Пишите авторам контентов - иногда они соглашаются сделать его Creative Commons"
 date = "2026-03-25"
 +++
 

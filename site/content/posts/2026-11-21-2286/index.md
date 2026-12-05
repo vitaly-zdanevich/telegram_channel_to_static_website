@@ -13,7 +13,7 @@ day = "2026-11-21"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2286"
 next_id = 2287
 next_title = ""
-next_body = "#scan\n#book\n#design\n#history\n#christianity\nUploading from nlb.by\nSource--BY-NLB-br0000686157--8610261.pdf)"
+next_body = "#scan\n#book\n#design\n#history\n#christianity\nUploading from nlb.by\nSource"
 prev_id = 2285
 prev_title = ""
 prev_body = "#cosplay\n#satan\n#christian\n#watch\nBy triune.watch.us, source"
@@ -27,7 +27,7 @@ date = "2025-03-13"
 
 [[extra.related]]
 path = "@/posts/2026-10-14-2228/index.md"
-label = "#ad #health #hear #russian #buildboard Все слышат - ты не слышиш…"
+label = "#ad #health #hear #russian #buildboard Все слышат - ты не слышишь, осмотр ЛОР врача."
 date = "2026-10-14"
 
 [[extra.related]]

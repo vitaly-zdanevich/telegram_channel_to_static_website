@@ -8,7 +8,7 @@ days = ["2026-06-20"]
 tags = ["game", "trailer", "music", "year_2009", "halo", "xbox", "xbox_360", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading-1847'><h2 id='comments-heading-1847'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-2267'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/1847?comment=2267'><time datetime='2026-06-20T15:33:19+00:00'>2026-06-20 15:33 +00:00</time></a></div><div class='comment-body'>From <a href='https://www.youtube.com/watch?v=qD3gWhl66Ng' rel='nofollow ugc'>https://www.youtube.com/watch?v=qD3gWhl66Ng</a></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/1847?comment=2267'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1847?comment=0'>Reply on Telegram</a></p></section>"
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-1847'><h2 id='comments-heading-1847'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-2267'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/1847?comment=2267'><time datetime='2026-06-20T15:33:19+00:00'>2026-06-20 15:33 +00:00</time></a></div><div class='comment-body'>From <a href='https://www.youtube.com/watch?v=qD3gWhl66Ng' rel='nofollow ugc'>https://www.youtube.com/watch?v=qD3gWhl66Ng</a></div><div class='comment-media'><p class='comment-media-title'>Halo 3 ODST - Light Of Aidan [qD3gWhl66Ng].m4a</p><audio controls src=\"https://vitaly-zdanevich.github.io/telegram_channel_to_static_website/comment-media/comment-2033173701-2267-01.m4a\"></audio></div></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/1847?comment=0'>Reply on Telegram</a></p></section>"
 id = 1847
 day = "2026-06-20"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1847"
@@ -23,7 +23,7 @@ ids = [1847]
 
 [[extra.related]]
 path = "@/posts/2025-06-01-545/index.md"
-label = "Vector TD: map BEGINNER: SWITCH BACK. Tower defense, playing PSP…"
+label = "Vector TD: map BEGINNER: SWITCH BACK. Tower defense, playing PSP on Linux, through Lutris - PPSSPP Defeat on level 44 Conty 1.28 Lutris 0.5.19 PPSSPP 1.14.4 #game #strategy #psp #towerdefense #music"
 date = "2025-06-01"
 
 [[extra.related]]
@@ -38,7 +38,7 @@ date = "2025-06-02"
 
 [[extra.related]]
 path = "@/posts/2025-05-11-518/index.md"
-label = "The life was quiet all around A cute little island Nice and non-…"
+label = "The life was quiet all around A cute little island Nice and non-violent But everything turned upside down When a new guy came to town We got along, he showed me ways To craft and test things That cut…"
 date = "2025-05-11"
 
 [[extra.related]]

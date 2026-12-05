@@ -16,7 +16,7 @@ next_title = ""
 next_body = "#car\n#russia\n#tax\nSource"
 prev_id = 713
 prev_title = ""
-prev_body = "In #kitty terminal) you can always highlight something, for example \"error\" in any case:\nmap f2 togglemarker itext 1 error\nmark1foreground black\nmark1background red\nReload the config with Ctrl-Shift-F5\nPress F2 to toggle the highlight."
+prev_body = "In #kitty terminal you can always highlight something, for example \"error\" in any case:\nmap f2 togglemarker itext 1 error\nmark1foreground black\nmark1background red\nReload the config with Ctrl-Shift-F5\nPress F2 to toggle the highlight."
 views = 30
 ids = [714]
 

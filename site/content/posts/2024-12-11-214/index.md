@@ -27,12 +27,12 @@ date = "2024-12-14"
 
 [[extra.related]]
 path = "@/posts/2026-04-24-1678/index.md"
-label = "#armiesofexigo: #fallen 7: The First Seal: hard: victory #rts -…"
+label = "#armiesofexigo: #fallen 7: The First Seal: hard: victory #rts - like #warcraft3. Game version 1.4 Playing on Gentoo Linux through #lutris, #conty, free download of this abandoned game at Full: All…"
 date = "2026-04-24"
 
 [[extra.related]]
 path = "@/posts/2026-04-03-1568/index.md"
-label = "#ai I asked #gemini to port #primeworld #game from Windows to Li…"
+label = "#ai I asked #gemini to port #primeworld #game from Windows to Linux, interesting if that possible... We tried #wine of course - but some problems with #lutris - because native launcher need to run…"
 date = "2026-04-03"
 +++
 

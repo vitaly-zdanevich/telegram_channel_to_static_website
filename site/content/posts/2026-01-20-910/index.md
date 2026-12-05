@@ -34,7 +34,7 @@ date = "2026-01-19"
 
 [[extra.related]]
 path = "@/posts/2026-01-19-904/index.md"
-label = "#belarus #architecture #church #abandone #winter #year2004 #glob…"
+label = "#belarus #architecture #church #abandone #winter #year2004 #globustut"
 date = "2026-01-19"
 
 [[extra.related]]
@@ -44,7 +44,7 @@ date = "2026-01-19"
 
 [[extra.related]]
 path = "@/posts/2026-03-16-1475/index.md"
-label = "#abandone #belarus #globustut #year2005 Source,%D1%81%D0%BD%D1%8…"
+label = "#abandone #belarus #globustut #year2005"
 date = "2026-03-16"
 +++
 

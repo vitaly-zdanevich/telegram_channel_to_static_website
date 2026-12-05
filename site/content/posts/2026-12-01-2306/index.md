@@ -12,20 +12,23 @@ id = 2306
 day = "2026-12-01"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2306"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2306-5222131503079301328-y-1280x719-108465.jpg"
+next_id = 2307
+next_title = ""
+next_body = "#stat\n#yandexmusic\n#nightwish\n#tatu\n#complexnumbers\nBut mostly: #podzorova"
 prev_id = 2305
 prev_title = ""
 prev_body = "#ai\n#aiimages\n#atarax\nМы нейрослопные зайка и ёжик на коробке новогоднего сладного подарка, генерация которых зарбала работу у очередного художника, и теперь он вынужден зарабатывать на крошку атаракса, рисуя беременных фурри и эскизы для татуировок, которые набьют деревенские дурачки из-за подсознательной тоски по забитому тюремны мипартаками биологическому отцу.\nBy angelfrombobruisk, source"
-views = 5
+views = 9
 ids = [2306]
 
 [[extra.related]]
 path = "@/posts/2026-03-02-1306/index.md"
-label = "Magic that I can say #codex to download all scan - and I get it,…"
+label = "Magic that I can say #codex to download all scan - and I get it, for #commons"
 date = "2026-03-02"
 
 [[extra.related]]
 path = "@/posts/2026-10-12-2212/index.md"
-label = "Status update about my \"media center\" Youta TUI audio player for…"
+label = "Status update about my \"media center\" Youta (TUI audio player for Youtube and other sources). It was a productive few months about this project that I love. With #llm - the development is so fast. Its…"
 date = "2026-10-12"
 
 [[extra.related]]

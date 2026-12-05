@@ -13,7 +13,7 @@ day = "2026-06-30"
 tg_url = "https://t.me/vitaly_zdanevich_chan/1878"
 next_id = 1879
 next_title = ""
-next_body = "#belarus\n#cementery\n#sun\n#sky\n#blue\n#year2015\nSource.jpg)"
+next_body = "#belarus\n#cementery\n#sun\n#sky\n#blue\n#year2015\nSource"
 prev_id = 1875
 prev_title = ""
 prev_body = "\"На пляжах Батуми все стабильно\"- подписчица\nМафия выбирает только самые лучшие места"
@@ -22,7 +22,7 @@ ids = [1878]
 
 [[extra.related]]
 path = "@/posts/2025-11-06-743/index.md"
-label = "Emotional reasoning is a cognitive process by which an individua…"
+label = "Emotional reasoning is a cognitive process by which an individual concludes that their emotional reaction proves something is true, despite contrary empirical evidence. Emotional reasoning creates an…"
 date = "2025-11-06"
 
 [[extra.related]]

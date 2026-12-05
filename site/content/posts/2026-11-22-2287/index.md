@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-11-22T04:47:30+00:00
-description = "scan book design history christianity Uploading from nlb.by Source--BY-NLB-br0000686157--8610261.pdf)"
+description = "scan book design history christianity Uploading from nlb.by Source"
 
 [taxonomies]
 days = ["2026-11-22"]

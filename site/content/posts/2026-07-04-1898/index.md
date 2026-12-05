@@ -17,33 +17,33 @@ next_title = ""
 next_body = "#belarus\n#волчин\n#architecture\n#photo\n#abandone\n#year2005\n#globustut\nSource"
 prev_id = 1891
 prev_title = ""
-prev_body = "#belarus\n#пески\n#photo\n#abandone\n#year2005\n#globustut\nSource,%D0%BC%D0%B5%D0%BD%D1%8C%D1%88%D0%B0%D1%8F%D0%B1%D1%80%D0%B0%D0%BC%D0%B0,%D1%81%D0%BD%D1%8F%D1%82%D0%BE1%D0%B8%D1%8E%D0%BB%D1%8F2005.jpg)"
+prev_body = "#belarus\n#пески\n#photo\n#abandone\n#year2005\n#globustut\nSource"
 views = 12
 ids = [1898, 1899, 1900, 1901, 1902, 1903]
 
 [[extra.related]]
 path = "@/posts/2026-07-05-1951/index.md"
-label = "#belarus #ленино #photo #architecture #abandone #year2005 #globu…"
+label = "#belarus #ленино #photo #architecture #abandone #year2005 #globustut"
 date = "2026-07-05"
 
 [[extra.related]]
 path = "@/posts/2026-07-05-1945/index.md"
-label = "#belarus #КрасныйПартизан #photo #architecture #church #year2005…"
+label = "#belarus #КрасныйПартизан #photo #architecture #church #year2005 #globustut"
 date = "2026-07-05"
 
 [[extra.related]]
 path = "@/posts/2026-07-05-1940/index.md"
-label = "#belarus #хальч #photo #architecture #abandone #year2005 #globus…"
+label = "#belarus #хальч #photo #architecture #abandone #year2005 #globustut"
 date = "2026-07-05"
 
 [[extra.related]]
 path = "@/posts/2026-07-05-1930/index.md"
-label = "#belarus #демьянки #photo #architecture #abandone #year2005 #glo…"
+label = "#belarus #демьянки #photo #architecture #abandone #year2005 #globustut"
 date = "2026-07-05"
 
 [[extra.related]]
 path = "@/posts/2026-07-04-1925/index.md"
-label = "#belarus #gomel #photo #architecture #church #year2005 #globustu…"
+label = "#belarus #gomel #photo #architecture #church #year2005 #globustut"
 date = "2026-07-04"
 +++
 

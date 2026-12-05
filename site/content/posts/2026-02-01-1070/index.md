@@ -28,7 +28,7 @@ date = "2026-11-02"
 
 [[extra.related]]
 path = "@/posts/2026-04-11-1622/index.md"
-label = "Про #викиданные/#wikidata открытая база данных на #SPARQL, #wiki…"
+label = "Про #викиданные/#wikidata (открытая база данных на #SPARQL), #wikimedia, #wikipedia Моя #лекция/митап в #laboratorybar (это бар в #batumi). Все линки на видео"
 date = "2026-04-11"
 
 [[extra.related]]

@@ -32,7 +32,7 @@ date = "2026-09-21"
 
 [[extra.related]]
 path = "@/posts/2025-10-25-724/index.md"
-label = "#game #godofwar #playstation #compare 🪓 Наглядное сравнение боя…"
+label = "#game #godofwar #playstation #compare 🪓 Наглядное сравнение боя Кратоса и Тора из God of War Ragnarök на PS1 и PS5"
 date = "2025-10-25"
 
 [[extra.related]]

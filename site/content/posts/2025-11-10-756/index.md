@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2025-11-10T04:49:23+00:00
-description = "painting bible gustavedore The Bible panorama, or The Holy Scriptures in picture and story Source(14598336348).jpg)"
+description = "painting bible gustavedore The Bible panorama, or The Holy Scriptures in picture and story Source"
 
 [taxonomies]
 days = ["2025-11-10"]
@@ -17,7 +17,7 @@ next_title = ""
 next_body = "#design\n#logo\n#artlebedevSource"
 prev_id = 755
 prev_title = ""
-prev_body = "#painting\n#bible\n#gustavedore\n#year1891\nThe Bible panorama, or The Holy Scriptures in picture and story (1891)\nSource(14598295740).jpg)"
+prev_body = "#painting\n#bible\n#gustavedore\n#year1891\nThe Bible panorama, or The Holy Scriptures in picture and story (1891)\nSource"
 views = 26
 ids = [756]
 
@@ -28,7 +28,7 @@ date = "2025-11-10"
 
 [[extra.related]]
 path = "@/posts/2025-11-10-755/index.md"
-label = "#painting #bible #gustavedore #year1891 The Bible panorama, or T…"
+label = "#painting #bible #gustavedore #year1891 The Bible panorama, or The Holy Scriptures in picture and story (1891)"
 date = "2025-11-10"
 
 [[extra.related]]
@@ -38,7 +38,7 @@ date = "2025-11-10"
 
 [[extra.related]]
 path = "@/posts/2025-11-10-760/index.md"
-label = "#painting #bible #gustavedore #death #horse #year1865 Gustave Do…"
+label = "#painting #bible #gustavedore #death #horse #year1865 Gustave Dore - Death on the Pale Horse"
 date = "2025-11-10"
 
 [[extra.related]]

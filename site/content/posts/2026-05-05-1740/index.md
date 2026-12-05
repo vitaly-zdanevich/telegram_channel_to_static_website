@@ -22,17 +22,17 @@ ids = [1740]
 
 [[extra.related]]
 path = "@/posts/2026-06-23-1850/index.md"
-label = "Моя лекция про мой Telegram бот YouTube, с поиском, который возв…"
+label = "Моя лекция про мой Telegram бот YouTube, с поиском, который возвращает аудио Репозиторий проекта #my #stillyoungbar #лекция #telegrambot #youtube Source Evernote"
 date = "2026-06-23"
 
 [[extra.related]]
 path = "@/posts/2026-05-16-1762/index.md"
-label = "#лекция про мой #telegram #бот для #evernote #stillyoungbar #bat…"
+label = "#лекция про мой #telegram #бот для #evernote #stillyoungbar #batumi Репозиторий проекта: Создано через #llm Codex gpt-5.5 xhigh, часов за 10. Сначала на Питоне - а потом попросил переписать на Расте -…"
 date = "2026-05-16"
 
 [[extra.related]]
 path = "@/posts/2026-06-24-1856/index.md"
-label = "#armiesofexigo #tool Софт Там к софту есть инструкции но вот еще…"
+label = "#armiesofexigo #tool Софт Там к софту есть инструкции но вот еще своими словами написал в файле list.LST все пути к игровым файлам === чтобы извлечь все файлы в консоли: \"tools/ork/orkdumper/orkdec\"…"
 date = "2026-06-24"
 
 [[extra.related]]

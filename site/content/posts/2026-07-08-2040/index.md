@@ -27,7 +27,7 @@ date = "2026-03-07"
 
 [[extra.related]]
 path = "@/posts/2026-03-07-1349/index.md"
-label = "#house #abandone #belarus #globustut #year2005 Source,%D1%81%D0%…"
+label = "#house #abandone #belarus #globustut #year2005"
 date = "2026-03-07"
 
 [[extra.related]]

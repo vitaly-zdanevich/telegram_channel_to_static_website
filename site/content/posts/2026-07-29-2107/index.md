@@ -22,7 +22,7 @@ ids = [2107]
 
 [[extra.related]]
 path = "@/posts/2026-07-29-2109/index.md"
-label = "#thailand #ladyboy Cake is still a cake, even with a candle. By…"
+label = "#thailand #ladyboy Cake is still a cake, even with a candle. By ninacola3x"
 date = "2026-07-29"
 
 [[extra.related]]
@@ -32,7 +32,7 @@ date = "2026-09-16"
 
 [[extra.related]]
 path = "@/posts/2026-11-21-2276/index.md"
-label = "#psy #cat #fly #mania #thailand #depression By grebennikova.gast…"
+label = "#psy #cat #fly #mania #thailand #depression By grebennikova.gastro.psy, source"
 date = "2026-11-21"
 +++
 

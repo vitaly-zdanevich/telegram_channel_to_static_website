@@ -34,17 +34,17 @@ date = "2026-01-19"
 
 [[extra.related]]
 path = "@/posts/2026-01-30-1058/index.md"
-label = "#belarus #architecture #abandone #winter #year2005 #globustut Fr…"
+label = "#belarus #architecture #abandone #winter #year2005 #globustut From"
 date = "2026-01-30"
 
 [[extra.related]]
 path = "@/posts/2026-07-04-1898/index.md"
-label = "#belarus #architecture #church #photo #abandone #year2005 #globu…"
+label = "#belarus #architecture #church #photo #abandone #year2005 #globustut"
 date = "2026-07-04"
 
 [[extra.related]]
 path = "@/posts/2026-01-30-1046/index.md"
-label = "#belarus #abandone #church #слабодка #winter #year2005 #globustu…"
+label = "#belarus #abandone #church #слабодка #winter #year2005 #globustut From"
 date = "2026-01-30"
 +++
 

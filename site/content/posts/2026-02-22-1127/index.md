@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-02-22T17:28:47+00:00
-description = "Internet Archive ceramic archivists “Brewster Kahle, founder of the Internet Archive, went to China and was impressed with the Xian warriors. After he got back, he decided to hire Nuala Creed to…"
+description = "Internet Archive ceramic archivists “Brewster Kahle, founder of the Internet Archive, went to China and was impressed with the Xian warriors. After he got back, he decided to hire Nuala Creed to start…"
 
 [taxonomies]
 days = ["2026-02-22"]

@@ -22,12 +22,12 @@ ids = [1762]
 
 [[extra.related]]
 path = "@/posts/2026-07-23-2067/index.md"
-label = "Моя #лекция про #evernote проекты, #saas, #everpublich на #zola…"
+label = "Моя #лекция про #evernote проекты, #saas, #everpublich на #zola - для публикации ноутбука в статический сайт, без #api #friendsbar #batumi everpublich.my Патч для больших стикеров в #telegram…"
 date = "2026-07-23"
 
 [[extra.related]]
 path = "@/posts/2026-08-09-2139/index.md"
-label = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, Яндек…"
+label = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, ЯндексМузыки, аудиокниг, радио Лёгкий аудио плеер с подписками из разных источников, плейлистами, фингерпринтингом на MusicBrainz, локальными…"
 date = "2026-08-09"
 
 [[extra.related]]
@@ -37,12 +37,12 @@ date = "2026-05-25"
 
 [[extra.related]]
 path = "@/posts/2025-08-05-614/index.md"
-label = "#telegram bot that sends to email, its mean to #evernote too! @s…"
+label = "#telegram bot that sends to email, its mean to #evernote too! @selfmailbot Article from author"
 date = "2025-08-05"
 
 [[extra.related]]
 path = "@/posts/2026-06-24-1854/index.md"
-label = "#llm did big #telegram #stickers, even the #pullrequest The patc…"
+label = "#llm did big #telegram #stickers, even the #pullrequest The patch."
 date = "2026-06-24"
 +++
 
@@ -63,13 +63,13 @@ date = "2026-06-24"
 [logseq.com](http://logseq.com/) свободные заметки в markdown  
 [github.com/boo-yee/nixnote2](<http://github.com/boo-yee/nixnote2> "Nixnote - Evernote desktop client for Linux · 5 stars · Languages: C++ 97%, Java 1%, CMake 1% · 2731 commits · GPL-3.0 · last push 2025-10-08") FOSS клиент для Evernote на C++ и Qt  
 [github.com/vitaly-zdanevich/reeknote](<http://github.com/vitaly-zdanevich/reeknote> "Command-line Evernote client · 1 star · Languages: Rust 92%, Shell 5%, Python 2% · 93 commits · 3 open issues/PRs · GPL-3.0 · last push 2026-11-04") мой CLI на Rust  
-[github.com/syncthing/syncthing](<http://github.com/syncthing/syncthing> "Open Source Continuous File Synchronization · 91256 stars · Languages: Go 85%, HTML 7%, JavaScript 6% · 8237 commits · 5641 forks · 414 open issues/PRs · MPL-2.0 · last push 2026-12-01") FOSS синхронизация данных через ваши устройства  
+[github.com/syncthing/syncthing](<http://github.com/syncthing/syncthing> "Open Source Continuous File Synchronization · 91320 stars · Languages: Go 85%, HTML 7%, JavaScript 6% · 8237 commits · 5648 forks · 412 open issues/PRs · MPL-2.0 · last push 2026-12-01") FOSS синхронизация данных через ваши устройства  
 
 Бесплатный хостинг:  
 [aws.amazon.com/lambda](http://aws.amazon.com/lambda)  
 
 Про стили - чтобы сайты выгляди как надо вам а не дизайнеру:  
-[github.com/openstyles/stylus](<http://github.com/openstyles/stylus> "Stylus - Userstyles Manager · 7058 stars · Languages: JavaScript 83%, CSS 12%, HTML 5% · 5235 commits · 389 forks · 93 open issues/PRs · GPL-3.0 · last push 2026-12-02")  
+[github.com/openstyles/stylus](<http://github.com/openstyles/stylus> "Stylus - Userstyles Manager · 7057 stars · Languages: JavaScript 83%, CSS 12%, HTML 5% · 5235 commits · 388 forks · 93 open issues/PRs · GPL-3.0 · last push 2026-12-02")  
 [userstyles.world/user/vitaly-zdanevich](http://userstyles.world/user/vitaly-zdanevich)  
 [gitlab.com/vitaly-zdanevich-styles/evernote](http://gitlab.com/vitaly-zdanevich-styles/evernote)  
 

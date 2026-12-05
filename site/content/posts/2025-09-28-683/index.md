@@ -28,7 +28,7 @@ date = "2025-12-17"
 
 [[extra.related]]
 path = "@/posts/2025-11-06-743/index.md"
-label = "Emotional reasoning is a cognitive process by which an individua…"
+label = "Emotional reasoning is a cognitive process by which an individual concludes that their emotional reaction proves something is true, despite contrary empirical evidence. Emotional reasoning creates an…"
 date = "2025-11-06"
 
 [[extra.related]]

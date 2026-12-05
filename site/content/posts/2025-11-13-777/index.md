@@ -22,7 +22,7 @@ ids = [777]
 
 [[extra.related]]
 path = "@/posts/2025-11-13-774/index.md"
-label = "#film #kindzadza #batumi Кин-дза-дза, на девятой минуте Скрипач…"
+label = "#film #kindzadza #batumi Кин-дза-дза, на девятой минуте Скрипач говорит что из Батуми"
 date = "2025-11-13"
 
 [[extra.related]]

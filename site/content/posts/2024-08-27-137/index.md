@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2024-08-27T07:53:54+00:00
-description = "So many platforms for a game)"
+description = "So many platforms for a game"
 
 [taxonomies]
 days = ["2024-08-27"]

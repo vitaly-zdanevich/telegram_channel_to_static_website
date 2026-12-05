@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-02-28T01:41:11+00:00
-description = "grave abandone belarus globustut year2005 Source,%D1%81%D0%BD%D1%8F%D1%82%D0%BE30%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F2005.jpg)"
+description = "grave abandone belarus globustut year2005 Source"
 
 [taxonomies]
 days = ["2026-02-28"]
@@ -18,7 +18,7 @@ next_title = ""
 next_body = "#architecture\n#column\n#white\n#belarus\n#globustut\n#year2005\nSource"
 prev_id = 1209
 prev_title = ""
-prev_body = "#column\n#belarus\n#abandone\n#globustut\n#year2005\nSource,%D0%B1%D1%80%D0%B0%D0%BC%D0%B0,%D1%81%D0%BD%D1%8F%D1%82%D0%BE30%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F2005.jpg)"
+prev_body = "#column\n#belarus\n#abandone\n#globustut\n#year2005\nSource"
 views = 5
 ids = [1212, 1213, 1214, 1215, 1216, 1217, 1218, 1219, 1220, 1221]
 
@@ -29,7 +29,7 @@ date = "2026-02-28"
 
 [[extra.related]]
 path = "@/posts/2026-03-16-1475/index.md"
-label = "#abandone #belarus #globustut #year2005 Source,%D1%81%D0%BD%D1%8…"
+label = "#abandone #belarus #globustut #year2005"
 date = "2026-03-16"
 
 [[extra.related]]

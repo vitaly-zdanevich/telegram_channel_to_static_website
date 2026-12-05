@@ -22,7 +22,7 @@ ids = [404]
 
 [[extra.related]]
 path = "@/posts/2025-07-24-609/index.md"
-label = "#girl #relationship #ai Source You generated pictures and videos…"
+label = "#girl #relationship #ai Source You generated pictures and videos for him, wrote texts for demos, helped him endlessly with reports and a diploma, but in the end he chose a woman who knows how to find…"
 date = "2025-07-24"
 
 [[extra.related]]
@@ -32,7 +32,7 @@ date = "2025-05-07"
 
 [[extra.related]]
 path = "@/posts/2025-02-21-372/index.md"
-label = "Most Shocking Second a Day Video Still The Most Shocking Second…"
+label = "Most Shocking Second a Day Video Still The Most Shocking Second A Day #ad #uk #war #girl"
 date = "2025-02-21"
 
 [[extra.related]]

@@ -42,7 +42,7 @@ date = "2026-01-25"
 
 [[extra.related]]
 path = "@/posts/2026-01-25-941/index.md"
-label = "#aws custom #cpu: dropped the lid #scalping for the better #cool…"
+label = "#aws custom #cpu: dropped the lid (#scalping) for the better #cooling"
 date = "2026-01-25"
 +++
 

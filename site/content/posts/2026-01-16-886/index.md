@@ -23,7 +23,7 @@ ids = [886]
 
 [[extra.related]]
 path = "@/posts/2026-01-16-888/index.md"
-label = "#sql #quarry #globustut #commons: red category links with one or…"
+label = "#sql #quarry #globustut #commons: red category links with one or more files from a specific user SELECT CONCAT(' REPLACE(cl.clto, ' ', '')) AS categoryurl, COUNT() AS filecount FROM page p JOIN image…"
 date = "2026-01-16"
 
 [[extra.related]]

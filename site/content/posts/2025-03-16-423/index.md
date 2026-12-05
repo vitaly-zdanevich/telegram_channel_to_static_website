@@ -22,12 +22,12 @@ ids = [423]
 
 [[extra.related]]
 path = "@/posts/2026-11-21-2276/index.md"
-label = "#psy #cat #fly #mania #thailand #depression By grebennikova.gast…"
+label = "#psy #cat #fly #mania #thailand #depression By grebennikova.gastro.psy, source"
 date = "2026-11-21"
 
 [[extra.related]]
 path = "@/posts/2025-11-06-743/index.md"
-label = "Emotional reasoning is a cognitive process by which an individua…"
+label = "Emotional reasoning is a cognitive process by which an individual concludes that their emotional reaction proves something is true, despite contrary empirical evidence. Emotional reasoning creates an…"
 date = "2025-11-06"
 
 [[extra.related]]

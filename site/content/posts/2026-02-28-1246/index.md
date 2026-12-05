@@ -14,7 +14,7 @@ tg_url = "https://t.me/vitaly_zdanevich_chan/1246"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1246-5264957012829738401.jpg"
 next_id = 1248
 next_title = ""
-next_body = "#cementery\n#belarus\n#globustut\n#year2005\nSource,%D1%81%D0%BD%D1%8F%D1%82%D0%BE7%D0%BC%D0%B0%D1%8F2005.jpg)"
+next_body = "#cementery\n#belarus\n#globustut\n#year2005\nSource"
 prev_id = 1240
 prev_title = ""
 prev_body = "#cross\n#belarus\n#globustut\n#year2005\nSource"
@@ -28,7 +28,7 @@ date = "2026-03-29"
 
 [[extra.related]]
 path = "@/posts/2026-03-16-1475/index.md"
-label = "#abandone #belarus #globustut #year2005 Source,%D1%81%D0%BD%D1%8…"
+label = "#abandone #belarus #globustut #year2005"
 date = "2026-03-16"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2026-03-10"
 
 [[extra.related]]
 path = "@/posts/2026-03-08-1387/index.md"
-label = "#columns #belarus #globustut #year2005 Source,%D1%81%D0%BD%D1%8F…"
+label = "#columns #belarus #globustut #year2005"
 date = "2026-03-08"
 +++
 

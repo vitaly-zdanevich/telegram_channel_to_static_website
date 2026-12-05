@@ -42,7 +42,7 @@ date = "2025-09-01"
 
 [[extra.related]]
 path = "@/posts/2025-03-23-440/index.md"
-label = "#music #car Она: включай любую музыку, я всё слушаю Mick Gordon…"
+label = "#music #car Она: включай любую музыку, я всё слушаю Mick Gordon - BFG division from #doom3"
 date = "2025-03-23"
 +++
 

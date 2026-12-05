@@ -23,7 +23,7 @@ ids = [1566]
 
 [[extra.related]]
 path = "@/posts/2025-10-28-729/index.md"
-label = "I continue to write my script for importing ratings from #metacr…"
+label = "I continue to write my script for importing ratings from #metacritic reviewers, creating #wikidata items for sites that no longer exists, and trying to download these dead sites from web.archive.org…"
 date = "2025-10-28"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2025-01-17"
 
 [[extra.related]]
 path = "@/posts/2026-06-27-1867/index.md"
-label = "#movie #blackandwhite #faust #year1926 В этом году фильм «Фауст»…"
+label = "#movie #blackandwhite #faust #year1926 В этом году фильм «Фауст», знаменитый шедевр немецкого экспрессионизма, отмечает свое 100-летие. Основанный на легенде о Фаусте и драме Иоганна Вольфганга фон…"
 date = "2026-06-27"
 +++
 

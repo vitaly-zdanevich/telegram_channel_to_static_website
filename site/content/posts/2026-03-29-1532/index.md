@@ -28,22 +28,22 @@ date = "2026-01-20"
 
 [[extra.related]]
 path = "@/posts/2026-01-30-1058/index.md"
-label = "#belarus #architecture #abandone #winter #year2005 #globustut Fr…"
+label = "#belarus #architecture #abandone #winter #year2005 #globustut From"
 date = "2026-01-30"
 
 [[extra.related]]
 path = "@/posts/2026-07-05-1951/index.md"
-label = "#belarus #ленино #photo #architecture #abandone #year2005 #globu…"
+label = "#belarus #ленино #photo #architecture #abandone #year2005 #globustut"
 date = "2026-07-05"
 
 [[extra.related]]
 path = "@/posts/2026-07-05-1940/index.md"
-label = "#belarus #хальч #photo #architecture #abandone #year2005 #globus…"
+label = "#belarus #хальч #photo #architecture #abandone #year2005 #globustut"
 date = "2026-07-05"
 
 [[extra.related]]
 path = "@/posts/2026-07-05-1930/index.md"
-label = "#belarus #демьянки #photo #architecture #abandone #year2005 #glo…"
+label = "#belarus #демьянки #photo #architecture #abandone #year2005 #globustut"
 date = "2026-07-05"
 +++
 

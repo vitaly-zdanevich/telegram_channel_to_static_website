@@ -28,26 +28,26 @@ date = "2026-10-08"
 
 [[extra.related]]
 path = "@/posts/2026-05-21-1784/index.md"
-label = "My new project built with #llm #codex #gpt-5.5 xhigh: #bot for #…"
+label = "My new project built with #llm #codex #gpt-5.5 xhigh: #bot for #telegram - to search and listen to #youtube"
 date = "2026-05-21"
 
 [[extra.related]]
 path = "@/posts/2026-05-16-1762/index.md"
-label = "#лекция про мой #telegram #бот для #evernote #stillyoungbar #bat…"
+label = "#лекция про мой #telegram #бот для #evernote #stillyoungbar #batumi Репозиторий проекта: Создано через #llm Codex gpt-5.5 xhigh, часов за 10. Сначала на Питоне - а потом попросил переписать на Расте -…"
 date = "2026-05-16"
 
 [[extra.related]]
 path = "@/posts/2026-05-18-1780/index.md"
-label = "What a time - multiple #llm doing multiple projects, in parallel…"
+label = "What a time - multiple #llm doing multiple projects, in parallel..."
 date = "2026-05-18"
 
 [[extra.related]]
 path = "@/posts/2026-03-17-1491/index.md"
-label = "#telegram added a feature request Add option to cache/prefetch a…"
+label = "#telegram added a feature request Add option to cache/prefetch all or selected channels Like podcasts app can download episodes when Wi-Fi is available. Why: when I have wi-fi at home but mobile…"
 date = "2026-03-17"
 +++
 
-{{ tag(t="llm") }} did big {{ tag(t="telegram") }} {{ tag(t="stickers") }}, even the {{ tag(t="pull_request") }} [https://github.com/telegramdesktop/tdesktop/issues/4117](<https://github.com/telegramdesktop/tdesktop/issues/4117> "Telegram Desktop messaging app · 33792 stars · Languages: C++ 94%, Python 4%, Objective-C++ 1% · 29408 commits · 7793 forks · 864 open issues/PRs · GPL-3.0 · last push 2026-12-04")  
+{{ tag(t="llm") }} did big {{ tag(t="telegram") }} {{ tag(t="stickers") }}, even the {{ tag(t="pull_request") }} [https://github.com/telegramdesktop/tdesktop/issues/4117](<https://github.com/telegramdesktop/tdesktop/issues/4117> "Telegram Desktop messaging app · 33810 stars · Languages: C++ 94%, Python 4%, Objective-C++ 1% · 29472 commits · 7807 forks · 881 open issues/PRs · GPL-3.0 · last push 2026-12-05")  
 
 [The patch](https://gitlab.com/vitaly-zdanevich-configs/gentoo--etc-portage--thinkpad-t430/-/blob/amd/patches/net-im/telegram-desktop/large-adaptive-sticker-preview.patch).
 

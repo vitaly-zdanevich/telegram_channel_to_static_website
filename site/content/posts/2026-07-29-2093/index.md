@@ -27,7 +27,7 @@ date = "2026-07-08"
 
 [[extra.related]]
 path = "@/posts/2026-05-18-1780/index.md"
-label = "What a time - multiple #llm doing multiple projects, in parallel…"
+label = "What a time - multiple #llm doing multiple projects, in parallel..."
 date = "2026-05-18"
 
 [[extra.related]]
@@ -42,7 +42,7 @@ date = "2026-07-29"
 
 [[extra.related]]
 path = "@/posts/2026-06-24-1853/index.md"
-label = "#llm wow of today 1 Fixed broken audio recording - when the iPho…"
+label = "#llm wow of today 1) Fixed broken audio recording - when the iPhone turned off 2) I put this audio to the #shotcut video editor - and said - sync cuts and keyframe dots"
 date = "2026-06-24"
 +++
 

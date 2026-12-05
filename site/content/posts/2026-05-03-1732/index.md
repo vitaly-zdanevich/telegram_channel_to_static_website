@@ -23,22 +23,22 @@ ids = [1732]
 
 [[extra.related]]
 path = "@/posts/2026-01-22-931/index.md"
-label = "I am on #gentoo because it compiles for my CPU -march=native and…"
+label = "I am on #gentoo because it compiles for my CPU (-march=native and other flags - not generic x64, but I did not measure the performance numbers), and another point - USE flags and the ability to apply…"
 date = "2026-01-22"
 
 [[extra.related]]
 path = "@/posts/2026-10-09-2201/index.md"
-label = "#golang What will be printed? package main import  \"fmt\"  func m…"
+label = "#golang What will be printed? package main import ( \"fmt\" ) func main() { foo := 1 defer fmt.Println(foo) Up(&foo) defer fmt.Println(foo) } func Up(bar int) { bar = bar + 1 } Answer: 2 1 And now -…"
 date = "2026-10-09"
 
 [[extra.related]]
 path = "@/posts/2025-09-08-657/index.md"
-label = "#golang #utf8 const s = \"สวัสดี\" fmt.Println\"Len:\", lens // Len:…"
+label = "#golang #utf8 const s = \"สวัสดี\" fmt.Println(\"Len:\", len(s)) // Len: 18"
 date = "2025-09-08"
 
 [[extra.related]]
 path = "@/posts/2025-05-14-529/index.md"
-label = "I avoid mentioning that I run gentoo But when I have to, I try t…"
+label = "I avoid mentioning that I run gentoo But when I have to, I try to explain that customizing things down to the source code couldn't be any closer to the true™ spirit of linux if you tried, and it's a…"
 date = "2025-05-14"
 
 [[extra.related]]

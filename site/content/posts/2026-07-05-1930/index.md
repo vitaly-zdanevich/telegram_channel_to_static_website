@@ -24,22 +24,22 @@ ids = [1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939]
 
 [[extra.related]]
 path = "@/posts/2026-07-05-1951/index.md"
-label = "#belarus #ленино #photo #architecture #abandone #year2005 #globu…"
+label = "#belarus #ленино #photo #architecture #abandone #year2005 #globustut"
 date = "2026-07-05"
 
 [[extra.related]]
 path = "@/posts/2026-07-05-1940/index.md"
-label = "#belarus #хальч #photo #architecture #abandone #year2005 #globus…"
+label = "#belarus #хальч #photo #architecture #abandone #year2005 #globustut"
 date = "2026-07-05"
 
 [[extra.related]]
 path = "@/posts/2026-07-04-1904/index.md"
-label = "#belarus #волчин #architecture #photo #abandone #year2005 #globu…"
+label = "#belarus #волчин #architecture #photo #abandone #year2005 #globustut"
 date = "2026-07-04"
 
 [[extra.related]]
 path = "@/posts/2026-07-04-1898/index.md"
-label = "#belarus #architecture #church #photo #abandone #year2005 #globu…"
+label = "#belarus #architecture #church #photo #abandone #year2005 #globustut"
 date = "2026-07-04"
 
 [[extra.related]]

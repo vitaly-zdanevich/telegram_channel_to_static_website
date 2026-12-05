@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-03-07T10:40:34+00:00
-description = "church abandone belarus globustut year2005 Source,%D0%BA%D0%BE%D1%81%D1%82%D0%B5%D0%BB,%D1%81%D0%BD%D1%8F%D1%82%D0%BE9%D0%BC%D0%B0%D1%8F2005.jpg)"
+description = "church abandone belarus globustut year2005 Source"
 
 [taxonomies]
 days = ["2026-03-07"]
@@ -14,7 +14,7 @@ tg_url = "https://t.me/vitaly_zdanevich_chan/1342"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1342-5287405896352863462.jpg"
 next_id = 1349
 next_title = ""
-next_body = "#house\n#abandone\n#belarus\n#globustut\n#year2005\nSource,%D1%81%D0%BD%D1%8F%D1%82%D0%BE9%D0%BC%D0%B0%D1%8F2005.jpg)"
+next_body = "#house\n#abandone\n#belarus\n#globustut\n#year2005\nSource"
 prev_id = 1341
 prev_title = ""
 prev_body = "#clouds\n#sun\n#belarus\n#globustut\n#year2005\nSource"
@@ -43,7 +43,7 @@ date = "2026-01-30"
 
 [[extra.related]]
 path = "@/posts/2026-07-04-1898/index.md"
-label = "#belarus #architecture #church #photo #abandone #year2005 #globu…"
+label = "#belarus #architecture #church #photo #abandone #year2005 #globustut"
 date = "2026-07-04"
 +++
 

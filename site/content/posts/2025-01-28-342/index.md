@@ -32,7 +32,7 @@ date = "2026-10-13"
 
 [[extra.related]]
 path = "@/posts/2026-07-29-2102/index.md"
-label = "#god #fear #monastery #antichrist #rammstein Страхи детей из нор…"
+label = "#god #fear #monastery #antichrist #rammstein Страхи детей из нормальных семей: монстр под кроватью, волк, который укусит за бочок, чупакабра. Я растущая в монастыре: боюсь что именно я стану матерью…"
 date = "2026-07-29"
 
 [[extra.related]]

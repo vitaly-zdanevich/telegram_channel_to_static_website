@@ -22,17 +22,17 @@ ids = [614]
 
 [[extra.related]]
 path = "@/posts/2026-05-16-1762/index.md"
-label = "#лекция про мой #telegram #бот для #evernote #stillyoungbar #bat…"
+label = "#лекция про мой #telegram #бот для #evernote #stillyoungbar #batumi Репозиторий проекта: Создано через #llm Codex gpt-5.5 xhigh, часов за 10. Сначала на Питоне - а потом попросил переписать на Расте -…"
 date = "2026-05-16"
 
 [[extra.related]]
 path = "@/posts/2026-07-23-2067/index.md"
-label = "Моя #лекция про #evernote проекты, #saas, #everpublich на #zola…"
+label = "Моя #лекция про #evernote проекты, #saas, #everpublich на #zola - для публикации ноутбука в статический сайт, без #api #friendsbar #batumi everpublich.my Патч для больших стикеров в #telegram…"
 date = "2026-07-23"
 
 [[extra.related]]
 path = "@/posts/2026-03-17-1491/index.md"
-label = "#telegram added a feature request Add option to cache/prefetch a…"
+label = "#telegram added a feature request Add option to cache/prefetch all or selected channels Like podcasts app can download episodes when Wi-Fi is available. Why: when I have wi-fi at home but mobile…"
 date = "2026-03-17"
 
 [[extra.related]]

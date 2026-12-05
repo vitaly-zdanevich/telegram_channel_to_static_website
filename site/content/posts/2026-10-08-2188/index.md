@@ -37,7 +37,7 @@ date = "2026-05-19"
 
 [[extra.related]]
 path = "@/posts/2026-06-24-1854/index.md"
-label = "#llm did big #telegram #stickers, even the #pullrequest The patc…"
+label = "#llm did big #telegram #stickers, even the #pullrequest The patch."
 date = "2026-06-24"
 
 [[extra.related]]

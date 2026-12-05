@@ -16,7 +16,7 @@ next_title = ""
 next_body = "On #Wikipedia, not all websites can be used as sources.\nEvery fact on Wikipedia must have a reliable source. Original research is not allowed — Wikipedia only summarizes facts from trusted, reputable places."
 prev_id = 439
 prev_title = ""
-prev_body = "#korea\n#ai\n#aivideo\n#starwars\n#demonflyingfox\nSource\")"
+prev_body = "#korea\n#ai\n#aivideo\n#starwars\n#demonflyingfox\nSource"
 views = 43
 ids = [440]
 
@@ -27,7 +27,7 @@ date = "2025-06-02"
 
 [[extra.related]]
 path = "@/posts/2025-05-11-518/index.md"
-label = "The life was quiet all around A cute little island Nice and non-…"
+label = "The life was quiet all around A cute little island Nice and non-violent But everything turned upside down When a new guy came to town We got along, he showed me ways To craft and test things That cut…"
 date = "2025-05-11"
 
 [[extra.related]]

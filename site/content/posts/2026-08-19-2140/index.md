@@ -16,7 +16,7 @@ next_title = ""
 next_body = "#webdesign\nWhy so #bad\nAnd no web version, of course. No Linux version."
 prev_id = 2139
 prev_title = ""
-prev_body = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, ЯндексМузыки, аудиокниг, радио\nЛёгкий аудио плеер с подписками из разных источников, плейлистами, фингерпринтингом на MusicBrainz, локальными заметками, Викиданными, скачиваниями - кому надо - можно собрать только с нужными функциями.\nНа выходе - если /.config/youta/ под гитом - пушит, без токенов.\nTUI audio player for YouTube (also Music) through yt-dlp, Bandcamp, Apple Podcasts and RSS, with local… · 14 stars · Languages: Rust 95%, JavaScript 2%, TypeScript 2% · 594 commits · 1 fork · 7 open issues/PRs · MIT · last push 2026-11-28\")\nВсе линки\n#my\n#лекция\n#batumi\n#friendsbar\n#youta\n#tui\n#youtube\n#yandexmusic\n#filemanager\n#offline\n#wikidata\n#ffprobe\n#acoustid\n#musicbrainz\n#lastfm\n#bandcamp\n#radio\n#llm\n#codex\n#gpt\n#oldhardware\n#rust\nYouTube"
+prev_body = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, ЯндексМузыки, аудиокниг, радио\nЛёгкий аудио плеер с подписками из разных источников, плейлистами, фингерпринтингом на MusicBrainz, локальными заметками, Викиданными, скачиваниями - кому надо - можно собрать только с нужными функциями.\nНа выходе - если /.config/youta/ под гитом - пушит, без токенов.\nВсе линки\n#my\n#лекция\n#batumi\n#friendsbar\n#youta\n#tui\n#youtube\n#yandexmusic\n#filemanager\n#offline\n#wikidata\n#ffprobe\n#acoustid\n#musicbrainz\n#lastfm\n#bandcamp\n#radio\n#llm\n#codex\n#gpt\n#oldhardware\n#rust\nYouTube"
 views = 86
 ids = [2140]
 
@@ -37,7 +37,7 @@ date = "2025-02-10"
 
 [[extra.related]]
 path = "@/posts/2025-08-20-633/index.md"
-label = "【ORIGINAL SONG АНИМАТИК】「САХАР」 - Planya ch #music #anime #russi…"
+label = "【ORIGINAL SONG АНИМАТИК】「САХАР」 - Planya ch #music #anime #russian #sugar"
 date = "2025-08-20"
 
 [[extra.related]]

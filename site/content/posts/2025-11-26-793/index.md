@@ -32,12 +32,12 @@ date = "2026-11-21"
 
 [[extra.related]]
 path = "@/posts/2025-06-01-545/index.md"
-label = "Vector TD: map BEGINNER: SWITCH BACK. Tower defense, playing PSP…"
+label = "Vector TD: map BEGINNER: SWITCH BACK. Tower defense, playing PSP on Linux, through Lutris - PPSSPP Defeat on level 44 Conty 1.28 Lutris 0.5.19 PPSSPP 1.14.4 #game #strategy #psp #towerdefense #music"
 date = "2025-06-01"
 
 [[extra.related]]
 path = "@/posts/2026-06-20-1847/index.md"
-label = "#game #trailer #music #year2009 #halo #xbox #xbox360 One of the…"
+label = "#game #trailer #music #year2009 #halo #xbox #xbox360 One of the best game trailer"
 date = "2026-06-20"
 
 [[extra.related]]

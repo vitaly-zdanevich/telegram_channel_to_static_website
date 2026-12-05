@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2025-07-25T00:56:00+00:00
-description = "Can you imagine userstyle with so much configs tweaks for last.fm. · 3 stars · Languages: CSS 100% · 39 commits · 1 fork · last push 2026-10-11\") lastfm"
+description = "Can you imagine userstyle with so much configs lastfm"
 
 [taxonomies]
 days = ["2025-07-25"]
@@ -14,7 +14,7 @@ tg_url = "https://t.me/vitaly_zdanevich_chan/610"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-610-5194917018330068550-w-403x1345-92473.jpg"
 next_id = 611
 next_title = ""
-next_body = "#music\n#musicvideo\n#temakresta\n#travel\n#elephants\n#tinder\n#year2023\nЗолото рейна\nSource\")"
+next_body = "#music\n#musicvideo\n#temakresta\n#travel\n#elephants\n#tinder\n#year2023\nЗолото рейна\nSource"
 prev_id = 609
 prev_title = ""
 prev_body = "#girl\n#relationship\n#ai\nSource\nYou generated\npictures and videos for him,\nwrote texts for\ndemos,\nhelped him endlessly with reports\nand a diploma, but in the end\nhe chose a woman\nwho knows how to find\nhydrants\nin photographs"
@@ -23,7 +23,7 @@ ids = [610]
 
 [[extra.related]]
 path = "@/posts/2026-06-15-1832/index.md"
-label = "When #css is minified - so what can I do with that : Leave comme…"
+label = "When #css is minified - so what can I do with that :( Leave comments in such #userstyle"
 date = "2026-06-15"
 
 [[extra.related]]
@@ -38,7 +38,7 @@ date = "2025-06-04"
 
 [[extra.related]]
 path = "@/posts/2026-08-09-2139/index.md"
-label = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, Яндек…"
+label = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, ЯндексМузыки, аудиокниг, радио Лёгкий аудио плеер с подписками из разных источников, плейлистами, фингерпринтингом на MusicBrainz, локальными…"
 date = "2026-08-09"
 +++
 

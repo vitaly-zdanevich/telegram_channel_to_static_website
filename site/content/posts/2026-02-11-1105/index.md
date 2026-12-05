@@ -43,7 +43,7 @@ date = "2026-11-21"
 
 [[extra.related]]
 path = "@/posts/2026-03-02-1306/index.md"
-label = "Magic that I can say #codex to download all scan - and I get it,…"
+label = "Magic that I can say #codex to download all scan - and I get it, for #commons"
 date = "2026-03-02"
 +++
 

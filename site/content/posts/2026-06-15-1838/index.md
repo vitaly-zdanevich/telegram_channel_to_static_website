@@ -42,7 +42,7 @@ date = "2025-11-10"
 
 [[extra.related]]
 path = "@/posts/2026-06-20-1847/index.md"
-label = "#game #trailer #music #year2009 #halo #xbox #xbox360 One of the…"
+label = "#game #trailer #music #year2009 #halo #xbox #xbox360 One of the best game trailer"
 date = "2026-06-20"
 +++
 

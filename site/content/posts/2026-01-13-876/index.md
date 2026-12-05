@@ -14,7 +14,7 @@ tg_url = "https://t.me/vitaly_zdanevich_chan/876"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-876-5417957474628735649.jpg"
 next_id = 877
 next_title = ""
-next_body = "#belarus\n#church\n#globustut\n#abandone\nSource.%D0%A4%D1%80%D0%B0%D0%B3%D0%BC%D1%8D%D0%BD%D1%82%D1%8B.07.jpg)"
+next_body = "#belarus\n#church\n#globustut\n#abandone\nSource"
 prev_id = 875
 prev_title = ""
 prev_body = "#monument\n#belarus\n#globustut\n#airplane\nSource"
@@ -38,7 +38,7 @@ date = "2026-02-05"
 
 [[extra.related]]
 path = "@/posts/2026-01-20-907/index.md"
-label = "wow I can edit #wikipedia in #vim, thanks to to #git pull/push a…"
+label = "wow I can edit #wikipedia in #vim, thanks to to #git pull/push and for autocompletion"
 date = "2026-01-20"
 
 [[extra.related]]

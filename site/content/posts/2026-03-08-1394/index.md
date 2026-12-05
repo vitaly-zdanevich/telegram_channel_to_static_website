@@ -20,12 +20,12 @@ prev_body = "#webdesign\n#pink\n#hellokitty\n#oldweb"
 views = 11
 forwarded_from = "Daniilak — Канал"
 forwarded_from_url = "https://t.me/daniilak/1903"
-forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 9 087 subscribers"
+forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 9 003 subscribers"
 ids = [1394]
 
 [[extra.related]]
 path = "@/posts/2026-03-08-1399/index.md"
-label = "Отличная 3D карта общественного транспорта Токио в реальном врем…"
+label = "Отличная 3D карта общественного транспорта Токио в реальном времени #сервисы@daniilak Daniilak — Канал"
 date = "2026-03-08"
 +++
 

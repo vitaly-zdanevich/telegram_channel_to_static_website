@@ -22,7 +22,7 @@ ids = [2038]
 
 [[extra.related]]
 path = "@/posts/2026-11-04-2259/index.md"
-label = "#ram #altman #ussr #parody Крестьянин! Отдавай свою оперативную…"
+label = "#ram #altman #ussr #parody Крестьянин! Отдавай свою оперативную память красноармейцам, она нужна в дата центрах!"
 date = "2026-11-04"
 
 [[extra.related]]
@@ -42,7 +42,7 @@ date = "2025-10-01"
 
 [[extra.related]]
 path = "@/posts/2026-04-16-1641/index.md"
-label = "#podcast #my #health #startup #geogorgiladze Георгий Горгиладзе:…"
+label = "#podcast #my #health #startup #geogorgiladze Георгий Горгиладзе: от тяжелых болезней к выздоровлению, рекорду Гиннесса и стартапу в области HealthTech Гость из Книги Рекордов Гиннеса, который первый в…"
 date = "2026-04-16"
 +++
 

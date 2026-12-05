@@ -23,7 +23,7 @@ ids = [634]
 
 [[extra.related]]
 path = "@/posts/2026-01-18-892/index.md"
-label = "Storing my configs in #git #gitlab, because its open - #github i…"
+label = "Storing my configs in #git (#gitlab, because its open - #github is not). Dozens of repos. I recommend you. And I love that Gitlab creates a repo if it does not exist, private by default - so I can…"
 date = "2026-01-18"
 
 [[extra.related]]

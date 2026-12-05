@@ -28,7 +28,7 @@ date = "2025-11-10"
 
 [[extra.related]]
 path = "@/posts/2025-11-10-763/index.md"
-label = "#painting #gustavedore Géraint et Enide sortant de la forêt Pier…"
+label = "#painting #gustavedore Géraint et Enide sortant de la forêt Pierre noire, lavis brun, rehauts de blanc - 42,2 x 32,2 cm"
 date = "2025-11-10"
 
 [[extra.related]]
@@ -38,12 +38,12 @@ date = "2025-11-10"
 
 [[extra.related]]
 path = "@/posts/2025-11-10-756/index.md"
-label = "#painting #bible #gustavedore The Bible panorama, or The Holy Sc…"
+label = "#painting #bible #gustavedore The Bible panorama, or The Holy Scriptures in picture and story"
 date = "2025-11-10"
 
 [[extra.related]]
 path = "@/posts/2025-11-10-762/index.md"
-label = "#painting #angel #ship #gustavedore Engraving by Gustave Doré, r…"
+label = "#painting #angel #ship #gustavedore Engraving by Gustave Doré, representing the departure of Aigues-Mortes of Louis IX for the crusade"
 date = "2025-11-10"
 +++
 

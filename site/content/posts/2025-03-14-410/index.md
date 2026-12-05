@@ -32,7 +32,7 @@ date = "2026-10-13"
 
 [[extra.related]]
 path = "@/posts/2025-08-06-617/index.md"
-label = "Imagine a 2d side-scroll quest-action game with such visual styl…"
+label = "Imagine a 2d side-scroll quest-action game with such visual style Decoration sketch for the play 'King Lear' (1948) by Sergo Kobuladze Georgian State Museum of Theatre, Music, Film and Choreography -…"
 date = "2025-08-06"
 
 [[extra.related]]

@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-07-01T03:40:05+00:00
-description = "belarus abandone trees year2015 Source.jpg)"
+description = "belarus abandone trees year2015 Source"
 
 [taxonomies]
 days = ["2026-07-01"]
@@ -17,7 +17,7 @@ next_title = ""
 next_body = "Моя #лекция про мой #telegrambot для #rutracker - не только ищет но и скачивает, на #oraclecloud\n#torrent\n#friendsbar\nОбзор, и про техническую реализацию.\nSource\nEvernote"
 prev_id = 1879
 prev_title = ""
-prev_body = "#belarus\n#cementery\n#sun\n#sky\n#blue\n#year2015\nSource.jpg)"
+prev_body = "#belarus\n#cementery\n#sun\n#sky\n#blue\n#year2015\nSource"
 views = 17
 ids = [1880]
 
@@ -28,7 +28,7 @@ date = "2026-02-25"
 
 [[extra.related]]
 path = "@/posts/2026-03-16-1475/index.md"
-label = "#abandone #belarus #globustut #year2005 Source,%D1%81%D0%BD%D1%8…"
+label = "#abandone #belarus #globustut #year2005"
 date = "2026-03-16"
 
 [[extra.related]]

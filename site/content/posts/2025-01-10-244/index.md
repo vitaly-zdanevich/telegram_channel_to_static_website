@@ -37,7 +37,7 @@ date = "2025-01-28"
 
 [[extra.related]]
 path = "@/posts/2024-08-25-128/index.md"
-label = "suno.com is great - the best service for songs generation. Suppo…"
+label = "suno.com is great - the best service for songs generation. Supports russian too. Original song and #ai generated"
 date = "2024-08-25"
 
 [[extra.related]]

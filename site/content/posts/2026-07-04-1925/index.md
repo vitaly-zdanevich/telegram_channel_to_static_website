@@ -23,12 +23,12 @@ ids = [1925, 1926, 1927, 1928, 1929]
 
 [[extra.related]]
 path = "@/posts/2026-07-05-1945/index.md"
-label = "#belarus #КрасныйПартизан #photo #architecture #church #year2005…"
+label = "#belarus #КрасныйПартизан #photo #architecture #church #year2005 #globustut"
 date = "2026-07-05"
 
 [[extra.related]]
 path = "@/posts/2026-07-04-1898/index.md"
-label = "#belarus #architecture #church #photo #abandone #year2005 #globu…"
+label = "#belarus #architecture #church #photo #abandone #year2005 #globustut"
 date = "2026-07-04"
 
 [[extra.related]]

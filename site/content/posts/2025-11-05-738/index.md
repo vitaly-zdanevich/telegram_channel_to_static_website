@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2025-11-05T11:43:09+00:00
-description = "music musicrussian нтр [Куплет 1] Сначала свет нам всем представлялся ясным Не открыт интернет, мы ходим к Ньютону в ясли Проста прекрасная природа, словно пение птиц Свет видится нам как поток…"
+description = "music musicrussian нтр [Куплет 1] Сначала свет нам всем представлялся ясным Не открыт интернет, мы ходим к Ньютону в ясли Проста прекрасная природа, словно пение птиц Свет видится нам как поток частиц…"
 
 [taxonomies]
 days = ["2025-11-05"]
@@ -22,7 +22,7 @@ ids = [738]
 
 [[extra.related]]
 path = "@/posts/2025-11-05-741/index.md"
-label = "#music #musicrussian #нтр Куплет 1 У меня одна только радость на…"
+label = "#music #musicrussian #нтр [Куплет 1] У меня одна только радость на лице Ведь всегда найдётся такая точка c Что f(b) - f(a) / b - a Равно f'(c). Оу, вот это да! Что-то я забылся, пора знать честь F на…"
 date = "2025-11-05"
 
 [[extra.related]]
@@ -37,7 +37,7 @@ date = "2025-06-02"
 
 [[extra.related]]
 path = "@/posts/2025-05-11-518/index.md"
-label = "The life was quiet all around A cute little island Nice and non-…"
+label = "The life was quiet all around A cute little island Nice and non-violent But everything turned upside down When a new guy came to town We got along, he showed me ways To craft and test things That cut…"
 date = "2025-05-11"
 
 [[extra.related]]

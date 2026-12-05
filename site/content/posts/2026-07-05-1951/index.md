@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-07-05T09:10:49+00:00
-description = "belarus ленино photo architecture abandone year2005 globustut Source,%D1%81%D0%BD%D1%8F%D1%82%D0%BE7%D0%B8%D1%8E%D0%BB%D1%8F2005.jpg)"
+description = "belarus ленино photo architecture abandone year2005 globustut Source"
 
 [taxonomies]
 days = ["2026-07-05"]
@@ -23,22 +23,22 @@ ids = [1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960]
 
 [[extra.related]]
 path = "@/posts/2026-07-05-1940/index.md"
-label = "#belarus #хальч #photo #architecture #abandone #year2005 #globus…"
+label = "#belarus #хальч #photo #architecture #abandone #year2005 #globustut"
 date = "2026-07-05"
 
 [[extra.related]]
 path = "@/posts/2026-07-05-1930/index.md"
-label = "#belarus #демьянки #photo #architecture #abandone #year2005 #glo…"
+label = "#belarus #демьянки #photo #architecture #abandone #year2005 #globustut"
 date = "2026-07-05"
 
 [[extra.related]]
 path = "@/posts/2026-07-04-1904/index.md"
-label = "#belarus #волчин #architecture #photo #abandone #year2005 #globu…"
+label = "#belarus #волчин #architecture #photo #abandone #year2005 #globustut"
 date = "2026-07-04"
 
 [[extra.related]]
 path = "@/posts/2026-07-04-1898/index.md"
-label = "#belarus #architecture #church #photo #abandone #year2005 #globu…"
+label = "#belarus #architecture #church #photo #abandone #year2005 #globustut"
 date = "2026-07-04"
 
 [[extra.related]]

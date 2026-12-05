@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-08-09T22:36:41+00:00
-description = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, ЯндексМузыки, аудиокниг, радио Лёгкий аудио плеер с подписками из разных источников, плейлистами, фингерпринтингом на MusicBrainz,…"
+description = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, ЯндексМузыки, аудиокниг, радио Лёгкий аудио плеер с подписками из разных источников, плейлистами, фингерпринтингом на MusicBrainz, локальными…"
 
 [taxonomies]
 days = ["2026-08-09"]
@@ -23,27 +23,27 @@ ids = [2139]
 
 [[extra.related]]
 path = "@/posts/2026-10-12-2212/index.md"
-label = "Status update about my \"media center\" Youta TUI audio player for…"
+label = "Status update about my \"media center\" Youta (TUI audio player for Youtube and other sources). It was a productive few months about this project that I love. With #llm - the development is so fast. Its…"
 date = "2026-10-12"
 
 [[extra.related]]
 path = "@/posts/2026-05-21-1784/index.md"
-label = "My new project built with #llm #codex #gpt-5.5 xhigh: #bot for #…"
+label = "My new project built with #llm #codex #gpt-5.5 xhigh: #bot for #telegram - to search and listen to #youtube"
 date = "2026-05-21"
 
 [[extra.related]]
 path = "@/posts/2026-05-06-1745/index.md"
-label = "My another hobby project, made with #llm / #codex: converter of…"
+label = "My another hobby project, made with #llm / #codex: converter of #wikipedia dumps into #man / #roff format, on #rust (because I love performance): for a #terminal, #offline reading. #love it, still…"
 date = "2026-05-06"
 
 [[extra.related]]
 path = "@/posts/2026-06-23-1850/index.md"
-label = "Моя лекция про мой Telegram бот YouTube, с поиском, который возв…"
+label = "Моя лекция про мой Telegram бот YouTube, с поиском, который возвращает аудио Репозиторий проекта #my #stillyoungbar #лекция #telegrambot #youtube Source Evernote"
 date = "2026-06-23"
 
 [[extra.related]]
 path = "@/posts/2026-06-30-1873/index.md"
-label = "#batumi #aksiarodak #year2024 #my #лекция #wikimediacommons #pre…"
+label = "#batumi #aksiarodak #year2024 #my #лекция #wikimediacommons #preservation Запіс ад снежня 2024. План лекцыі і ўсе спасылкі"
 date = "2026-06-30"
 +++
 

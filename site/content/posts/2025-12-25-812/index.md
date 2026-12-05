@@ -28,7 +28,7 @@ date = "2025-11-10"
 
 [[extra.related]]
 path = "@/posts/2026-02-05-1097/index.md"
-label = "I love #display aspect ratio 16x10 because I have the special sp…"
+label = "I love #display aspect ratio 16x10 because I have the special space for #youtube #ui, when most videos are 16x9"
 date = "2026-02-05"
 
 [[extra.related]]

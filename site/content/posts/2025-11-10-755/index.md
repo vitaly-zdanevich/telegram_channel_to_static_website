@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2025-11-10T04:45:46+00:00
-description = "painting bible gustavedore year1891 The Bible panorama, or The Holy Scriptures in picture and story (1891) Source(14598295740).jpg)"
+description = "painting bible gustavedore year1891 The Bible panorama, or The Holy Scriptures in picture and story (1891) Source"
 
 [taxonomies]
 days = ["2025-11-10"]
@@ -14,7 +14,7 @@ tg_url = "https://t.me/vitaly_zdanevich_chan/755"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-755-5229215222705359738.jpg"
 next_id = 756
 next_title = ""
-next_body = "#painting\n#bible\n#gustavedore\nThe Bible panorama, or The Holy Scriptures in picture and story\nSource(14598336348).jpg)"
+next_body = "#painting\n#bible\n#gustavedore\nThe Bible panorama, or The Holy Scriptures in picture and story\nSource"
 prev_id = 754
 prev_title = ""
 prev_body = "#painting\n#bible\n#angel\n#gustavedore\nStudy for \"Jacob's Dream\"\nSource"
@@ -28,7 +28,7 @@ date = "2025-11-10"
 
 [[extra.related]]
 path = "@/posts/2025-11-10-756/index.md"
-label = "#painting #bible #gustavedore The Bible panorama, or The Holy Sc…"
+label = "#painting #bible #gustavedore The Bible panorama, or The Holy Scriptures in picture and story"
 date = "2025-11-10"
 
 [[extra.related]]
@@ -38,7 +38,7 @@ date = "2025-11-10"
 
 [[extra.related]]
 path = "@/posts/2025-11-10-760/index.md"
-label = "#painting #bible #gustavedore #death #horse #year1865 Gustave Do…"
+label = "#painting #bible #gustavedore #death #horse #year1865 Gustave Dore - Death on the Pale Horse"
 date = "2025-11-10"
 
 [[extra.related]]

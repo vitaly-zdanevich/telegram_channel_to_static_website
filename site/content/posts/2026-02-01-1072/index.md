@@ -28,12 +28,12 @@ date = "2026-02-14"
 
 [[extra.related]]
 path = "@/posts/2026-01-20-907/index.md"
-label = "wow I can edit #wikipedia in #vim, thanks to to #git pull/push a…"
+label = "wow I can edit #wikipedia in #vim, thanks to to #git pull/push and for autocompletion"
 date = "2026-01-20"
 
 [[extra.related]]
 path = "@/posts/2026-02-02-1073/index.md"
-label = "#wikipedia Актёр озвучивания мужского пола Монгильо наиболее изв…"
+label = "#wikipedia Актёр озвучивания мужского пола Монгильо наиболее известен по роли главного героя, Синдзи Монгильо написал в Твиттере, что играть Синдзи было одной из величайших почестей в его жизни"
 date = "2026-02-02"
 
 [[extra.related]]

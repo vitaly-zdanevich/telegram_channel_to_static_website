@@ -23,22 +23,22 @@ ids = [1962, 1963, 1964]
 
 [[extra.related]]
 path = "@/posts/2026-07-06-1999/index.md"
-label = "#belarus #гощево #photo #church #churchwooden #year2005 #globust…"
+label = "#belarus #гощево #photo #church #churchwooden #year2005 #globustut"
 date = "2026-07-06"
 
 [[extra.related]]
 path = "@/posts/2026-07-05-1945/index.md"
-label = "#belarus #КрасныйПартизан #photo #architecture #church #year2005…"
+label = "#belarus #КрасныйПартизан #photo #architecture #church #year2005 #globustut"
 date = "2026-07-05"
 
 [[extra.related]]
 path = "@/posts/2026-07-04-1925/index.md"
-label = "#belarus #gomel #photo #architecture #church #year2005 #globustu…"
+label = "#belarus #gomel #photo #architecture #church #year2005 #globustut"
 date = "2026-07-04"
 
 [[extra.related]]
 path = "@/posts/2026-07-04-1898/index.md"
-label = "#belarus #architecture #church #photo #abandone #year2005 #globu…"
+label = "#belarus #architecture #church #photo #abandone #year2005 #globustut"
 date = "2026-07-04"
 
 [[extra.related]]

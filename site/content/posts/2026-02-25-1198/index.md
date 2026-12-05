@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-02-25T23:50:39+00:00
-description = "church blue belarus globustut year2005 Source,%D1%81%D0%BD%D1%8F%D1%82%D0%BE23%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F2005.jpg)"
+description = "church blue belarus globustut year2005 Source"
 
 [taxonomies]
 days = ["2026-02-25"]
@@ -23,7 +23,7 @@ ids = [1198, 1199]
 
 [[extra.related]]
 path = "@/posts/2026-02-25-1152/index.md"
-label = "#church #blue #belarus #globustut Source,%D1%81%D0%BD%D1%8F%D1%8…"
+label = "#church #blue #belarus #globustut"
 date = "2026-02-25"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2026-03-12"
 
 [[extra.related]]
 path = "@/posts/2026-03-07-1342/index.md"
-label = "#church #abandone #belarus #globustut #year2005 Source,%D0%BA%D0…"
+label = "#church #abandone #belarus #globustut #year2005"
 date = "2026-03-07"
 +++
 

@@ -23,17 +23,17 @@ ids = [1113]
 
 [[extra.related]]
 path = "@/posts/2024-11-25-199/index.md"
-label = "The stand-alone expansion Homeworld: Cataclysm was not announced…"
+label = "The stand-alone expansion Homeworld: Cataclysm was not announced for a remake, despite the outspoken interest of Gearbox, as they were unable to find the original source code #preservation #game #lost"
 date = "2024-11-25"
 
 [[extra.related]]
 path = "@/posts/2025-11-21-787/index.md"
-label = "#preservation #game #groundcontrol #wwiii From the game Ground C…"
+label = "#preservation #game #groundcontrol #wwiii From the game Ground Control released in 2000 Today we know only that The Order of the New Dawn was founded by a small coalition of men and women of Faith,…"
 date = "2025-11-21"
 
 [[extra.related]]
 path = "@/posts/2026-01-04-840/index.md"
-label = "#game #gta #remaster #preservation #lost Rosado claimed \"the art…"
+label = "#game #gta #remaster #preservation #lost Rosado claimed \"the art challenge alone felt insurmountable early on\" due to the scale of remastering three games simultaneously, particularly the immensity of…"
 date = "2026-01-04"
 
 [[extra.related]]

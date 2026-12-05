@@ -14,7 +14,7 @@ tg_url = "https://t.me/vitaly_zdanevich_chan/1386"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1386-5291909495980233790-w-1600x1200-199930.jpg"
 next_id = 1387
 next_title = ""
-next_body = "#columns\n#belarus\n#globustut\n#year2005\nSource,%D1%81%D0%BD%D1%8F%D1%82%D0%BE29%D0%BC%D0%B0%D1%8F2005.jpg)"
+next_body = "#columns\n#belarus\n#globustut\n#year2005\nSource"
 prev_id = 1385
 prev_title = ""
 prev_body = "#castle\n#abandone\n#новогрудок\n#belarus\n#globustut\n#year2005\nSource"
@@ -28,7 +28,7 @@ date = "2026-03-08"
 
 [[extra.related]]
 path = "@/posts/2026-03-12-1437/index.md"
-label = "#building #bricks #village #white #slonim #belarus #globustut #y…"
+label = "#building #bricks #village #white #slonim #belarus #globustut #year2005"
 date = "2026-03-12"
 
 [[extra.related]]

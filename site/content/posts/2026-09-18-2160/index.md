@@ -16,18 +16,18 @@ next_title = ""
 next_body = "#love\n#anime\n#mightynein\n#nottthebrave\n#compilation\nNott the Brave being the best character for 3 minutes in The Mighty Nein season 1\nSource"
 prev_id = 2159
 prev_title = ""
-prev_body = "#love\n#anime\n#mightynein\n#nottthebrave\nNott Being Caleb’s Mom - (S1E5)\nSource Mighty Nein\")"
+prev_body = "#love\n#anime\n#mightynein\n#nottthebrave\nNott Being Caleb’s Mom - (S1E5)\nSource"
 views = 16
 ids = [2160]
 
 [[extra.related]]
 path = "@/posts/2026-09-18-2159/index.md"
-label = "#love #anime #mightynein #nottthebrave Nott Being Caleb’s Mom -…"
+label = "#love #anime #mightynein #nottthebrave Nott Being Caleb’s Mom - (S1E5)"
 date = "2026-09-18"
 
 [[extra.related]]
 path = "@/posts/2026-09-18-2161/index.md"
-label = "#love #anime #mightynein #nottthebrave #compilation Nott the Bra…"
+label = "#love #anime #mightynein #nottthebrave #compilation Nott the Brave being the best character for 3 minutes in The Mighty Nein season 1"
 date = "2026-09-18"
 
 [[extra.related]]

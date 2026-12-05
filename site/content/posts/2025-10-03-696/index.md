@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2025-10-03T20:39:05+00:00
-description = "film scifi Love, Death & Robots: fan mashup of s1ep7 Beyond the Aquila Rift Source ❤️☠️🤖\")"
+description = "film scifi Love, Death & Robots: fan mashup of s1ep7 Beyond the Aquila Rift Source"
 
 [taxonomies]
 days = ["2025-10-03"]
@@ -22,7 +22,7 @@ ids = [696]
 
 [[extra.related]]
 path = "@/posts/2024-02-24-31/index.md"
-label = "#film #scifi Love, Death & Robots: ending from s1ep7 Beyond the…"
+label = "#film #scifi Love, Death & Robots: ending from s1ep7 Beyond the Aquila Rift"
 date = "2024-02-24"
 
 [[extra.related]]

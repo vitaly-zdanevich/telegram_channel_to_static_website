@@ -23,12 +23,12 @@ ids = [1745]
 
 [[extra.related]]
 path = "@/posts/2026-08-09-2139/index.md"
-label = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, Яндек…"
+label = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, ЯндексМузыки, аудиокниг, радио Лёгкий аудио плеер с подписками из разных источников, плейлистами, фингерпринтингом на MusicBrainz, локальными…"
 date = "2026-08-09"
 
 [[extra.related]]
 path = "@/posts/2026-10-12-2212/index.md"
-label = "Status update about my \"media center\" Youta TUI audio player for…"
+label = "Status update about my \"media center\" Youta (TUI audio player for Youtube and other sources). It was a productive few months about this project that I love. With #llm - the development is so fast. Its…"
 date = "2026-10-12"
 
 [[extra.related]]
@@ -38,12 +38,12 @@ date = "2026-06-21"
 
 [[extra.related]]
 path = "@/posts/2026-02-21-1120/index.md"
-label = "#ai #codex #love Codex, using it almost every day, recently solv…"
+label = "#ai #codex #love Codex, using it almost every day, recently solved a few long lasting technical problems thanks to him."
 date = "2026-02-21"
 
 [[extra.related]]
 path = "@/posts/2026-05-21-1784/index.md"
-label = "My new project built with #llm #codex #gpt-5.5 xhigh: #bot for #…"
+label = "My new project built with #llm #codex #gpt-5.5 xhigh: #bot for #telegram - to search and listen to #youtube"
 date = "2026-05-21"
 +++
 

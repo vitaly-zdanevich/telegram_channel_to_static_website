@@ -20,7 +20,7 @@ prev_body = "#golang\n#utf8\nconst s = \"สวัสดี\"\nfmt.Println(\"Len
 views = 29
 forwarded_from = "Батумчик 🌴 | Новости Батуми | Западная Грузия"
 forwarded_from_url = "https://t.me/batumchik/65094"
-forwarded_from_title = "Новостной канал о Батуми и западной Грузии на русском. Если тебе есть, что рассказать то пиши @tamari90 https://batumchik.ge · 21 310 subscribers"
+forwarded_from_title = "Новостной канал о Батуми и западной Грузии на русском. Если тебе есть, что рассказать то пиши @tamari90 https://batumchik.ge · 21 317 subscribers"
 ids = [658, 659, 660, 661, 662, 663, 664]
 +++
 

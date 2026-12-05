@@ -14,16 +14,16 @@ tg_url = "https://t.me/vitaly_zdanevich_chan/619"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-619-5240341610359812839.jpg"
 next_id = 620
 next_title = ""
-next_body = "#money\n#ussr\n#design\nSource.png)"
+next_body = "#money\n#ussr\n#design\nSource"
 prev_id = 618
 prev_title = ""
-prev_body = "Georgian man (Zaal Sikharulidze) with falcon wearing Chokha on Tbilisoba festival\n#sakartvelo\n#fashion\n#chokha\nSource.jpg)"
+prev_body = "Georgian man (Zaal Sikharulidze) with falcon wearing Chokha on Tbilisoba festival\n#sakartvelo\n#fashion\n#chokha\nSource"
 views = 36
 ids = [619]
 
 [[extra.related]]
 path = "@/posts/2025-08-12-626/index.md"
-label = "#moneymuseum #money #rubles Source02.jpg"
+label = "#moneymuseum #money #rubles"
 date = "2025-08-12"
 
 [[extra.related]]

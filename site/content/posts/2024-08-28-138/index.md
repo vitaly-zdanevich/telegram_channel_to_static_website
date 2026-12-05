@@ -15,7 +15,7 @@ next_title = ""
 next_body = "Categories"
 prev_id = 137
 prev_title = ""
-prev_body = "So many platforms for a game)"
+prev_body = "So many platforms for a game"
 views = 56
 ids = [138]
 +++

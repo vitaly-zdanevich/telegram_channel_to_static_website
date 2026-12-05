@@ -23,12 +23,12 @@ ids = [709]
 
 [[extra.related]]
 path = "@/posts/2026-10-12-2212/index.md"
-label = "Status update about my \"media center\" Youta TUI audio player for…"
+label = "Status update about my \"media center\" Youta (TUI audio player for Youtube and other sources). It was a productive few months about this project that I love. With #llm - the development is so fast. Its…"
 date = "2026-10-12"
 
 [[extra.related]]
 path = "@/posts/2026-08-09-2139/index.md"
-label = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, Яндек…"
+label = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, ЯндексМузыки, аудиокниг, радио Лёгкий аудио плеер с подписками из разных источников, плейлистами, фингерпринтингом на MusicBrainz, локальными…"
 date = "2026-08-09"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2026-11-02"
 
 [[extra.related]]
 path = "@/posts/2026-02-04-1083/index.md"
-label = "Why #facebook is so slow : #firefox"
+label = "Why #facebook is so slow :( #firefox"
 date = "2026-02-04"
 +++
 
@@ -54,3 +54,5 @@ date = "2026-02-04"
 Example item from the screenshot <https://www.wikidata.org/wiki/Q136539967>
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-709-5454198108020933187.jpg") }}
+
+<figure class="wd"><figcaption><a href="https://www.wikidata.org/wiki/Q136539967">Q136539967</a> · <span class="wd-qid">Q136539967</span></figcaption><table><thead><tr><th>Property</th><th>Value</th></tr></thead><tbody><tr><td><a href="https://www.wikidata.org/wiki/Property:P31">instance of</a></td><td><a href="https://www.wikidata.org/wiki/Q1046315">level</a></td></tr><tr><td><a href="https://www.wikidata.org/wiki/Property:P361">part of</a></td><td><a href="https://www.wikidata.org/wiki/Q18923958">Q18923958</a></td></tr><tr><td><a href="https://www.wikidata.org/wiki/Property:P973">described at URL</a></td><td><a href="https://heroes.thelazy.net/index.php/Pirates_and_Palms">https://heroes.thelazy.net/index.php/Pirates_and_Palms</a></td></tr><tr><td><a href="https://www.wikidata.org/wiki/Property:P1476">title</a></td><td>Pirates and Palms</td></tr><tr><td><a href="https://www.wikidata.org/wiki/Property:P1651">YouTube video ID</a></td><td>EurNU2Ropog</td></tr></tbody></table></figure>

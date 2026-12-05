@@ -32,7 +32,7 @@ date = "2026-08-09"
 
 [[extra.related]]
 path = "@/posts/2026-04-03-1568/index.md"
-label = "#ai I asked #gemini to port #primeworld #game from Windows to Li…"
+label = "#ai I asked #gemini to port #primeworld #game from Windows to Linux, interesting if that possible... We tried #wine of course - but some problems with #lutris - because native launcher need to run…"
 date = "2026-04-03"
 
 [[extra.related]]

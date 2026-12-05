@@ -24,7 +24,7 @@ ids = [731]
 
 [[extra.related]]
 path = "@/posts/2026-10-12-2212/index.md"
-label = "Status update about my \"media center\" Youta TUI audio player for…"
+label = "Status update about my \"media center\" Youta (TUI audio player for Youtube and other sources). It was a productive few months about this project that I love. With #llm - the development is so fast. Its…"
 date = "2026-10-12"
 
 [[extra.related]]
@@ -44,7 +44,7 @@ date = "2026-05-25"
 
 [[extra.related]]
 path = "@/posts/2026-01-26-948/index.md"
-label = "#css Wow I did a good ::selection for my #evernote style a::sele…"
+label = "#css Wow I did a good ::selection for my #evernote style a::selection { color: lightblue; text-decoration: underline solid blue 5px; }"
 date = "2026-01-26"
 +++
 

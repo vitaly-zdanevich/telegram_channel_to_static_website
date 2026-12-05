@@ -27,7 +27,7 @@ date = "2024-06-11"
 
 [[extra.related]]
 path = "@/posts/2023-07-11-21/index.md"
-label = "#film #nightwatch Love these episodes from Night Watch Ночной До…"
+label = "#film #nightwatch Love these episodes from Night Watch (Ночной Дозор)"
 date = "2023-07-11"
 
 [[extra.related]]

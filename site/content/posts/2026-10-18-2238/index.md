@@ -43,7 +43,7 @@ date = "2026-05-13"
 
 [[extra.related]]
 path = "@/posts/2025-08-20-632/index.md"
-label = "Как работает дата-центр Яндекса в Финляндии Heating of a city by…"
+label = "Как работает дата-центр Яндекса в Финляндии Heating of a city by #datacenter #yandex #video #heat"
 date = "2025-08-20"
 +++
 

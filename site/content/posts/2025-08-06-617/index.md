@@ -15,7 +15,7 @@ tg_url = "https://t.me/vitaly_zdanevich_chan/617"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-617-5233728241192268441.jpg"
 next_id = 618
 next_title = ""
-next_body = "Georgian man (Zaal Sikharulidze) with falcon wearing Chokha on Tbilisoba festival\n#sakartvelo\n#fashion\n#chokha\nSource.jpg)"
+next_body = "Georgian man (Zaal Sikharulidze) with falcon wearing Chokha on Tbilisoba festival\n#sakartvelo\n#fashion\n#chokha\nSource"
 prev_id = 616
 prev_title = ""
 prev_body = "#darkmode\n#gif"
@@ -34,12 +34,12 @@ date = "2025-05-13"
 
 [[extra.related]]
 path = "@/posts/2025-03-14-410/index.md"
-label = "Girl with a Pearl Earring #art Artwork by Olga Pavolga Shot by T…"
+label = "Girl with a Pearl Earring #art Artwork by Olga Pavolga Shot by Thatch John Yuyi “Will We Be Safer” by Glen Wexler Painting by Nigel Van Wieck Photography by Sebastian Sellner"
 date = "2025-03-14"
 
 [[extra.related]]
 path = "@/posts/2025-10-21-712/index.md"
-label = "#webdesign, 2696 game reviews on Working from 2001 4.26k subscri…"
+label = "#webdesign, 2696 game reviews on Working from 2001 4.26k subscribers on YouTube #games"
 date = "2025-10-21"
 
 [[extra.related]]

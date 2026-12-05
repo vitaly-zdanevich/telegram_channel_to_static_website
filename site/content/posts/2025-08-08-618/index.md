@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2025-08-08T01:25:02+00:00
-description = "Georgian man (Zaal Sikharulidze) with falcon wearing Chokha on Tbilisoba festival sakartvelo fashion chokha Source.jpg)"
+description = "Georgian man (Zaal Sikharulidze) with falcon wearing Chokha on Tbilisoba festival sakartvelo fashion chokha Source"
 
 [taxonomies]
 days = ["2025-08-08"]
@@ -17,7 +17,7 @@ next_title = ""
 next_body = "Returned to uploading of artifacts from moneymuseum.by, through my new web extension, and again - sometime I see the beauty\n#money\n#moneymuseum\nSource"
 prev_id = 617
 prev_title = ""
-prev_body = "Imagine a 2d side-scroll quest-action game with such visual style\nDecoration sketch for the play 'King Lear' (1948) by Sergo Kobuladze Georgian State Museum of Theatre, Music, Film and Choreography - Art Palace\n#games\n#art\n#sergokobuladze 1909 - 1978\n#sakartvelo\nSourcebySergoKobuladzeGeorgianStateMuseumofTheatre,Music,FilmandChoreography-ArtPalace.jpg)"
+prev_body = "Imagine a 2d side-scroll quest-action game with such visual style\nDecoration sketch for the play 'King Lear' (1948) by Sergo Kobuladze Georgian State Museum of Theatre, Music, Film and Choreography - Art Palace\n#games\n#art\n#sergokobuladze 1909 - 1978\n#sakartvelo\nSource"
 views = 40
 ids = [618]
 

@@ -28,12 +28,12 @@ date = "2026-06-12"
 
 [[extra.related]]
 path = "@/posts/2026-01-26-948/index.md"
-label = "#css Wow I did a good ::selection for my #evernote style a::sele…"
+label = "#css Wow I did a good ::selection for my #evernote style a::selection { color: lightblue; text-decoration: underline solid blue 5px; }"
 date = "2026-01-26"
 
 [[extra.related]]
 path = "@/posts/2025-09-01-650/index.md"
-label = "Wow in #svg we can have #css, like .spinnera { animation: spinne…"
+label = "Wow in #svg we can have #css, like .spinnera { animation: spinnerMGfb .8s linear infinite; animation-delay: -.8s; } .spinnerb { animation-delay: -.65s; } .spinnerc { animation-delay: -.5s; }…"
 date = "2025-09-01"
 
 [[extra.related]]

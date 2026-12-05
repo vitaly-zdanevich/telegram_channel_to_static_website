@@ -27,17 +27,17 @@ date = "2025-04-25"
 
 [[extra.related]]
 path = "@/posts/2026-10-17-2237/index.md"
-label = "#log Still running my experiment about #porting #primeworld from…"
+label = "#log Still running my experiment about #porting #primeworld from Windows/DirectX to Linux/OpenGL, 100% on autopilot... Now it looks like a #game."
 date = "2026-10-17"
 
 [[extra.related]]
 path = "@/posts/2026-04-24-1679/index.md"
-label = "#log Still running my experiment about #porting #primeworld #gam…"
+label = "#log Still running my experiment about #porting #primeworld #game from Windows/DirectX to Linux/OpenGL, 100% on autopilot..."
 date = "2026-04-24"
 
 [[extra.related]]
 path = "@/posts/2026-04-03-1568/index.md"
-label = "#ai I asked #gemini to port #primeworld #game from Windows to Li…"
+label = "#ai I asked #gemini to port #primeworld #game from Windows to Linux, interesting if that possible... We tried #wine of course - but some problems with #lutris - because native launcher need to run…"
 date = "2026-04-03"
 +++
 

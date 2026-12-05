@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-03-12T12:18:59+00:00
-description = "building gray bricks slonim belarus year2005 Source,%D1%81%D0%BD%D1%8F%D1%82%D0%BE5%D0%B8%D1%8E%D0%BD%D1%8F2005.jpg)"
+description = "building gray bricks slonim belarus year2005 Source"
 
 [taxonomies]
 days = ["2026-03-12"]
@@ -23,7 +23,7 @@ ids = [1436]
 
 [[extra.related]]
 path = "@/posts/2026-03-12-1437/index.md"
-label = "#building #bricks #village #white #slonim #belarus #globustut #y…"
+label = "#building #bricks #village #white #slonim #belarus #globustut #year2005"
 date = "2026-03-12"
 
 [[extra.related]]

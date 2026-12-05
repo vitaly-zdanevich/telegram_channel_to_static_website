@@ -22,7 +22,7 @@ ids = [414]
 
 [[extra.related]]
 path = "@/posts/2026-07-08-2043/index.md"
-label = "#drug #transformation Как происходит трансформация зависимого, п…"
+label = "#drug #transformation Как происходит трансформация зависимого, пока никто не видит"
 date = "2026-07-08"
 
 [[extra.related]]
@@ -42,7 +42,7 @@ date = "2026-10-06"
 
 [[extra.related]]
 path = "@/posts/2026-08-02-2114/index.md"
-label = "#духота #health #powerlifting На каких витаминах ты присутствуеш…"
+label = "#духота #health #powerlifting На каких витаминах ты присутствуешь"
 date = "2026-08-02"
 +++
 

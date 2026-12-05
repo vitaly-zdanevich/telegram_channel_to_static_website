@@ -13,7 +13,7 @@ day = "2025-03-16"
 tg_url = "https://t.me/vitaly_zdanevich_chan/433"
 next_id = 434
 next_title = ""
-next_body = "#music\n#dieantwoord\nSource\")"
+next_body = "#music\n#dieantwoord\nSource"
 prev_id = 432
 prev_title = ""
 prev_body = "#animal\n#flyingsquirrel\n#love\nSource"
@@ -42,7 +42,7 @@ date = "2025-06-02"
 
 [[extra.related]]
 path = "@/posts/2025-05-11-518/index.md"
-label = "The life was quiet all around A cute little island Nice and non-…"
+label = "The life was quiet all around A cute little island Nice and non-violent But everything turned upside down When a new guy came to town We got along, he showed me ways To craft and test things That cut…"
 date = "2025-05-11"
 +++
 

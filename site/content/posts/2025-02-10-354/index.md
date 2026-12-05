@@ -37,7 +37,7 @@ date = "2025-02-22"
 
 [[extra.related]]
 path = "@/posts/2025-08-20-633/index.md"
-label = "【ORIGINAL SONG АНИМАТИК】「САХАР」 - Planya ch #music #anime #russi…"
+label = "【ORIGINAL SONG АНИМАТИК】「САХАР」 - Planya ch #music #anime #russian #sugar"
 date = "2025-08-20"
 
 [[extra.related]]

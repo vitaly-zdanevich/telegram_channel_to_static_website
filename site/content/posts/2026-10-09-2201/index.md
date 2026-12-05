@@ -22,12 +22,12 @@ ids = [2201]
 
 [[extra.related]]
 path = "@/posts/2025-09-08-657/index.md"
-label = "#golang #utf8 const s = \"สวัสดี\" fmt.Println\"Len:\", lens // Len:…"
+label = "#golang #utf8 const s = \"สวัสดี\" fmt.Println(\"Len:\", len(s)) // Len: 18"
 date = "2025-09-08"
 
 [[extra.related]]
 path = "@/posts/2026-10-09-2199/index.md"
-label = "#golang #race package main import \"fmt\" func main { var done boo…"
+label = "#golang #race package main import \"fmt\" func main() { var done bool var msg string go func() { msg = \"hello\" done = true }() for !done { } fmt.Println(msg) } Can you imagine - sometimes will be…"
 date = "2026-10-09"
 
 [[extra.related]]

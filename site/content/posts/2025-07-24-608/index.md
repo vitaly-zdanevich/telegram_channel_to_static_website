@@ -38,7 +38,7 @@ date = "2025-08-09"
 
 [[extra.related]]
 path = "@/posts/2025-06-26-587/index.md"
-label = "In 2024 to #steam were published 19000 #games, its 52 games per…"
+label = "In 2024 to #steam were published 19000 #games, its 52 games per day."
 date = "2025-06-26"
 
 [[extra.related]]

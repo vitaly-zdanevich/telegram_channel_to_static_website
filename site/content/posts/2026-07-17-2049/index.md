@@ -16,7 +16,7 @@ next_title = ""
 next_body = "#coatofarms\n#wikimediacommons\n#russianempire\nSource"
 prev_id = 2048
 prev_title = ""
-prev_body = "Created #python script that creates #shotcut #mlt #multicam project - putting video clips to correct locations (automatic mulcicam sync).\nmulticam project with clips auto-synced to a master audio recording via waveform cross-correlation · 2 stars · Languages: Python 100% · 2 commits · 1 open issues/PRs · MIT · last push 2026-07-13\")\nI was shocked that this is possible.\nMade by #claude Fable 5. Works for me.\nUsually I spend hours moving clips by milliseconds... When editing my lectures."
+prev_body = "Created #python script that creates #shotcut #mlt #multicam project - putting video clips to correct locations (automatic mulcicam sync).\nI was shocked that this is possible.\nMade by #claude Fable 5. Works for me.\nUsually I spend hours moving clips by milliseconds... When editing my lectures."
 views = 24
 ids = [2049]
 
@@ -27,12 +27,12 @@ date = "2026-11-02"
 
 [[extra.related]]
 path = "@/posts/2026-03-25-1503/index.md"
-label = "#wikipedia #wikimediacommons Пишите авторам контентов - иногда о…"
+label = "#wikipedia #wikimediacommons Пишите авторам контентов - иногда они соглашаются сделать его Creative Commons"
 date = "2026-03-25"
 
 [[extra.related]]
 path = "@/posts/2026-01-11-871/index.md"
-label = "Wow on #wikimediacommons we can write #sql, for example to get r…"
+label = "Wow on #wikimediacommons we can write #sql, for example to get red categories with files, for a specific user"
 date = "2026-01-11"
 
 [[extra.related]]
@@ -42,7 +42,7 @@ date = "2025-10-01"
 
 [[extra.related]]
 path = "@/posts/2024-06-03-50/index.md"
-label = "#gitlab: I love that it is possible to push to a repo that is no…"
+label = "#gitlab: I love that it is possible to push to a repo that is not exists yet - it will be created (private by default), and terminal will print a link to configure it. Its a dream to work for some…"
 date = "2024-06-03"
 +++
 

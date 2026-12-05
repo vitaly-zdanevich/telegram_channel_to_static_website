@@ -20,7 +20,7 @@ prev_body = "#golang\n#race\npackage main\nimport \"fmt\"\nfunc main() {\nvar do
 views = 10
 forwarded_from = "FroZi"
 forwarded_from_url = "https://t.me/aiFroZi/1310"
-forwarded_from_title = "Никогда не поздно. @Nyto4no - по всем вопросам https://t.me/FroZiwtf мой шитпост на русском. https://x.com/Fr0oZi образец амбассадора https://www.youtube.com/@FroZi-AI - мой YouTube канал. · 3 731 subscribers"
+forwarded_from_title = "Никогда не поздно. @Nyto4no - по всем вопросам https://t.me/FroZiwtf мой шитпост на русском. https://x.com/Fr0oZi образец амбассадора https://www.youtube.com/@FroZi-AI - мой YouTube канал. · 3 741 subscribers"
 ids = [2200]
 
 [[extra.related]]

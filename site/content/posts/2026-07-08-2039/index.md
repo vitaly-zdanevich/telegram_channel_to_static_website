@@ -37,7 +37,7 @@ date = "2025-03-20"
 
 [[extra.related]]
 path = "@/posts/2026-04-16-1641/index.md"
-label = "#podcast #my #health #startup #geogorgiladze Георгий Горгиладзе:…"
+label = "#podcast #my #health #startup #geogorgiladze Георгий Горгиладзе: от тяжелых болезней к выздоровлению, рекорду Гиннесса и стартапу в области HealthTech Гость из Книги Рекордов Гиннеса, который первый в…"
 date = "2026-04-16"
 +++
 

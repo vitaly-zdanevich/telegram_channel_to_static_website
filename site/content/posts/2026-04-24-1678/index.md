@@ -22,7 +22,7 @@ ids = [1678]
 
 [[extra.related]]
 path = "@/posts/2025-11-20-786/index.md"
-label = "Armies of Exigo: campaign: Fallen: 6: Teonia. Hard, victory Play…"
+label = "Armies of Exigo: campaign: Fallen: 6: Teonia. Hard, victory Playing on Linux through Lutris, Conty. Game version 1.4 #game #strategy #rts #year2004 #armiesofexigo #fallen #teonia"
 date = "2025-11-20"
 
 [[extra.related]]
@@ -32,7 +32,7 @@ date = "2024-12-11"
 
 [[extra.related]]
 path = "@/posts/2026-06-24-1856/index.md"
-label = "#armiesofexigo #tool Софт Там к софту есть инструкции но вот еще…"
+label = "#armiesofexigo #tool Софт Там к софту есть инструкции но вот еще своими словами написал в файле list.LST все пути к игровым файлам === чтобы извлечь все файлы в консоли: \"tools/ork/orkdumper/orkdec\"…"
 date = "2026-06-24"
 
 [[extra.related]]
@@ -63,3 +63,5 @@ Full: [https://youtu.be/yWdtlV74lhY](<https://youtu.be/yWdtlV74lhY> "Armies of E
 All links at <https://share.evernote.com/note/3493dc72-9910-1c46-3475-5159b37126f5>
 
 {{ youtube(id="yWdtlV74lhY") }}
+
+<figure class="wd"><figcaption><a href="https://www.wikidata.org/wiki/Q139504868">The First Seal</a> · <span class="wd-qid">Q139504868</span></figcaption><table><thead><tr><th>Property</th><th>Value</th></tr></thead><tbody><tr><td><a href="https://www.wikidata.org/wiki/Property:P31">instance of</a></td><td><a href="https://www.wikidata.org/wiki/Q1046315">level</a></td></tr><tr><td><a href="https://www.wikidata.org/wiki/Property:P155">follows</a></td><td><a href="https://www.wikidata.org/wiki/Q136881294">Teonia</a></td></tr><tr><td><a href="https://www.wikidata.org/wiki/Property:P361">part of</a></td><td><a href="https://www.wikidata.org/wiki/Q136881307">Fallen campaign in Armies of Exigo</a></td></tr><tr><td><a href="https://www.wikidata.org/wiki/Property:P6262">Fandom article ID</a></td><td>armies-of-exigo:The_First_Seal</td></tr></tbody></table></figure>

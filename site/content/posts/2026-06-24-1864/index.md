@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-06-24T20:23:58+00:00
-description = "And another bash alias: Better word movement: treat aaabbbccc as ONE word Ctrl + Left → move left by \"word\" (including underscores) Ctrl + Right → move right by \"word\" (including underscores) if [[…"
+description = "And another bash alias: Better word movement: treat aaabbbccc as ONE word Ctrl + Left → move left by \"word\" (including underscores) Ctrl + Right → move right by \"word\" (including underscores) if [[ $-…"
 
 [taxonomies]
 days = ["2026-06-24"]
@@ -23,27 +23,27 @@ ids = [1864]
 
 [[extra.related]]
 path = "@/posts/2026-06-24-1863/index.md"
-label = "My new #bash #alias bind '\"ej\": \"!#:$ e^\"' # Alt J repeats prev…"
+label = "My new #bash #alias bind '\"ej\": \"!#:$ e^\"' # Alt J repeats prev word # This is useful when, for example, you want to rename a file, # for example - to adjust it file extension. /.inputrc syntax is…"
 date = "2026-06-24"
 
 [[extra.related]]
 path = "@/posts/2026-04-25-1683/index.md"
-label = "...and another useful #bash #alias to #remove the text inside si…"
+label = "...and another useful #bash #alias to #remove the text inside single #quotes by esc-k: # Clear the content between single quotes while preserving the quotes clearinsidequotes() { local…"
 date = "2026-04-25"
 
 [[extra.related]]
 path = "@/posts/2026-04-25-1682/index.md"
-label = "My new great #bash #alias actually a #hotkey for faster #cd # Li…"
+label = "My new great #bash #alias (actually a #hotkey) for faster #cd # Like cd, but accept a path with spaces - so no quotation is needed # How to use it: paste/type a path and press Ctrl-g bind \"\"C-g\":…"
 date = "2026-04-25"
 
 [[extra.related]]
 path = "@/posts/2026-03-05-1336/index.md"
-label = "...one of my #bash aliases: to count files here: c { ls -1  wc -…"
+label = "...one of my #bash aliases: to count files here: c() { ls -1 | wc -l # count files here history -d \"$(history 1 | awk '{print $1}')\" # delete from history }"
 date = "2026-03-05"
 
 [[extra.related]]
 path = "@/posts/2026-03-05-1334/index.md"
-label = "#bash I love #cli, scripts, and sometimes I want my script to ac…"
+label = "#bash I love #cli, scripts, and sometimes I want my script to accept an argument that is the same as the folder name. How to pass that current folder name to the script? upload.py file.pdf --category…"
 date = "2026-03-05"
 +++
 

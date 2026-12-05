@@ -23,12 +23,12 @@ ids = [1309, 1310, 1311, 1312, 1313, 1314, 1315, 1316, 1317, 1318]
 
 [[extra.related]]
 path = "@/posts/2026-03-07-1350/index.md"
-label = "#cementery #abandone #belarus #globustut #year2005 Source,%D1%81…"
+label = "#cementery #abandone #belarus #globustut #year2005"
 date = "2026-03-07"
 
 [[extra.related]]
 path = "@/posts/2026-03-16-1475/index.md"
-label = "#abandone #belarus #globustut #year2005 Source,%D1%81%D0%BD%D1%8…"
+label = "#abandone #belarus #globustut #year2005"
 date = "2026-03-16"
 
 [[extra.related]]

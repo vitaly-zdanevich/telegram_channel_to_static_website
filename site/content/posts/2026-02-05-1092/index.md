@@ -22,7 +22,7 @@ ids = [1092]
 
 [[extra.related]]
 path = "@/posts/2026-11-29-2303/index.md"
-label = "I did the #plugin for #audacity: export without reencoding - thr…"
+label = "I did the #plugin for #audacity: export without reencoding - through #ffmpeg"
 date = "2026-11-29"
 +++
 

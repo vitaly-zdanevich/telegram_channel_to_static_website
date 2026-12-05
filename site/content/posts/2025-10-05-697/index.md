@@ -17,7 +17,7 @@ next_title = ""
 next_body = "#map\n#hitler, #stalin, #trotsky, #freud & Franz Joseph All Lived Within A Couple Of Miles Of Each Other On The Eve Of WW1\nSource\nSource B"
 prev_id = 696
 prev_title = ""
-prev_body = "#film\n#scifi\nLove, Death & Robots: fan mashup of s1ep7 Beyond the Aquila Rift\nSource ❤️☠️🤖\")"
+prev_body = "#film\n#scifi\nLove, Death & Robots: fan mashup of s1ep7 Beyond the Aquila Rift\nSource"
 views = 25
 ids = [697]
 
@@ -43,7 +43,7 @@ date = "2025-09-10"
 
 [[extra.related]]
 path = "@/posts/2026-01-18-891/index.md"
-label = "#belarus #population #village Source#%D0%9D%D0%B0%D1%81%D0%B5%D0…"
+label = "#belarus #population #village"
 date = "2026-01-18"
 +++
 

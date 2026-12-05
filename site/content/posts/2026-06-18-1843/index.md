@@ -28,7 +28,7 @@ date = "2024-12-11"
 
 [[extra.related]]
 path = "@/posts/2026-02-04-1081/index.md"
-label = "#preservation #belarus geo block I uploaded a lot from to Common…"
+label = "#preservation #belarus geo block I uploaded a lot from to Commons, and will continue."
 date = "2026-02-04"
 
 [[extra.related]]

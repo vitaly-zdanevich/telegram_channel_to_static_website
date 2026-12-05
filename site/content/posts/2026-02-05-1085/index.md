@@ -23,7 +23,7 @@ ids = [1085, 1086]
 
 [[extra.related]]
 path = "@/posts/2026-01-18-892/index.md"
-label = "Storing my configs in #git #gitlab, because its open - #github i…"
+label = "Storing my configs in #git (#gitlab, because its open - #github is not). Dozens of repos. I recommend you. And I love that Gitlab creates a repo if it does not exist, private by default - so I can…"
 date = "2026-01-18"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2026-07-28"
 
 [[extra.related]]
 path = "@/posts/2026-05-15-1761/index.md"
-label = "I love #ci so much that for the first time I depleted free 400 m…"
+label = "I love #ci so much that for the first time I depleted free 400 minutes per month, on #gitlab, on my FOSS non-commercial projects."
 date = "2026-05-15"
 +++
 

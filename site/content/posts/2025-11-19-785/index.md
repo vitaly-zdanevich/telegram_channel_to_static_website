@@ -23,7 +23,7 @@ ids = [785]
 
 [[extra.related]]
 path = "@/posts/2025-11-21-788/index.md"
-label = "#webdesign #webdesigndark #webdesigndarkblue #webdesigngame #vis…"
+label = "#webdesign #webdesigndark #webdesigndarkblue #webdesigngame #visualnovel"
 date = "2025-11-21"
 
 [[extra.related]]

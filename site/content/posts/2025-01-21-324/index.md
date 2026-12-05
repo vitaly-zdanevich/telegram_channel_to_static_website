@@ -21,7 +21,7 @@ prev_body = "#girl"
 views = 43
 forwarded_from = "∏ρØƒuñçτØρ Øπτµç∑ | 👁‍🗨››››"
 forwarded_from_url = "https://t.me/profunctor_io/6912"
-forwarded_from_title = "[профyнктор òптикс] КАНАЛ С ВАКАНСИЯМИ: @profunctor_jobs ПРЕДЛОЖКА: @pfoptix_bot ШАБЛОНЫ: @profunctor_templates «Эпицентр интернет-культуры в данный момент» © · 38 786 subscribers"
+forwarded_from_title = "[профyнктор òптикс] КАНАЛ С ВАКАНСИЯМИ: @profunctor_jobs ПРЕДЛОЖКА: @pfoptix_bot ШАБЛОНЫ: @profunctor_templates «Эпицентр интернет-культуры в данный момент» © · 38 781 subscribers"
 ids = [324, 325]
 +++
 

@@ -25,7 +25,7 @@ ids = [7]
 <https://www.reddit.com/r/tifu>  
 <https://www.reddit.com/r/belarus>  
 
-<https://en.wikipedia.org/wiki/Aaron_Swartz>  
+[https://en.wikipedia.org/wiki/Aaron_Swartz](<https://en.wikipedia.org/wiki/Aaron_Swartz> "Aaron Hillel Swartz (November 8, 1986 – January 11, 2013), also known as AaronSw, was an American computer programmer, entrepreneur, writer, political organizer, and Internet hacktivist. As a programmer, Swartz helped develop the web feed format RSS; the technical architecture for Creative Common…")  
 <https://en.wikipedia.org/wiki/JSTOR>  
 <https://en.wikipedia.org/wiki/Sci-Hub>  
 <https://en.wikipedia.org/wiki/Stop_Online_Piracy_Act>  

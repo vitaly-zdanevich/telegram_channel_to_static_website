@@ -22,7 +22,7 @@ ids = [2100]
 
 [[extra.related]]
 path = "@/posts/2026-07-08-2043/index.md"
-label = "#drug #transformation Как происходит трансформация зависимого, п…"
+label = "#drug #transformation Как происходит трансформация зависимого, пока никто не видит"
 date = "2026-07-08"
 
 [[extra.related]]

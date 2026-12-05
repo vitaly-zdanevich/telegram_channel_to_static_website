@@ -22,12 +22,12 @@ ids = [375]
 
 [[extra.related]]
 path = "@/posts/2026-05-31-1802/index.md"
-label = "With #llm I added 1920x1200 to #armiesofexigo #game And increase…"
+label = "With #llm I added 1920x1200 to #armiesofexigo #game And increased the #camera range."
 date = "2026-05-31"
 
 [[extra.related]]
 path = "@/posts/2025-11-20-786/index.md"
-label = "Armies of Exigo: campaign: Fallen: 6: Teonia. Hard, victory Play…"
+label = "Armies of Exigo: campaign: Fallen: 6: Teonia. Hard, victory Playing on Linux through Lutris, Conty. Game version 1.4 #game #strategy #rts #year2004 #armiesofexigo #fallen #teonia"
 date = "2025-11-20"
 
 [[extra.related]]

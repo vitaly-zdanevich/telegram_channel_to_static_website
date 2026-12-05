@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2025-08-12T02:18:31+00:00
-description = "moneymuseum money rubles Source02.jpg)"
+description = "moneymuseum money rubles Source"
 
 [taxonomies]
 days = ["2025-08-12"]
@@ -28,7 +28,7 @@ date = "2025-08-12"
 
 [[extra.related]]
 path = "@/posts/2025-08-09-619/index.md"
-label = "Returned to uploading of artifacts from moneymuseum.by, through…"
+label = "Returned to uploading of artifacts from moneymuseum.by, through my new web extension, and again - sometime I see the beauty #money #moneymuseum"
 date = "2025-08-09"
 
 [[extra.related]]

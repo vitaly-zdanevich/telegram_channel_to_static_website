@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-02-28T09:10:45+00:00
-description = "woodencart village rural belarus globustut year2005 Source,%D0%BD%D0%B0%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BA%D0%BE%D1%81%D1%82%D0%B5%D0%BB%D0%B0,%D1%81%D0%BD%D1%8F%D1%82%D0%BE7%D0%BC%D0%B0%D1%8F2…"
+description = "woodencart village rural belarus globustut year2005 Source"
 
 [taxonomies]
 days = ["2026-02-28"]
@@ -17,7 +17,7 @@ next_title = ""
 next_body = "#monument\n#bird\n#eagle\n#belarus\n#globustut\n#year2005\nSource"
 prev_id = 1258
 prev_title = ""
-prev_body = "#cross\n#monument\n#belarus\n#globustut\n#year2005\nSource,%D1%81%D0%BD%D1%8F%D1%82%D0%BE7%D0%BC%D0%B0%D1%8F2005.jpg)"
+prev_body = "#cross\n#monument\n#belarus\n#globustut\n#year2005\nSource"
 views = 5
 ids = [1259]
 

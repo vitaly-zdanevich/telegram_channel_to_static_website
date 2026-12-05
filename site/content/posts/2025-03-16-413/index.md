@@ -22,7 +22,7 @@ ids = [413]
 
 [[extra.related]]
 path = "@/posts/2026-10-10-2209/index.md"
-label = "#job #jobinterview #caffee #psy #trauma #russian By lutchak1, so…"
+label = "#job #jobinterview #caffee #psy #trauma #russian By lutchak1, source"
 date = "2026-10-10"
 +++
 

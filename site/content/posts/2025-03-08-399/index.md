@@ -22,7 +22,7 @@ ids = [399]
 
 [[extra.related]]
 path = "@/posts/2025-07-27-613/index.md"
-label = "#arsenmarkaryan #hairs В волосах первородная космическая сила. Л…"
+label = "#arsenmarkaryan #hairs В волосах первородная космическая сила. Лысых пророков, или коротко стриженных, не бывало."
 date = "2025-07-27"
 
 [[extra.related]]

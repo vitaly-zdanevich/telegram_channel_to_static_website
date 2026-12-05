@@ -28,7 +28,7 @@ date = "2025-05-10"
 
 [[extra.related]]
 path = "@/posts/2026-05-16-1765/index.md"
-label = "#bilibili verification with 100 questions - to be able to leave…"
+label = "#bilibili verification with 100 questions - to be able to leave comments"
 date = "2026-05-16"
 
 [[extra.related]]

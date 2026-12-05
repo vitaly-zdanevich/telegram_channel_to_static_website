@@ -28,7 +28,7 @@ date = "2026-03-01"
 
 [[extra.related]]
 path = "@/posts/2026-02-28-1258/index.md"
-label = "#cross #monument #belarus #globustut #year2005 Source,%D1%81%D0%…"
+label = "#cross #monument #belarus #globustut #year2005"
 date = "2026-02-28"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2026-01-21"
 
 [[extra.related]]
 path = "@/posts/2026-03-29-1521/index.md"
-label = "#cementery #virginmary #blue #monument #belarus #ивашковцы #glob…"
+label = "#cementery #virginmary #blue #monument #belarus #ивашковцы #globustut #year2005"
 date = "2026-03-29"
 +++
 

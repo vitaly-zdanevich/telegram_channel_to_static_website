@@ -23,12 +23,12 @@ ids = [2045]
 
 [[extra.related]]
 path = "@/posts/2025-08-20-631/index.md"
-label = "Percent of people who think their culture is superior to others…"
+label = "Percent of people who think their culture is superior to others #map #culture #sakartvelo"
 date = "2025-08-20"
 
 [[extra.related]]
 path = "@/posts/2026-10-12-2213/index.md"
-label = "#bump is a #chat and a #map #googlemap #app, with outstanding st…"
+label = "#bump is a #chat and a #map (#googlemap) #app, with outstanding style"
 date = "2026-10-12"
 
 [[extra.related]]

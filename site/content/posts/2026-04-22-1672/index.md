@@ -28,7 +28,7 @@ date = "2026-11-02"
 
 [[extra.related]]
 path = "@/posts/2026-06-24-1856/index.md"
-label = "#armiesofexigo #tool Софт Там к софту есть инструкции но вот еще…"
+label = "#armiesofexigo #tool Софт Там к софту есть инструкции но вот еще своими словами написал в файле list.LST все пути к игровым файлам === чтобы извлечь все файлы в консоли: \"tools/ork/orkdumper/orkdec\"…"
 date = "2026-06-24"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2026-06-19"
 
 [[extra.related]]
 path = "@/posts/2025-10-28-729/index.md"
-label = "I continue to write my script for importing ratings from #metacr…"
+label = "I continue to write my script for importing ratings from #metacritic reviewers, creating #wikidata items for sites that no longer exists, and trying to download these dead sites from web.archive.org…"
 date = "2025-10-28"
 +++
 

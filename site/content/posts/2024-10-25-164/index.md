@@ -22,7 +22,7 @@ ids = [164]
 
 [[extra.related]]
 path = "@/posts/2024-07-18-92/index.md"
-label = "Guess the output #javascript const obj4 = { name: \"obj4\", getThi…"
+label = "Guess the output #javascript const obj4 = { name: \"obj4\", getThis() { return this; }, }; const obj5 = { name: \"obj5\" }; obj5.getThis = obj4.getThis; console.log(obj5.getThis());"
 date = "2024-07-18"
 +++
 

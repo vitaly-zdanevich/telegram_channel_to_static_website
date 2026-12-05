@@ -27,12 +27,12 @@ date = "2026-10-08"
 
 [[extra.related]]
 path = "@/posts/2026-06-24-1853/index.md"
-label = "#llm wow of today 1 Fixed broken audio recording - when the iPho…"
+label = "#llm wow of today 1) Fixed broken audio recording - when the iPhone turned off 2) I put this audio to the #shotcut video editor - and said - sync cuts and keyframe dots"
 date = "2026-06-24"
 
 [[extra.related]]
 path = "@/posts/2026-06-05-1805/index.md"
-label = "My yet another project: @wikipediaunofficialbot Built with #llm…"
+label = "My yet another project: @wikipediaunofficialbot Built with #llm #gpt 5.5 xhigh"
 date = "2026-06-05"
 
 [[extra.related]]
@@ -42,7 +42,7 @@ date = "2026-05-25"
 
 [[extra.related]]
 path = "@/posts/2026-05-18-1779/index.md"
-label = "--- /home/vitaly/.gemini/tmp/prime-world/chats -----------------…"
+label = "--- /home/vitaly/.gemini/tmp/prime-world/chats ---------------------------------------------------------------------------------------------------------------------------------------------------------…"
 date = "2026-05-18"
 +++
 

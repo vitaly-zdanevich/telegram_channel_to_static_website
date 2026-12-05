@@ -23,7 +23,7 @@ ids = [1081]
 
 [[extra.related]]
 path = "@/posts/2025-07-04-595/index.md"
-label = "#preservation #belarus #library #science Для меня было открытием…"
+label = "#preservation #belarus #library #science Для меня было открытием, что абсолютное большинство научных материалов до сих пор не в сети. Я работал в Центральной научной библиотеке Академии наук и понял,…"
 date = "2025-07-04"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2026-01-08"
 
 [[extra.related]]
 path = "@/posts/2026-10-15-2230/index.md"
-label = "I spent a lot of time uploading from moneymuseum.by you can open…"
+label = "I spent a lot of time uploading from moneymuseum.by (you can open this website only from Belarus - also a good case about #preservation, right?) to #commons, and yesterday I tried #llm GPT-6-Astra -…"
 date = "2026-10-15"
 +++
 

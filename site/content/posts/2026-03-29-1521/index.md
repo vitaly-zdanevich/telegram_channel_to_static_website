@@ -23,7 +23,7 @@ ids = [1521]
 
 [[extra.related]]
 path = "@/posts/2026-01-21-924/index.md"
-label = "#belarus #monument #christianity #virginmary #nature #village #y…"
+label = "#belarus #monument #christianity #virginmary #nature #village #year2005 #globustut"
 date = "2026-01-21"
 
 [[extra.related]]
@@ -38,12 +38,12 @@ date = "2026-03-08"
 
 [[extra.related]]
 path = "@/posts/2026-02-28-1255/index.md"
-label = "#cementery #belarus #globustut #year2005 Source,%D1%81%D0%BD%D1%…"
+label = "#cementery #belarus #globustut #year2005"
 date = "2026-02-28"
 
 [[extra.related]]
 path = "@/posts/2026-02-28-1248/index.md"
-label = "#cementery #belarus #globustut #year2005 Source,%D1%81%D0%BD%D1%…"
+label = "#cementery #belarus #globustut #year2005"
 date = "2026-02-28"
 +++
 

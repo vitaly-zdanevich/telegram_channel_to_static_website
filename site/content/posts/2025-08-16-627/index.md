@@ -16,7 +16,7 @@ next_title = ""
 next_body = "On January 29, 2015, about 15 years after the original release of Heroes of Might & Magic III, Ubisoft released a new high-definition version of the game compatible with PCs as well as Android and iOS tablets. The expansion packs were not included because the source code for those releases was lost\n#game\n#heroes\n#archiving\n#lost"
 prev_id = 626
 prev_title = ""
-prev_body = "#moneymuseum\n#money\n#rubles\nSource02.jpg)"
+prev_body = "#moneymuseum\n#money\n#rubles\nSource"
 views = 39
 ids = [627, 628]
 
@@ -27,7 +27,7 @@ date = "2026-04-25"
 
 [[extra.related]]
 path = "@/posts/2026-04-25-1684/index.md"
-label = "#quote #book #ночьвлиссабоне #ремарк – Я тоже. В ту пору я вконе…"
+label = "#quote #book #ночьвлиссабоне #ремарк – Я тоже. В ту пору я вконец пал духом. Накануне Мюнхенского соглашения. Агония страха. Я еще автоматически прятался и защищался, но уже поставил точку. Будет…"
 date = "2026-04-25"
 
 [[extra.related]]
@@ -42,7 +42,7 @@ date = "2026-05-17"
 
 [[extra.related]]
 path = "@/posts/2025-11-13-776/index.md"
-label = "#quote #kindzadza Фильм был изначально запланирован как двухсери…"
+label = "#quote #kindzadza Фильм был изначально запланирован как двухсерийный. Однако, когда он был снят, режиссёру Г. Данелии показалось, что в фильме есть длинноты, которые он сократил. В итоге получилась…"
 date = "2025-11-13"
 +++
 

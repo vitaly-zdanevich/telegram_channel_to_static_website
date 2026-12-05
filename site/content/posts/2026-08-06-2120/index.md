@@ -23,7 +23,7 @@ ids = [2120]
 
 [[extra.related]]
 path = "@/posts/2026-08-09-2139/index.md"
-label = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, Яндек…"
+label = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, ЯндексМузыки, аудиокниг, радио Лёгкий аудио плеер с подписками из разных источников, плейлистами, фингерпринтингом на MusicBrainz, локальными…"
 date = "2026-08-09"
 
 [[extra.related]]
@@ -33,7 +33,7 @@ date = "2026-11-02"
 
 [[extra.related]]
 path = "@/posts/2025-10-28-729/index.md"
-label = "I continue to write my script for importing ratings from #metacr…"
+label = "I continue to write my script for importing ratings from #metacritic reviewers, creating #wikidata items for sites that no longer exists, and trying to download these dead sites from web.archive.org…"
 date = "2025-10-28"
 
 [[extra.related]]

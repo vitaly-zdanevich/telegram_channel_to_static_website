@@ -38,7 +38,7 @@ date = "2026-09-16"
 
 [[extra.related]]
 path = "@/posts/2026-02-18-1116/index.md"
-label = "#pain #ad #event #sergeykulinkovich The old one Унижение и боль…"
+label = "#pain #ad #event #sergeykulinkovich The old one Унижение и боль Семинар-исповедь Сергея Кулинковича о том, как светлые на первый взгляд идеи с треском проваливались и тянули на дно проект за проектом."
 date = "2026-02-18"
 
 [[extra.related]]

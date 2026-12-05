@@ -22,12 +22,12 @@ ids = [2161]
 
 [[extra.related]]
 path = "@/posts/2026-09-18-2160/index.md"
-label = "#love #anime #mightynein #nottthebrave Caleb Widogast Brings Fru…"
+label = "#love #anime #mightynein #nottthebrave Caleb Widogast Brings Frumpkin Back"
 date = "2026-09-18"
 
 [[extra.related]]
 path = "@/posts/2026-09-18-2159/index.md"
-label = "#love #anime #mightynein #nottthebrave Nott Being Caleb’s Mom -…"
+label = "#love #anime #mightynein #nottthebrave Nott Being Caleb’s Mom - (S1E5)"
 date = "2026-09-18"
 
 [[extra.related]]

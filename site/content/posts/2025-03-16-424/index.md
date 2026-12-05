@@ -22,7 +22,7 @@ ids = [424]
 
 [[extra.related]]
 path = "@/posts/2026-09-21-2171/index.md"
-label = "#mem #train #mouth #china #music: Бошки дымятся by Элджей. By an…"
+label = "#mem #train #mouth #china #music: Бошки дымятся by Элджей. By anelamangeldi, source"
 date = "2026-09-21"
 
 [[extra.related]]
@@ -32,7 +32,7 @@ date = "2025-03-16"
 
 [[extra.related]]
 path = "@/posts/2026-04-16-1641/index.md"
-label = "#podcast #my #health #startup #geogorgiladze Георгий Горгиладзе:…"
+label = "#podcast #my #health #startup #geogorgiladze Георгий Горгиладзе: от тяжелых болезней к выздоровлению, рекорду Гиннесса и стартапу в области HealthTech Гость из Книги Рекордов Гиннеса, который первый в…"
 date = "2026-04-16"
 
 [[extra.related]]
@@ -42,7 +42,7 @@ date = "2025-06-02"
 
 [[extra.related]]
 path = "@/posts/2025-05-11-518/index.md"
-label = "The life was quiet all around A cute little island Nice and non-…"
+label = "The life was quiet all around A cute little island Nice and non-violent But everything turned upside down When a new guy came to town We got along, he showed me ways To craft and test things That cut…"
 date = "2025-05-11"
 +++
 

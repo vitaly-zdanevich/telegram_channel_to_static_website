@@ -23,7 +23,7 @@ ids = [549]
 
 [[extra.related]]
 path = "@/posts/2026-06-15-1832/index.md"
-label = "When #css is minified - so what can I do with that : Leave comme…"
+label = "When #css is minified - so what can I do with that :( Leave comments in such #userstyle"
 date = "2026-06-15"
 
 [[extra.related]]
@@ -38,7 +38,7 @@ date = "2025-07-25"
 
 [[extra.related]]
 path = "@/posts/2025-06-04-548/index.md"
-label = "New small project: #python script for #gthumb or other software,…"
+label = "New small project: #python script for #gthumb (or other software, even standalone CLI) that read EXIF GPS and open #openstreetmap"
 date = "2025-06-04"
 
 [[extra.related]]

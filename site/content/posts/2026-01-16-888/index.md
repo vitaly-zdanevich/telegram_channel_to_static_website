@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-01-16T19:34:56+00:00
-description = "sql quarry globustut commons: red category links with one or more files from a specific user SELECT CONCAT(' REPLACE(cl.clto, ' ', '')) AS categoryurl, COUNT() AS filecount FROM page p JOIN image i…"
+description = "sql quarry globustut commons: red category links with one or more files from a specific user SELECT CONCAT(' REPLACE(cl.clto, ' ', '')) AS categoryurl, COUNT() AS filecount FROM page p JOIN image i ON…"
 
 [taxonomies]
 days = ["2026-01-16"]
@@ -23,7 +23,7 @@ ids = [888]
 
 [[extra.related]]
 path = "@/posts/2026-01-16-886/index.md"
-label = "#sql #quarry #globustut #commons: files from a specific user in…"
+label = "#sql #quarry #globustut #commons: files from a specific user in a non-existing categories, #sql: sql SELECT imgname, clto AS missingcategory FROM image JOIN actor ON actorid = imgactor JOIN page ON…"
 date = "2026-01-16"
 
 [[extra.related]]

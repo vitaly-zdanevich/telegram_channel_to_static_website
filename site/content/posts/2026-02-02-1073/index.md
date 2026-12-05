@@ -34,7 +34,7 @@ date = "2024-11-25"
 
 [[extra.related]]
 path = "@/posts/2026-03-25-1503/index.md"
-label = "#wikipedia #wikimediacommons Пишите авторам контентов - иногда о…"
+label = "#wikipedia #wikimediacommons Пишите авторам контентов - иногда они соглашаются сделать его Creative Commons"
 date = "2026-03-25"
 
 [[extra.related]]

@@ -28,12 +28,12 @@ date = "2026-02-01"
 
 [[extra.related]]
 path = "@/posts/2026-04-11-1622/index.md"
-label = "Про #викиданные/#wikidata открытая база данных на #SPARQL, #wiki…"
+label = "Про #викиданные/#wikidata (открытая база данных на #SPARQL), #wikimedia, #wikipedia Моя #лекция/митап в #laboratorybar (это бар в #batumi). Все линки на видео"
 date = "2026-04-11"
 
 [[extra.related]]
 path = "@/posts/2025-10-28-729/index.md"
-label = "I continue to write my script for importing ratings from #metacr…"
+label = "I continue to write my script for importing ratings from #metacritic reviewers, creating #wikidata items for sites that no longer exists, and trying to download these dead sites from web.archive.org…"
 date = "2025-10-28"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2025-10-01"
 
 [[extra.related]]
 path = "@/posts/2024-06-03-50/index.md"
-label = "#gitlab: I love that it is possible to push to a repo that is no…"
+label = "#gitlab: I love that it is possible to push to a repo that is not exists yet - it will be created (private by default), and terminal will print a link to configure it. Its a dream to work for some…"
 date = "2024-06-03"
 +++
 

@@ -22,7 +22,7 @@ ids = [475, 476]
 
 [[extra.related]]
 path = "@/posts/2022-03-02-5/index.md"
-label = "#podcast Не влазит в сообщение с подкастом выше. Про информацион…"
+label = "#podcast Не влазит в сообщение с подкастом выше. Про информационные технологии, хакеров, минский Хакерспейс, открытый софт, блокчейн и криптовалюты и Биткоин, буддизм, БГУИР, открытые данные…"
 date = "2022-03-02"
 
 [[extra.related]]
@@ -32,12 +32,12 @@ date = "2026-04-16"
 
 [[extra.related]]
 path = "@/posts/2026-04-16-1641/index.md"
-label = "#podcast #my #health #startup #geogorgiladze Георгий Горгиладзе:…"
+label = "#podcast #my #health #startup #geogorgiladze Георгий Горгиладзе: от тяжелых болезней к выздоровлению, рекорду Гиннесса и стартапу в области HealthTech Гость из Книги Рекордов Гиннеса, который первый в…"
 date = "2026-04-16"
 
 [[extra.related]]
 path = "@/posts/2026-10-12-2212/index.md"
-label = "Status update about my \"media center\" Youta TUI audio player for…"
+label = "Status update about my \"media center\" Youta (TUI audio player for Youtube and other sources). It was a productive few months about this project that I love. With #llm - the development is so fast. Its…"
 date = "2026-10-12"
 +++
 

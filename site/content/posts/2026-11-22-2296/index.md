@@ -18,7 +18,7 @@ next_body = "#нагенерыши\nЗаготовка, скорее конце�
 prev_id = 2295
 prev_title = ""
 prev_body = "#tbilisi\n#dayoflife\n#russian\n#art\nBy sergeyprihodko, source"
-views = 13
+views = 14
 ids = [2296]
 +++
 

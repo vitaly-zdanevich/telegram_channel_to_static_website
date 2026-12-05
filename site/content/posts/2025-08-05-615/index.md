@@ -38,12 +38,12 @@ date = "2025-08-05"
 
 [[extra.related]]
 path = "@/posts/2025-07-12-596/index.md"
-label = "My another #userscript: small toggle for #darkmode on #stackexch…"
+label = "My another #userscript: small toggle for #darkmode on #stackexchange // ==UserScript== // @name StackExchange dark mode work-in-progress // @version 2025july4 // @description From // @author…"
 date = "2025-07-12"
 
 [[extra.related]]
 path = "@/posts/2026-02-27-1201/index.md"
-label = "#googledocs: #ai is integrated, but not the #darkmode If you do…"
+label = "#googledocs: #ai is integrated, but not the #darkmode If you do not know about this #css property"
 date = "2026-02-27"
 +++
 

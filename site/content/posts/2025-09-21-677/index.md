@@ -32,7 +32,7 @@ date = "2025-09-21"
 
 [[extra.related]]
 path = "@/posts/2025-09-21-680/index.md"
-label = "#film #thefountain #darrenaronofsky #inquisitor #pain #torture #…"
+label = "#film #thefountain #darrenaronofsky #inquisitor #pain #torture #christianity"
 date = "2025-09-21"
 
 [[extra.related]]

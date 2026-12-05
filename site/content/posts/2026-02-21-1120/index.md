@@ -23,17 +23,17 @@ ids = [1120]
 
 [[extra.related]]
 path = "@/posts/2026-02-08-1100/index.md"
-label = "#ai Trying #codex to organize scans - to create a folder for eve…"
+label = "#ai Trying #codex to organize scans - to create a folder for every newspaper issue, result is not very good - mistakes and slow"
 date = "2026-02-08"
 
 [[extra.related]]
 path = "@/posts/2026-04-27-1687/index.md"
-label = "#my #evernote #telegrambot #awslambda #ai #codex #gpt5 Article a…"
+label = "#my #evernote #telegrambot #awslambda #ai #codex #gpt5 Article about it"
 date = "2026-04-27"
 
 [[extra.related]]
 path = "@/posts/2026-05-06-1745/index.md"
-label = "My another hobby project, made with #llm / #codex: converter of…"
+label = "My another hobby project, made with #llm / #codex: converter of #wikipedia dumps into #man / #roff format, on #rust (because I love performance): for a #terminal, #offline reading. #love it, still…"
 date = "2026-05-06"
 
 [[extra.related]]
@@ -50,6 +50,6 @@ date = "2026-01-24"
 {{ tag(t="ai") }}  
 {{ tag(t="codex") }}  
 
-{{ tag(t="love") }} [Codex](<https://github.com/openai/codex> "Lightweight coding agent that runs in your terminal · 137274 stars · Languages: Rust 97%, Python 2%, Starlark 0% · 14650 commits · 21741 forks · 29452 open issues/PRs · Apache-2.0 · last push 2026-12-04"), using it almost every day, recently solved a few long lasting technical problems thanks to him.
+{{ tag(t="love") }} [Codex](<https://github.com/openai/codex> "Lightweight coding agent that runs in your terminal · 137396 stars · Languages: Rust 98%, Python 2%, Starlark 0% · 14728 commits · 21768 forks · 29606 open issues/PRs · Apache-2.0 · last push 2026-12-05"), using it almost every day, recently solved a few long lasting technical problems thanks to him.
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1120-5244641018655740008.jpg") }}

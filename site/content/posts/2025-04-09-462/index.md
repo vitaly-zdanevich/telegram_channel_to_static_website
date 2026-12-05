@@ -33,12 +33,12 @@ date = "2025-11-10"
 
 [[extra.related]]
 path = "@/posts/2025-11-10-756/index.md"
-label = "#painting #bible #gustavedore The Bible panorama, or The Holy Sc…"
+label = "#painting #bible #gustavedore The Bible panorama, or The Holy Scriptures in picture and story"
 date = "2025-11-10"
 
 [[extra.related]]
 path = "@/posts/2025-11-10-755/index.md"
-label = "#painting #bible #gustavedore #year1891 The Bible panorama, or T…"
+label = "#painting #bible #gustavedore #year1891 The Bible panorama, or The Holy Scriptures in picture and story (1891)"
 date = "2025-11-10"
 
 [[extra.related]]

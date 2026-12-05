@@ -43,7 +43,7 @@ date = "2025-06-16"
 
 [[extra.related]]
 path = "@/posts/2024-11-27-202/index.md"
-label = "My #photo from 2012, for the defunct website of naked #cats #eye…"
+label = "My #photo from 2012, for the defunct website of naked #cats #eyes"
 date = "2024-11-27"
 +++
 

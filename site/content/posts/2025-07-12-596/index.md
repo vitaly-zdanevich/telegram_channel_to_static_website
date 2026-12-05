@@ -42,7 +42,7 @@ date = "2025-08-05"
 
 [[extra.related]]
 path = "@/posts/2026-08-09-2121/index.md"
-label = "My new #project: #userscript for #instagram for likes page - to…"
+label = "My new #project: #userscript for #instagram for likes page - to be able to play here, and download. This is interesting that many web services from rich companies - are still in a poor quality,…"
 date = "2026-08-09"
 +++
 

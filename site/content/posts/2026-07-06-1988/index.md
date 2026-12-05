@@ -23,7 +23,7 @@ ids = [1988, 1989]
 
 [[extra.related]]
 path = "@/posts/2026-07-06-1990/index.md"
-label = "#belarus #юровичи #photo #abandone #abandonedchurch #jesus #year…"
+label = "#belarus #юровичи #photo #abandone #abandonedchurch #jesus #year2005 #globustut"
 date = "2026-07-06"
 
 [[extra.related]]

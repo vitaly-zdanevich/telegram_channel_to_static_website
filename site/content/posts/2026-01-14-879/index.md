@@ -23,7 +23,7 @@ ids = [879, 880, 881, 882, 883, 884]
 
 [[extra.related]]
 path = "@/posts/2026-01-28-955/index.md"
-label = "#belarus #architecture #castle #winter #марьинагорка #year2005 #…"
+label = "#belarus #architecture #castle #winter #марьинагорка #year2005 #globustut From"
 date = "2026-01-28"
 
 [[extra.related]]

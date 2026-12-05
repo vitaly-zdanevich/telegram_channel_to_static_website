@@ -13,7 +13,7 @@ day = "2026-08-09"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2138"
 next_id = 2139
 next_title = ""
-next_body = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, ЯндексМузыки, аудиокниг, радио\nЛёгкий аудио плеер с подписками из разных источников, плейлистами, фингерпринтингом на MusicBrainz, локальными заметками, Викиданными, скачиваниями - кому надо - можно собрать только с нужными функциями.\nНа выходе - если /.config/youta/ под гитом - пушит, без токенов.\nTUI audio player for YouTube (also Music) through yt-dlp, Bandcamp, Apple Podcasts and RSS, with local… · 14 stars · Languages: Rust 95%, JavaScript 2%, TypeScript 2% · 594 commits · 1 fork · 7 open issues/PRs · MIT · last push 2026-11-28\")\nВсе линки\n#my\n#лекция\n#batumi\n#friendsbar\n#youta\n#tui\n#youtube\n#yandexmusic\n#filemanager\n#offline\n#wikidata\n#ffprobe\n#acoustid\n#musicbrainz\n#lastfm\n#bandcamp\n#radio\n#llm\n#codex\n#gpt\n#oldhardware\n#rust\nYouTube"
+next_body = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, ЯндексМузыки, аудиокниг, радио\nЛёгкий аудио плеер с подписками из разных источников, плейлистами, фингерпринтингом на MusicBrainz, локальными заметками, Викиданными, скачиваниями - кому надо - можно собрать только с нужными функциями.\nНа выходе - если /.config/youta/ под гитом - пушит, без токенов.\nВсе линки\n#my\n#лекция\n#batumi\n#friendsbar\n#youta\n#tui\n#youtube\n#yandexmusic\n#filemanager\n#offline\n#wikidata\n#ffprobe\n#acoustid\n#musicbrainz\n#lastfm\n#bandcamp\n#radio\n#llm\n#codex\n#gpt\n#oldhardware\n#rust\nYouTube"
 prev_id = 2137
 prev_title = ""
 prev_body = "#sound\n#food\n#poor\nSource"
@@ -37,7 +37,7 @@ date = "2026-01-20"
 
 [[extra.related]]
 path = "@/posts/2026-01-21-924/index.md"
-label = "#belarus #monument #christianity #virginmary #nature #village #y…"
+label = "#belarus #monument #christianity #virginmary #nature #village #year2005 #globustut"
 date = "2026-01-21"
 
 [[extra.related]]

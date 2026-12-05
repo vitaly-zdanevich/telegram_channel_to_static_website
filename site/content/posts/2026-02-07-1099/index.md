@@ -28,7 +28,7 @@ date = "2024-12-22"
 
 [[extra.related]]
 path = "@/posts/2026-10-13-2227/index.md"
-label = "#toy #craft #love Source Elly Vishnevsky www.vishnya.etsy.com ww…"
+label = "#toy #craft #love Source Elly Vishnevsky www.vishnya.etsy.com www.vishnya.com"
 date = "2026-10-13"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2026-09-16"
 
 [[extra.related]]
 path = "@/posts/2026-06-27-1868/index.md"
-label = "#love #toy #breakup Eсли тяжело засыпать одному - можно обнимать…"
+label = "#love #toy #breakup Eсли тяжело засыпать одному - можно обнимать кота-батота, представляя что это близкий человек - так засыпать спокойнее."
 date = "2026-06-27"
 +++
 

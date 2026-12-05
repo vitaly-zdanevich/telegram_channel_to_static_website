@@ -23,17 +23,17 @@ ids = [1819, 1820]
 
 [[extra.related]]
 path = "@/posts/2026-06-15-1832/index.md"
-label = "When #css is minified - so what can I do with that : Leave comme…"
+label = "When #css is minified - so what can I do with that :( Leave comments in such #userstyle"
 date = "2026-06-15"
 
 [[extra.related]]
 path = "@/posts/2026-05-18-1779/index.md"
-label = "--- /home/vitaly/.gemini/tmp/prime-world/chats -----------------…"
+label = "--- /home/vitaly/.gemini/tmp/prime-world/chats ---------------------------------------------------------------------------------------------------------------------------------------------------------…"
 date = "2026-05-18"
 
 [[extra.related]]
 path = "@/posts/2025-09-02-655/index.md"
-label = "#chatgpt 5: Escape shell $ as $$ inside Makefile recipes #gemini…"
+label = "#chatgpt 5: Escape shell $ as $$ inside Makefile recipes #gemini: No, you should not use RESP=$$() for command substitution. Your original syntax was correct."
 date = "2025-09-02"
 
 [[extra.related]]

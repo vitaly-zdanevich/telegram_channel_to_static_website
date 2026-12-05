@@ -42,7 +42,7 @@ date = "2025-01-17"
 
 [[extra.related]]
 path = "@/posts/2026-07-29-2098/index.md"
-label = "#war The #radio broadcasts of Hanoi Hannah during the #vietnamwa…"
+label = "#war The #radio broadcasts of Hanoi Hannah during the #vietnamwar . By istorymae"
 date = "2026-07-29"
 +++
 

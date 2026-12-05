@@ -32,7 +32,7 @@ date = "2024-11-04"
 
 [[extra.related]]
 path = "@/posts/2025-10-22-717/index.md"
-label = "#life #deep #silence Почему ты всё время молчишь, у тебя нет тем…"
+label = "#life #deep #silence Почему ты всё время молчишь, у тебя нет тем для разговора"
 date = "2025-10-22"
 
 [[extra.related]]

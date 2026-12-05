@@ -17,7 +17,7 @@ next_title = ""
 next_body = "#git\n#gitgraph"
 prev_id = 589
 prev_title = ""
-prev_body = "...for the previous post\nSource\")"
+prev_body = "...for the previous post\nSource"
 views = 50
 ids = [590]
 
@@ -43,7 +43,7 @@ date = "2026-09-27"
 
 [[extra.related]]
 path = "@/posts/2026-08-02-2114/index.md"
-label = "#духота #health #powerlifting На каких витаминах ты присутствуеш…"
+label = "#духота #health #powerlifting На каких витаминах ты присутствуешь"
 date = "2026-08-02"
 +++
 

@@ -22,12 +22,12 @@ ids = [648]
 
 [[extra.related]]
 path = "@/posts/2025-11-04-734/index.md"
-label = "#my #video #game #strategy #homm3 #hota #onebadday Heroes of Mig…"
+label = "#my #video #game #strategy #homm3 #hota #onebadday Heroes of Might and Magic 3: map \"One Bad Day\": hard, 2 people VS AI, defeat No comments. Horn of the Abyss 1.7.1 Playing through Conty on Gentoo…"
 date = "2025-11-04"
 
 [[extra.related]]
 path = "@/posts/2025-08-29-642/index.md"
-label = "Heroes of Might and Magic 3: карта \"Изумрудные острова\": средняя…"
+label = "Heroes of Might and Magic 3: карта \"Изумрудные острова\": средняя сложность, 2 человека VS AI: победа No comments. Horn of the Abyss 1.7.3 Playing through Conty on Gentoo Linux no-multilib profile Part…"
 date = "2025-08-29"
 
 [[extra.related]]

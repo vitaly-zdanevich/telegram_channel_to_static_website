@@ -19,7 +19,7 @@ prev_body = "Микросервисы повышают устойчивость 
 views = 14
 forwarded_from = "Daniilak — Канал"
 forwarded_from_url = "https://t.me/daniilak/1602"
-forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 9 087 subscribers"
+forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 9 003 subscribers"
 ids = [1405]
 +++
 

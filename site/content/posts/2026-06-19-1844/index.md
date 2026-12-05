@@ -23,7 +23,7 @@ ids = [1844]
 
 [[extra.related]]
 path = "@/posts/2026-06-24-1856/index.md"
-label = "#armiesofexigo #tool Софт Там к софту есть инструкции но вот еще…"
+label = "#armiesofexigo #tool Софт Там к софту есть инструкции но вот еще своими словами написал в файле list.LST все пути к игровым файлам === чтобы извлечь все файлы в консоли: \"tools/ork/orkdumper/orkdec\"…"
 date = "2026-06-24"
 
 [[extra.related]]
@@ -38,7 +38,7 @@ date = "2025-02-21"
 
 [[extra.related]]
 path = "@/posts/2024-11-13-186/index.md"
-label = "#game #abandone Весной 2009 года озвучивание проекта передали дв…"
+label = "#game #abandone Весной 2009 года озвучивание проекта передали двум компаниям TriHorn Productions и Gaijin Sound. В мае 2010 проект был показан на КРИ 2010 и победил в номинации «Лучшая игровая…"
 date = "2024-11-13"
 
 [[extra.related]]

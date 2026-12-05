@@ -14,7 +14,7 @@ tg_url = "https://t.me/vitaly_zdanevich_chan/625"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-625-5246998070934240894.jpg"
 next_id = 626
 next_title = ""
-next_body = "#moneymuseum\n#money\n#rubles\nSource02.jpg)"
+next_body = "#moneymuseum\n#money\n#rubles\nSource"
 prev_id = 624
 prev_title = ""
 prev_body = "#ai\n#llm\n#ddos"
@@ -23,12 +23,12 @@ ids = [625]
 
 [[extra.related]]
 path = "@/posts/2025-08-12-626/index.md"
-label = "#moneymuseum #money #rubles Source02.jpg"
+label = "#moneymuseum #money #rubles"
 date = "2025-08-12"
 
 [[extra.related]]
 path = "@/posts/2025-08-09-619/index.md"
-label = "Returned to uploading of artifacts from moneymuseum.by, through…"
+label = "Returned to uploading of artifacts from moneymuseum.by, through my new web extension, and again - sometime I see the beauty #money #moneymuseum"
 date = "2025-08-09"
 
 [[extra.related]]

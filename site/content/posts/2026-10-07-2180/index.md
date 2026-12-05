@@ -23,7 +23,7 @@ ids = [2180]
 
 [[extra.related]]
 path = "@/posts/2025-10-06-698/index.md"
-label = "#map #hitler, #stalin, #trotsky, #freud & Franz Joseph All Lived…"
+label = "#map #hitler, #stalin, #trotsky, #freud & Franz Joseph All Lived Within A Couple Of Miles Of Each Other On The Eve Of WW1 Source Source B"
 date = "2025-10-06"
 +++
 

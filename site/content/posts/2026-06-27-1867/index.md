@@ -32,7 +32,7 @@ date = "2025-01-17"
 
 [[extra.related]]
 path = "@/posts/2026-04-02-1566/index.md"
-label = "#equilibrium That #movie is important to me, but surprise - 33/1…"
+label = "#equilibrium That #movie is important to me, but surprise - 33/100 on #metacritic"
 date = "2026-04-02"
 
 [[extra.related]]

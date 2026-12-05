@@ -22,12 +22,12 @@ ids = [650]
 
 [[extra.related]]
 path = "@/posts/2026-06-15-1832/index.md"
-label = "When #css is minified - so what can I do with that : Leave comme…"
+label = "When #css is minified - so what can I do with that :( Leave comments in such #userstyle"
 date = "2026-06-15"
 
 [[extra.related]]
 path = "@/posts/2026-01-26-948/index.md"
-label = "#css Wow I did a good ::selection for my #evernote style a::sele…"
+label = "#css Wow I did a good ::selection for my #evernote style a::selection { color: lightblue; text-decoration: underline solid blue 5px; }"
 date = "2026-01-26"
 
 [[extra.related]]
@@ -37,7 +37,7 @@ date = "2025-02-12"
 
 [[extra.related]]
 path = "@/posts/2026-02-27-1201/index.md"
-label = "#googledocs: #ai is integrated, but not the #darkmode If you do…"
+label = "#googledocs: #ai is integrated, but not the #darkmode If you do not know about this #css property"
 date = "2026-02-27"
 
 [[extra.related]]

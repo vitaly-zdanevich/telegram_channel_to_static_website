@@ -16,13 +16,13 @@ next_title = ""
 next_body = "#architecture\n#gray\n#slonim\n#belarus\n#globustut\n#year2005\nSource"
 prev_id = 1420
 prev_title = ""
-prev_body = "#church\n#inside\n#table\n#lacecurtain\n#doubledoor\n#bucket\n#belarus\n#globustut\n#year2005\nSource,%D1%81%D0%BD%D1%8F%D1%82%D0%BE29%D0%BC%D0%B0%D1%8F2005.jpg)"
+prev_body = "#church\n#inside\n#table\n#lacecurtain\n#doubledoor\n#bucket\n#belarus\n#globustut\n#year2005\nSource"
 views = 16
 ids = [1421]
 
 [[extra.related]]
 path = "@/posts/2025-09-02-655/index.md"
-label = "#chatgpt 5: Escape shell $ as $$ inside Makefile recipes #gemini…"
+label = "#chatgpt 5: Escape shell $ as $$ inside Makefile recipes #gemini: No, you should not use RESP=$$() for command substitution. Your original syntax was correct."
 date = "2025-09-02"
 
 [[extra.related]]

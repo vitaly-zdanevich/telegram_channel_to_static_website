@@ -20,6 +20,11 @@ prev_title = ""
 prev_body = "My new article on #wikipedia"
 views = 41
 ids = [484]
+
+[[extra.related]]
+path = "@/posts/2026-12-04-2307/index.md"
+label = "#stat #yandexmusic #nightwish #tatu #complexnumbers But mostly: #podzorova"
+date = "2026-12-04"
 +++
 
 {{ tag(t="complex_numbers") }}  

@@ -8,7 +8,7 @@ days = ["2026-09-21"]
 tags = ["sakartvelo", "tbilisi", "monument", "chronicle_of_georgia", "tsereteli", "video"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading-2175'><h2 id='comments-heading-2175'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-2630'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/2175?comment=2630'><time datetime='2026-09-21T09:29:45+00:00'>2026-09-21 09:29 +00:00</time></a></div><div class='comment-body'>By <a href='https://www.instagram.com/aleka.s/' rel='nofollow ugc'>aleka.s</a>, <a href='https://www.instagram.com/p/Db5B0uzMfhC/' rel='nofollow ugc'>source</a></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/2175?comment=2630'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2175?comment=0'>Reply on Telegram</a></p></section>"
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-2175'><h2 id='comments-heading-2175'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-2630'><div class='comment-meta'><span class='comment-author'>Vitaly Zdanevich channel Chat</span> · <a href='https://t.me/vitaly_zdanevich_chan/2175?comment=2630'><time datetime='2026-09-21T09:29:45+00:00'>2026-09-21 09:29 +00:00</time></a></div><div class='comment-body'>By <a href='https://www.instagram.com/aleka.s/' rel='nofollow ugc'>aleka.s</a>, <a href='https://www.instagram.com/p/Db5B0uzMfhC/' rel='nofollow ugc'>source</a></div><div class='comment-media'><video controls preload=\"metadata\" src=\"https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/comment-2033173701-2630-01.mp4\"></video></div></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/2175?comment=0'>Reply on Telegram</a></p></section>"
 id = 2175
 day = "2026-09-21"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2175"
@@ -38,12 +38,12 @@ date = "2026-05-05"
 
 [[extra.related]]
 path = "@/posts/2025-08-20-631/index.md"
-label = "Percent of people who think their culture is superior to others…"
+label = "Percent of people who think their culture is superior to others #map #culture #sakartvelo"
 date = "2025-08-20"
 
 [[extra.related]]
 path = "@/posts/2025-08-08-618/index.md"
-label = "Georgian man Zaal Sikharulidze with falcon wearing Chokha on Tbi…"
+label = "Georgian man (Zaal Sikharulidze) with falcon wearing Chokha on Tbilisoba festival #sakartvelo #fashion #chokha"
 date = "2025-08-08"
 +++
 

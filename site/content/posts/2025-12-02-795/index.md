@@ -32,7 +32,7 @@ date = "2025-11-13"
 
 [[extra.related]]
 path = "@/posts/2025-10-03-696/index.md"
-label = "#film #scifi Love, Death & Robots: fan mashup of s1ep7 Beyond th…"
+label = "#film #scifi Love, Death & Robots: fan mashup of s1ep7 Beyond the Aquila Rift"
 date = "2025-10-03"
 
 [[extra.related]]
@@ -42,7 +42,7 @@ date = "2024-06-11"
 
 [[extra.related]]
 path = "@/posts/2024-02-24-31/index.md"
-label = "#film #scifi Love, Death & Robots: ending from s1ep7 Beyond the…"
+label = "#film #scifi Love, Death & Robots: ending from s1ep7 Beyond the Aquila Rift"
 date = "2024-02-24"
 +++
 

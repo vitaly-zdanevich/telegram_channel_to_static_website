@@ -23,7 +23,7 @@ ids = [1853]
 
 [[extra.related]]
 path = "@/posts/2026-05-18-1780/index.md"
-label = "What a time - multiple #llm doing multiple projects, in parallel…"
+label = "What a time - multiple #llm doing multiple projects, in parallel..."
 date = "2026-05-18"
 
 [[extra.related]]
@@ -33,7 +33,7 @@ date = "2026-10-08"
 
 [[extra.related]]
 path = "@/posts/2026-06-05-1805/index.md"
-label = "My yet another project: @wikipediaunofficialbot Built with #llm…"
+label = "My yet another project: @wikipediaunofficialbot Built with #llm #gpt 5.5 xhigh"
 date = "2026-06-05"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2026-05-25"
 
 [[extra.related]]
 path = "@/posts/2026-05-18-1779/index.md"
-label = "--- /home/vitaly/.gemini/tmp/prime-world/chats -----------------…"
+label = "--- /home/vitaly/.gemini/tmp/prime-world/chats ---------------------------------------------------------------------------------------------------------------------------------------------------------…"
 date = "2026-05-18"
 +++
 

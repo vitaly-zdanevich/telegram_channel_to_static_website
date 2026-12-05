@@ -28,12 +28,12 @@ date = "2026-11-02"
 
 [[extra.related]]
 path = "@/posts/2026-03-05-1334/index.md"
-label = "#bash I love #cli, scripts, and sometimes I want my script to ac…"
+label = "#bash I love #cli, scripts, and sometimes I want my script to accept an argument that is the same as the folder name. How to pass that current folder name to the script? upload.py file.pdf --category…"
 date = "2026-03-05"
 
 [[extra.related]]
 path = "@/posts/2025-10-28-729/index.md"
-label = "I continue to write my script for importing ratings from #metacr…"
+label = "I continue to write my script for importing ratings from #metacritic reviewers, creating #wikidata items for sites that no longer exists, and trying to download these dead sites from web.archive.org…"
 date = "2025-10-28"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2025-02-12"
 
 [[extra.related]]
 path = "@/posts/2026-08-06-2120/index.md"
-label = "#my another small project: #wikidata #pwa to get nearby items, w…"
+label = "#my another small project: #wikidata #pwa to get nearby items, with photos, all properties, and backlinks. Without intermediate nodes - direct calls to Wikidata."
 date = "2026-08-06"
 +++
 

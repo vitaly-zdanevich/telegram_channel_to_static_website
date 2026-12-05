@@ -22,7 +22,7 @@ ids = [2041]
 
 [[extra.related]]
 path = "@/posts/2026-07-08-2043/index.md"
-label = "#drug #transformation Как происходит трансформация зависимого, п…"
+label = "#drug #transformation Как происходит трансформация зависимого, пока никто не видит"
 date = "2026-07-08"
 
 [[extra.related]]
@@ -32,7 +32,7 @@ date = "2026-07-29"
 
 [[extra.related]]
 path = "@/posts/2026-07-29-2100/index.md"
-label = "#drug #traktor #interstellar Принял таблетки для сердца, потому…"
+label = "#drug #traktor #interstellar Принял таблетки для сердца, потому что перепутал. Тем временем дед в тракторе на поле By film0rezkaa"
 date = "2026-07-29"
 
 [[extra.related]]

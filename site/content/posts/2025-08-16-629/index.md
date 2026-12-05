@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2025-08-16T20:27:03+00:00
-description = "On January 29, 2015, about 15 years after the original release of Heroes of Might & Magic III, Ubisoft released a new high-definition version of the game compatible with PCs as well as Android and…"
+description = "On January 29, 2015, about 15 years after the original release of Heroes of Might & Magic III, Ubisoft released a new high-definition version of the game compatible with PCs as well as Android and iOS…"
 
 [taxonomies]
 days = ["2025-08-16"]
@@ -22,12 +22,12 @@ ids = [629]
 
 [[extra.related]]
 path = "@/posts/2024-11-25-199/index.md"
-label = "The stand-alone expansion Homeworld: Cataclysm was not announced…"
+label = "The stand-alone expansion Homeworld: Cataclysm was not announced for a remake, despite the outspoken interest of Gearbox, as they were unable to find the original source code #preservation #game #lost"
 date = "2024-11-25"
 
 [[extra.related]]
 path = "@/posts/2026-01-04-840/index.md"
-label = "#game #gta #remaster #preservation #lost Rosado claimed \"the art…"
+label = "#game #gta #remaster #preservation #lost Rosado claimed \"the art challenge alone felt insurmountable early on\" due to the scale of remastering three games simultaneously, particularly the immensity of…"
 date = "2026-01-04"
 
 [[extra.related]]

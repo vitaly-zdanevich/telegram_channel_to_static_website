@@ -23,7 +23,7 @@ ids = [1787, 1788, 1789, 1790, 1791, 1792, 1793, 1794, 1795, 1796, 1797, 1798]
 
 [[extra.related]]
 path = "@/posts/2025-03-24-442/index.md"
-label = "wow in #telegram we have a #crypto #wallet, and users can send m…"
+label = "wow in #telegram we have a #crypto #wallet, and users can send money to their contacts, wow"
 date = "2025-03-24"
 
 [[extra.related]]

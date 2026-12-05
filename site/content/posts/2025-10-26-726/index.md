@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2025-10-26T00:17:50+00:00
-description = "logo homm3 newworldcomputing From the YouTube commend: Quite possibly the most stylish and badass game company intros \"New World Computing (2002)\") Source\") \"New World Computing (2002)\")"
+description = "logo homm3 newworldcomputing From the YouTube commend: Quite possibly the most stylish and badass game company intros [ \"New World Computing (2002)\") [Source]( \"New World Computing (2002)\")"
 
 [taxonomies]
 days = ["2025-10-26"]

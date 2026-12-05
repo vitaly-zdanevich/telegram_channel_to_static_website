@@ -27,7 +27,7 @@ date = "2025-01-17"
 
 [[extra.related]]
 path = "@/posts/2024-11-20-196/index.md"
-label = "#space #film #extract Lost in Space from 1998, movie ending, lov…"
+label = "#space #film #extract Lost in Space from 1998, movie ending, love it #lostinspace"
 date = "2024-11-20"
 
 [[extra.related]]
@@ -42,7 +42,7 @@ date = "2025-11-13"
 
 [[extra.related]]
 path = "@/posts/2025-10-03-696/index.md"
-label = "#film #scifi Love, Death & Robots: fan mashup of s1ep7 Beyond th…"
+label = "#film #scifi Love, Death & Robots: fan mashup of s1ep7 Beyond the Aquila Rift"
 date = "2025-10-03"
 +++
 

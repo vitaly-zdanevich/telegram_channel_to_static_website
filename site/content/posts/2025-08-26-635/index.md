@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2025-08-26T22:17:08+00:00
-description = "gamedev homm3 I’ve told this tale numerous times as an industry ‘war story’. I don’t know if I would consider it ‘funny’. At the very least, most might consider it ‘amusing’. We were crunching on…"
+description = "gamedev homm3 I’ve told this tale numerous times as an industry ‘war story’. I don’t know if I would consider it ‘funny’. At the very least, most might consider it ‘amusing’. We were crunching on HOMM…"
 
 [taxonomies]
 days = ["2025-08-26"]
@@ -32,12 +32,12 @@ date = "2026-07-29"
 
 [[extra.related]]
 path = "@/posts/2025-10-26-726/index.md"
-label = "#logo #homm3 #newworldcomputing From the YouTube commend: Quite…"
+label = "#logo #homm3 #newworldcomputing From the YouTube commend: Quite possibly the most stylish and badass game company intros"
 date = "2025-10-26"
 
 [[extra.related]]
 path = "@/posts/2025-08-30-648/index.md"
-label = "Horn of the Abyss: кампания Под Весёлым Роджером 1: Пираты и пал…"
+label = "Horn of the Abyss: кампания Под Весёлым Роджером 1: Пираты и пальмы #game #homm3 #hornoftheabyss"
 date = "2025-08-30"
 
 [[extra.related]]

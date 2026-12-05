@@ -27,7 +27,7 @@ date = "2026-07-08"
 
 [[extra.related]]
 path = "@/posts/2026-10-18-2239/index.md"
-label = "#web #3d #water #webgpu 61 kb. In Firefox in about:config I enab…"
+label = "#web #3d #water #webgpu 61 kb. In Firefox in about:config I enabled dom.webgpu.enabled, check at webgpucheck.com"
 date = "2026-10-18"
 
 [[extra.related]]

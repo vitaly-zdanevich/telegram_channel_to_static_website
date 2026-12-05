@@ -38,12 +38,12 @@ date = "2025-05-10"
 
 [[extra.related]]
 path = "@/posts/2025-08-16-629/index.md"
-label = "On January 29, 2015, about 15 years after the original release o…"
+label = "On January 29, 2015, about 15 years after the original release of Heroes of Might & Magic III, Ubisoft released a new high-definition version of the game compatible with PCs as well as Android and iOS…"
 date = "2025-08-16"
 
 [[extra.related]]
 path = "@/posts/2025-04-18-474/index.md"
-label = "#archiving #preservation #internetarchive #jasonscott #man #hat…"
+label = "#archiving #preservation #internetarchive #jasonscott #man #hat #harddrives Jason Scott, Internet Archive employee, photo in color From"
 date = "2025-04-18"
 +++
 

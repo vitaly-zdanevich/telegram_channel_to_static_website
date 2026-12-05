@@ -24,7 +24,7 @@ ids = [703]
 
 [[extra.related]]
 path = "@/posts/2025-07-25-611/index.md"
-label = "#music #musicvideo #temakresta #travel #elephants #tinder #year2…"
+label = "#music #musicvideo #temakresta #travel #elephants #tinder #year2023 Золото рейна"
 date = "2025-07-25"
 
 [[extra.related]]
@@ -34,7 +34,7 @@ date = "2025-06-02"
 
 [[extra.related]]
 path = "@/posts/2025-05-11-518/index.md"
-label = "The life was quiet all around A cute little island Nice and non-…"
+label = "The life was quiet all around A cute little island Nice and non-violent But everything turned upside down When a new guy came to town We got along, he showed me ways To craft and test things That cut…"
 date = "2025-05-11"
 
 [[extra.related]]

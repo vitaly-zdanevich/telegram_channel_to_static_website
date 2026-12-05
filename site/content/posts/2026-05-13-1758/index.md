@@ -23,12 +23,12 @@ ids = [1758]
 
 [[extra.related]]
 path = "@/posts/2026-04-30-1729/index.md"
-label = "Asked #codex gpt-5.5 xhigh to rewrite #geeknote #cli of #evernot…"
+label = "Asked #codex gpt-5.5 xhigh to rewrite #geeknote (#cli of #evernote) to #rust, a few iterations - and I got #reeknote - faster geeknote."
 date = "2026-04-30"
 
 [[extra.related]]
 path = "@/posts/2026-02-20-1118/index.md"
-label = "#python My #geeknote #evernote #cli now available on PyPI"
+label = "#python My #geeknote (#evernote #cli) now available on PyPI"
 date = "2026-02-20"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2026-05-25"
 
 [[extra.related]]
 path = "@/posts/2026-03-05-1334/index.md"
-label = "#bash I love #cli, scripts, and sometimes I want my script to ac…"
+label = "#bash I love #cli, scripts, and sometimes I want my script to accept an argument that is the same as the folder name. How to pass that current folder name to the script? upload.py file.pdf --category…"
 date = "2026-03-05"
 +++
 

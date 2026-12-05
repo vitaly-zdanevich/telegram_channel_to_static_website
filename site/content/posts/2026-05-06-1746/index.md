@@ -39,12 +39,12 @@ date = "2026-05-16"
 
 [[extra.related]]
 path = "@/posts/2026-05-12-1753/index.md"
-label = "#heap #lt Wow in #leetcode we can #patch classes: ListNode.lt =…"
+label = "#heap #lt Wow in #leetcode we can #patch classes: ListNode.lt = lambda self, other: self.val Optional[ListNode]: heap = [] for node in lists: if node: heapq.heappush(heap, node) head: List[ListNode] =…"
 date = "2026-05-12"
 
 [[extra.related]]
 path = "@/posts/2025-06-13-571/index.md"
-label = "#livecoding #batman #binarysearch #leetcode with games :"
+label = "#livecoding #batman #binarysearch #leetcode with games :("
 date = "2025-06-13"
 +++
 

@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-03-08T08:31:45+00:00
-description = "columns belarus globustut year2005 Source,%D1%81%D0%BD%D1%8F%D1%82%D0%BE29%D0%BC%D0%B0%D1%8F2005.jpg)"
+description = "columns belarus globustut year2005 Source"
 
 [taxonomies]
 days = ["2026-03-08"]
@@ -34,7 +34,7 @@ date = "2026-03-29"
 
 [[extra.related]]
 path = "@/posts/2026-03-08-1372/index.md"
-label = "#architecture #orange #columns #belarus #globustut #year2005 Sou…"
+label = "#architecture #orange #columns #belarus #globustut #year2005"
 date = "2026-03-08"
 
 [[extra.related]]
@@ -44,7 +44,7 @@ date = "2026-03-29"
 
 [[extra.related]]
 path = "@/posts/2026-03-16-1475/index.md"
-label = "#abandone #belarus #globustut #year2005 Source,%D1%81%D0%BD%D1%8…"
+label = "#abandone #belarus #globustut #year2005"
 date = "2026-03-16"
 +++
 

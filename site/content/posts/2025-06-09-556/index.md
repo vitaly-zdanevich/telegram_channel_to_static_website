@@ -19,12 +19,12 @@ prev_body = ""
 views = 31
 forwarded_from = "Незабытые игры"
 forwarded_from_url = "https://t.me/unforget_games/11511"
-forwarded_from_title = "Канал про лучшую веху в игровой индустрии. В котором публикуются: посты, фотографии, скриншоты, видео и заметки об играх в которые мы играли в период с 91 по 2010 год. По всем вопросам @Jay_gatsbys · 11 389 subscribers"
+forwarded_from_title = "Канал про лучшую веху в игровой индустрии. В котором публикуются: посты, фотографии, скриншоты, видео и заметки об играх в которые мы играли в период с 91 по 2010 год. По всем вопросам @Jay_gatsbys · 11 388 subscribers"
 ids = [556]
 
 [[extra.related]]
 path = "@/posts/2026-01-04-840/index.md"
-label = "#game #gta #remaster #preservation #lost Rosado claimed \"the art…"
+label = "#game #gta #remaster #preservation #lost Rosado claimed \"the art challenge alone felt insurmountable early on\" due to the scale of remastering three games simultaneously, particularly the immensity of…"
 date = "2026-01-04"
 
 [[extra.related]]

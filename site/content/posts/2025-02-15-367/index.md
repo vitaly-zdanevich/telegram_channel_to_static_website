@@ -22,17 +22,17 @@ ids = [367]
 
 [[extra.related]]
 path = "@/posts/2025-05-22-538/index.md"
-label = "Wikimedia Commons: загрузка через мой Python скрипт через gThumb…"
+label = "Wikimedia Commons: загрузка через мой Python скрипт через gThumb, и немного про dtMediaWiki для Darktable #video #my #commons Репозиторий этого моего нового скрипта Мои скрипты, для Википедии и…"
 date = "2025-05-22"
 
 [[extra.related]]
 path = "@/posts/2025-11-04-734/index.md"
-label = "#my #video #game #strategy #homm3 #hota #onebadday Heroes of Mig…"
+label = "#my #video #game #strategy #homm3 #hota #onebadday Heroes of Might and Magic 3: map \"One Bad Day\": hard, 2 people VS AI, defeat No comments. Horn of the Abyss 1.7.1 Playing through Conty on Gentoo…"
 date = "2025-11-04"
 
 [[extra.related]]
 path = "@/posts/2025-08-29-642/index.md"
-label = "Heroes of Might and Magic 3: карта \"Изумрудные острова\": средняя…"
+label = "Heroes of Might and Magic 3: карта \"Изумрудные острова\": средняя сложность, 2 человека VS AI: победа No comments. Horn of the Abyss 1.7.3 Playing through Conty on Gentoo Linux no-multilib profile Part…"
 date = "2025-08-29"
 
 [[extra.related]]
@@ -42,7 +42,7 @@ date = "2025-09-30"
 
 [[extra.related]]
 path = "@/posts/2026-08-06-2120/index.md"
-label = "#my another small project: #wikidata #pwa to get nearby items, w…"
+label = "#my another small project: #wikidata #pwa to get nearby items, with photos, all properties, and backlinks. Without intermediate nodes - direct calls to Wikidata."
 date = "2026-08-06"
 +++
 

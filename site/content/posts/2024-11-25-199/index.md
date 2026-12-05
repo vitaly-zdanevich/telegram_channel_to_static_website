@@ -22,7 +22,7 @@ ids = [199]
 
 [[extra.related]]
 path = "@/posts/2026-01-04-840/index.md"
-label = "#game #gta #remaster #preservation #lost Rosado claimed \"the art…"
+label = "#game #gta #remaster #preservation #lost Rosado claimed \"the art challenge alone felt insurmountable early on\" due to the scale of remastering three games simultaneously, particularly the immensity of…"
 date = "2026-01-04"
 
 [[extra.related]]
@@ -32,12 +32,12 @@ date = "2026-02-15"
 
 [[extra.related]]
 path = "@/posts/2025-11-21-787/index.md"
-label = "#preservation #game #groundcontrol #wwiii From the game Ground C…"
+label = "#preservation #game #groundcontrol #wwiii From the game Ground Control released in 2000 Today we know only that The Order of the New Dawn was founded by a small coalition of men and women of Faith,…"
 date = "2025-11-21"
 
 [[extra.related]]
 path = "@/posts/2025-08-16-629/index.md"
-label = "On January 29, 2015, about 15 years after the original release o…"
+label = "On January 29, 2015, about 15 years after the original release of Heroes of Might & Magic III, Ubisoft released a new high-definition version of the game compatible with PCs as well as Android and iOS…"
 date = "2025-08-16"
 
 [[extra.related]]

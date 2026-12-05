@@ -14,7 +14,7 @@ tg_url = "https://t.me/vitaly_zdanevich_chan/1197"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1197-5260412709797302308-w-1189x1364-125152.jpg"
 next_id = 1198
 next_title = ""
-next_body = "#church\n#blue\n#belarus\n#globustut\n#year2005\nSource,%D1%81%D0%BD%D1%8F%D1%82%D0%BE23%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F2005.jpg)"
+next_body = "#church\n#blue\n#belarus\n#globustut\n#year2005\nSource"
 prev_id = 1196
 prev_title = ""
 prev_body = "#abandone\n#dark\n#belarus\n#globustut\n#year2005\nSource"
@@ -28,7 +28,7 @@ date = "2024-07-21"
 
 [[extra.related]]
 path = "@/posts/2026-02-04-1083/index.md"
-label = "Why #facebook is so slow : #firefox"
+label = "Why #facebook is so slow :( #firefox"
 date = "2026-02-04"
 
 [[extra.related]]
@@ -38,12 +38,12 @@ date = "2025-11-17"
 
 [[extra.related]]
 path = "@/posts/2025-03-11-403/index.md"
-label = "I have custom CSS for a dozen of web services. Custom CSS for #f…"
+label = "I have custom CSS for a dozen of web services. Custom CSS for #firefox UI. Custom system UI (#i3). Love it. Black, minimal."
 date = "2025-03-11"
 
 [[extra.related]]
 path = "@/posts/2026-06-10-1807/index.md"
-label = "#love this #extension - #highlight predefined list of words, on…"
+label = "#love this #extension - #highlight predefined list of words, on predefined URLs."
 date = "2026-06-10"
 +++
 

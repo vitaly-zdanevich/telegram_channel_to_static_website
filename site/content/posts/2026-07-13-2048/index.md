@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-07-13T17:53:01+00:00
-description = "Created python script that creates shotcut mlt multicam project - putting video clips to correct locations (automatic mulcicam sync). multicam project with clips auto-synced to a master audio…"
+description = "Created python script that creates shotcut mlt multicam project - putting video clips to correct locations (automatic mulcicam sync). I was shocked that this is possible. Made by claude Fable 5. Works…"
 
 [taxonomies]
 days = ["2026-07-13"]
@@ -33,12 +33,12 @@ date = "2026-07-29"
 
 [[extra.related]]
 path = "@/posts/2026-06-24-1853/index.md"
-label = "#llm wow of today 1 Fixed broken audio recording - when the iPho…"
+label = "#llm wow of today 1) Fixed broken audio recording - when the iPhone turned off 2) I put this audio to the #shotcut video editor - and said - sync cuts and keyframe dots"
 date = "2026-06-24"
 
 [[extra.related]]
 path = "@/posts/2026-02-16-1114/index.md"
-label = "#python Same #dot - different meaning for f in os.listdir'.' if…"
+label = "#python Same #dot - different meaning for f in os.listdir('.') if not f.startswith('.')"
 date = "2026-02-16"
 
 [[extra.related]]

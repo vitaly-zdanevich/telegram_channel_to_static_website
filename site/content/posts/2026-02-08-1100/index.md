@@ -24,12 +24,12 @@ ids = [1100, 1101]
 
 [[extra.related]]
 path = "@/posts/2026-02-21-1120/index.md"
-label = "#ai #codex #love Codex, using it almost every day, recently solv…"
+label = "#ai #codex #love Codex, using it almost every day, recently solved a few long lasting technical problems thanks to him."
 date = "2026-02-21"
 
 [[extra.related]]
 path = "@/posts/2026-04-27-1687/index.md"
-label = "#my #evernote #telegrambot #awslambda #ai #codex #gpt5 Article a…"
+label = "#my #evernote #telegrambot #awslambda #ai #codex #gpt5 Article about it"
 date = "2026-04-27"
 
 [[extra.related]]

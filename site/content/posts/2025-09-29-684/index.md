@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2025-09-29T05:52:05+00:00
-description = "patch for telegram for wide messages --- a/Telegram/SourceFiles/ui/chat/chat.style 2024-08-02 09:26:52.899323105 +0700 +++ b/Telegram/SourceFiles/ui/chat/chat.style 2024-08-02 09:27:23.226355858…"
+description = "patch for telegram for wide messages --- a/Telegram/SourceFiles/ui/chat/chat.style 2024-08-02 09:26:52.899323105 +0700 +++ b/Telegram/SourceFiles/ui/chat/chat.style 2024-08-02 09:27:23.226355858 +0700…"
 
 [taxonomies]
 days = ["2025-09-29"]
@@ -23,7 +23,7 @@ ids = [684]
 
 [[extra.related]]
 path = "@/posts/2026-03-17-1491/index.md"
-label = "#telegram added a feature request Add option to cache/prefetch a…"
+label = "#telegram added a feature request Add option to cache/prefetch all or selected channels Like podcasts app can download episodes when Wi-Fi is available. Why: when I have wi-fi at home but mobile…"
 date = "2026-03-17"
 
 [[extra.related]]
@@ -33,17 +33,17 @@ date = "2025-09-20"
 
 [[extra.related]]
 path = "@/posts/2025-08-05-614/index.md"
-label = "#telegram bot that sends to email, its mean to #evernote too! @s…"
+label = "#telegram bot that sends to email, its mean to #evernote too! @selfmailbot Article from author"
 date = "2025-08-05"
 
 [[extra.related]]
 path = "@/posts/2026-06-08-1806/index.md"
-label = "Wow, about #telegram bots: you can bypass 50 MB response limit -…"
+label = "Wow, about #telegram bots: you can bypass 50 MB response limit - by hosting their bot software. AWS Lambda is not possible here - it wants persistent polling. And it simplify the architecture - less…"
 date = "2026-06-08"
 
 [[extra.related]]
 path = "@/posts/2025-03-24-442/index.md"
-label = "wow in #telegram we have a #crypto #wallet, and users can send m…"
+label = "wow in #telegram we have a #crypto #wallet, and users can send money to their contacts, wow"
 date = "2025-03-24"
 +++
 

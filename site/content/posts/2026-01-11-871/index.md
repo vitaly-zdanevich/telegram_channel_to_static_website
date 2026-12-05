@@ -23,7 +23,7 @@ ids = [871]
 
 [[extra.related]]
 path = "@/posts/2026-03-25-1503/index.md"
-label = "#wikipedia #wikimediacommons Пишите авторам контентов - иногда о…"
+label = "#wikipedia #wikimediacommons Пишите авторам контентов - иногда они соглашаются сделать его Creative Commons"
 date = "2026-03-25"
 
 [[extra.related]]
@@ -38,12 +38,12 @@ date = "2026-04-02"
 
 [[extra.related]]
 path = "@/posts/2026-07-17-2049/index.md"
-label = "My yet another #wikimedia project that I love: #wikimediacommons…"
+label = "My yet another #wikimedia project that I love: #wikimediacommons #pwa #uploader. Fast and simple."
 date = "2026-07-17"
 
 [[extra.related]]
 path = "@/posts/2026-06-25-1865/index.md"
-label = "Wow, Gemini generates good logos, tried it for the first time #g…"
+label = "Wow, Gemini generates good logos, tried it for the first time #gemini #logo #telegrambot #wikimediacommons"
 date = "2026-06-25"
 +++
 

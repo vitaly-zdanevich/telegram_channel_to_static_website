@@ -22,27 +22,27 @@ ids = [1687]
 
 [[extra.related]]
 path = "@/posts/2026-02-08-1100/index.md"
-label = "#ai Trying #codex to organize scans - to create a folder for eve…"
+label = "#ai Trying #codex to organize scans - to create a folder for every newspaper issue, result is not very good - mistakes and slow"
 date = "2026-02-08"
 
 [[extra.related]]
 path = "@/posts/2026-02-21-1120/index.md"
-label = "#ai #codex #love Codex, using it almost every day, recently solv…"
+label = "#ai #codex #love Codex, using it almost every day, recently solved a few long lasting technical problems thanks to him."
 date = "2026-02-21"
 
 [[extra.related]]
 path = "@/posts/2026-06-23-1850/index.md"
-label = "Моя лекция про мой Telegram бот YouTube, с поиском, который возв…"
+label = "Моя лекция про мой Telegram бот YouTube, с поиском, который возвращает аудио Репозиторий проекта #my #stillyoungbar #лекция #telegrambot #youtube Source Evernote"
 date = "2026-06-23"
 
 [[extra.related]]
 path = "@/posts/2026-04-30-1729/index.md"
-label = "Asked #codex gpt-5.5 xhigh to rewrite #geeknote #cli of #evernot…"
+label = "Asked #codex gpt-5.5 xhigh to rewrite #geeknote (#cli of #evernote) to #rust, a few iterations - and I got #reeknote - faster geeknote."
 date = "2026-04-30"
 
 [[extra.related]]
 path = "@/posts/2026-10-12-2212/index.md"
-label = "Status update about my \"media center\" Youta TUI audio player for…"
+label = "Status update about my \"media center\" Youta (TUI audio player for Youtube and other sources). It was a productive few months about this project that I love. With #llm - the development is so fast. Its…"
 date = "2026-10-12"
 +++
 

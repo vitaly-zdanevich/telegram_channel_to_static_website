@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-03-07T10:45:58+00:00
-description = "cementery abandone belarus globustut year2005 Source,%D1%81%D0%BD%D1%8F%D1%82%D0%BE9%D0%BC%D0%B0%D1%8F2005.jpg)"
+description = "cementery abandone belarus globustut year2005 Source"
 
 [taxonomies]
 days = ["2026-03-07"]
@@ -17,7 +17,7 @@ next_title = ""
 next_body = "#webdesign\n#cawai"
 prev_id = 1349
 prev_title = ""
-prev_body = "#house\n#abandone\n#belarus\n#globustut\n#year2005\nSource,%D1%81%D0%BD%D1%8F%D1%82%D0%BE9%D0%BC%D0%B0%D1%8F2005.jpg)"
+prev_body = "#house\n#abandone\n#belarus\n#globustut\n#year2005\nSource"
 views = 7
 ids = [1350, 1351, 1352, 1353, 1354, 1355, 1356]
 
@@ -28,7 +28,7 @@ date = "2026-03-02"
 
 [[extra.related]]
 path = "@/posts/2026-03-16-1475/index.md"
-label = "#abandone #belarus #globustut #year2005 Source,%D1%81%D0%BD%D1%8…"
+label = "#abandone #belarus #globustut #year2005"
 date = "2026-03-16"
 
 [[extra.related]]

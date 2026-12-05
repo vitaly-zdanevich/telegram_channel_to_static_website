@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2024-06-03T10:46:31+00:00
-description = "gitlab: I love that it is possible to push to a repo that is not exists yet - it will be created (private by default), and terminal will print a link to configure it. Its a dream to work for some…"
+description = "gitlab: I love that it is possible to push to a repo that is not exists yet - it will be created (private by default), and terminal will print a link to configure it. Its a dream to work for some open…"
 
 [taxonomies]
 days = ["2024-06-03"]
@@ -28,7 +28,7 @@ date = "2026-11-02"
 
 [[extra.related]]
 path = "@/posts/2026-05-15-1761/index.md"
-label = "I love #ci so much that for the first time I depleted free 400 m…"
+label = "I love #ci so much that for the first time I depleted free 400 minutes per month, on #gitlab, on my FOSS non-commercial projects."
 date = "2026-05-15"
 
 [[extra.related]]

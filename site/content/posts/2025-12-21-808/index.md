@@ -43,7 +43,7 @@ date = "2026-02-27"
 
 [[extra.related]]
 path = "@/posts/2026-07-01-1881/index.md"
-label = "Моя #лекция про мой #telegrambot для #rutracker - не только ищет…"
+label = "Моя #лекция про мой #telegrambot для #rutracker - не только ищет но и скачивает, на #oraclecloud #torrent #friendsbar Обзор, и про техническую реализацию. Source Evernote"
 date = "2026-07-01"
 +++
 

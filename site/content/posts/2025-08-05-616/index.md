@@ -13,7 +13,7 @@ day = "2025-08-05"
 tg_url = "https://t.me/vitaly_zdanevich_chan/616"
 next_id = 617
 next_title = ""
-next_body = "Imagine a 2d side-scroll quest-action game with such visual style\nDecoration sketch for the play 'King Lear' (1948) by Sergo Kobuladze Georgian State Museum of Theatre, Music, Film and Choreography - Art Palace\n#games\n#art\n#sergokobuladze 1909 - 1978\n#sakartvelo\nSourcebySergoKobuladzeGeorgianStateMuseumofTheatre,Music,FilmandChoreography-ArtPalace.jpg)"
+next_body = "Imagine a 2d side-scroll quest-action game with such visual style\nDecoration sketch for the play 'King Lear' (1948) by Sergo Kobuladze Georgian State Museum of Theatre, Music, Film and Choreography - Art Palace\n#games\n#art\n#sergokobuladze 1909 - 1978\n#sakartvelo\nSource"
 prev_id = 615
 prev_title = ""
 prev_body = "How to ask for a #darkmode"
@@ -37,12 +37,12 @@ date = "2025-06-10"
 
 [[extra.related]]
 path = "@/posts/2025-07-12-596/index.md"
-label = "My another #userscript: small toggle for #darkmode on #stackexch…"
+label = "My another #userscript: small toggle for #darkmode on #stackexchange // ==UserScript== // @name StackExchange dark mode work-in-progress // @version 2025july4 // @description From // @author…"
 date = "2025-07-12"
 
 [[extra.related]]
 path = "@/posts/2026-02-27-1201/index.md"
-label = "#googledocs: #ai is integrated, but not the #darkmode If you do…"
+label = "#googledocs: #ai is integrated, but not the #darkmode If you do not know about this #css property"
 date = "2026-02-27"
 +++
 

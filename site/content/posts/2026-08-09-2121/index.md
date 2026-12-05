@@ -28,12 +28,12 @@ date = "2026-02-27"
 
 [[extra.related]]
 path = "@/posts/2025-07-12-596/index.md"
-label = "My another #userscript: small toggle for #darkmode on #stackexch…"
+label = "My another #userscript: small toggle for #darkmode on #stackexchange // ==UserScript== // @name StackExchange dark mode work-in-progress // @version 2025july4 // @description From // @author…"
 date = "2025-07-12"
 
 [[extra.related]]
 path = "@/posts/2025-10-06-699/index.md"
-label = "#userscript for #youtube: audio only. Better for #cpu, #battery,…"
+label = "#userscript for #youtube: audio only. Better for #cpu, #battery, #traffic"
 date = "2025-10-06"
 +++
 

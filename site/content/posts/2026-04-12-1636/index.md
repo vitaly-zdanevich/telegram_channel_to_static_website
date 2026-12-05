@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2026-04-12T12:12:20+00:00
-description = "linux france news France to ditch Windows for Linux to reduce reliance on US tech France is trying to move on from Microsoft Windows. The country said it plans to move some of its government…"
+description = "linux france news France to ditch Windows for Linux to reduce reliance on US tech France is trying to move on from Microsoft Windows. The country said it plans to move some of its government computers…"
 
 [taxonomies]
 days = ["2026-04-12"]

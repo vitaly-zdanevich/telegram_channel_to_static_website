@@ -22,27 +22,27 @@ ids = [1786]
 
 [[extra.related]]
 path = "@/posts/2026-06-19-1845/index.md"
-label = "I did #kvantum/#qt6 theme, with #llm #gpt 5.5 xhigh, #love it, #…"
+label = "I did #kvantum/#qt6 theme, with #llm #gpt 5.5 xhigh, #love it, #black On the screenshot - #qbittorrent."
 date = "2026-06-19"
 
 [[extra.related]]
 path = "@/posts/2026-06-05-1805/index.md"
-label = "My yet another project: @wikipediaunofficialbot Built with #llm…"
+label = "My yet another project: @wikipediaunofficialbot Built with #llm #gpt 5.5 xhigh"
 date = "2026-06-05"
 
 [[extra.related]]
 path = "@/posts/2026-05-21-1784/index.md"
-label = "My new project built with #llm #codex #gpt-5.5 xhigh: #bot for #…"
+label = "My new project built with #llm #codex #gpt-5.5 xhigh: #bot for #telegram - to search and listen to #youtube"
 date = "2026-05-21"
 
 [[extra.related]]
 path = "@/posts/2026-08-09-2139/index.md"
-label = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, Яндек…"
+label = "Youta: моя лекция-демонстрация TUI аудио плеера для Ютуба, ЯндексМузыки, аудиокниг, радио Лёгкий аудио плеер с подписками из разных источников, плейлистами, фингерпринтингом на MusicBrainz, локальными…"
 date = "2026-08-09"
 
 [[extra.related]]
 path = "@/posts/2026-05-18-1780/index.md"
-label = "What a time - multiple #llm doing multiple projects, in parallel…"
+label = "What a time - multiple #llm doing multiple projects, in parallel..."
 date = "2026-05-18"
 +++
 

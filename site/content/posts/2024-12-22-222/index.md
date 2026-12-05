@@ -33,7 +33,7 @@ date = "2026-02-07"
 
 [[extra.related]]
 path = "@/posts/2026-02-05-1097/index.md"
-label = "I love #display aspect ratio 16x10 because I have the special sp…"
+label = "I love #display aspect ratio 16x10 because I have the special space for #youtube #ui, when most videos are 16x9"
 date = "2026-02-05"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2025-11-02"
 
 [[extra.related]]
 path = "@/posts/2026-04-24-1681/index.md"
-label = "#serp #armiesofexigo #google found a quote that exists on #youtu…"
+label = "#serp #armiesofexigo #google found a quote that exists on #youtube only"
 date = "2026-04-24"
 +++
 

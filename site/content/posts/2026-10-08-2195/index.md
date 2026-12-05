@@ -37,7 +37,7 @@ date = "2026-10-08"
 
 [[extra.related]]
 path = "@/posts/2026-09-21-2171/index.md"
-label = "#mem #train #mouth #china #music: Бошки дымятся by Элджей. By an…"
+label = "#mem #train #mouth #china #music: Бошки дымятся by Элджей. By anelamangeldi, source"
 date = "2026-09-21"
 
 [[extra.related]]

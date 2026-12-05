@@ -33,7 +33,7 @@ date = "2025-09-01"
 
 [[extra.related]]
 path = "@/posts/2025-08-20-631/index.md"
-label = "Percent of people who think their culture is superior to others…"
+label = "Percent of people who think their culture is superior to others #map #culture #sakartvelo"
 date = "2025-08-20"
 
 [[extra.related]]

@@ -29,12 +29,12 @@ date = "2026-10-15"
 
 [[extra.related]]
 path = "@/posts/2025-08-09-619/index.md"
-label = "Returned to uploading of artifacts from moneymuseum.by, through…"
+label = "Returned to uploading of artifacts from moneymuseum.by, through my new web extension, and again - sometime I see the beauty #money #moneymuseum"
 date = "2025-08-09"
 
 [[extra.related]]
 path = "@/posts/2025-08-12-626/index.md"
-label = "#moneymuseum #money #rubles Source02.jpg"
+label = "#moneymuseum #money #rubles"
 date = "2025-08-12"
 
 [[extra.related]]
@@ -44,7 +44,7 @@ date = "2025-08-12"
 
 [[extra.related]]
 path = "@/posts/2026-11-22-2287/index.md"
-label = "#scan #book #design #history #christianity Uploading from nlb.by…"
+label = "#scan #book #design #history #christianity Uploading from nlb.by"
 date = "2026-11-22"
 +++
 

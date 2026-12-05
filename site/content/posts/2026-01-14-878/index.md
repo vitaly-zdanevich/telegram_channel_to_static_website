@@ -17,7 +17,7 @@ next_title = ""
 next_body = "#belarus\n#architecture\n#castle\n#globustut\nKosava Castle\nSource"
 prev_id = 877
 prev_title = ""
-prev_body = "#belarus\n#church\n#globustut\n#abandone\nSource.%D0%A4%D1%80%D0%B0%D0%B3%D0%BC%D1%8D%D0%BD%D1%82%D1%8B.07.jpg)"
+prev_body = "#belarus\n#church\n#globustut\n#abandone\nSource"
 views = 13
 ids = [878]
 

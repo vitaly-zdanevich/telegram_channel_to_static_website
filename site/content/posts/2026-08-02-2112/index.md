@@ -22,7 +22,7 @@ ids = [2112]
 
 [[extra.related]]
 path = "@/posts/2026-08-02-2114/index.md"
-label = "#духота #health #powerlifting На каких витаминах ты присутствуеш…"
+label = "#духота #health #powerlifting На каких витаминах ты присутствуешь"
 date = "2026-08-02"
 
 [[extra.related]]

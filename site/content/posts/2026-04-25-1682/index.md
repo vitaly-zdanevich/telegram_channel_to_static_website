@@ -22,27 +22,27 @@ ids = [1682]
 
 [[extra.related]]
 path = "@/posts/2026-06-24-1864/index.md"
-label = "And another #bash #alias: # Better word movement: treat aaabbbcc…"
+label = "And another #bash #alias: # Better word movement: treat aaabbbccc as ONE word # Ctrl + Left → move left by \"word\" (including underscores) # Ctrl + Right → move right by \"word\" (including underscores)…"
 date = "2026-06-24"
 
 [[extra.related]]
 path = "@/posts/2026-06-24-1863/index.md"
-label = "My new #bash #alias bind '\"ej\": \"!#:$ e^\"' # Alt J repeats prev…"
+label = "My new #bash #alias bind '\"ej\": \"!#:$ e^\"' # Alt J repeats prev word # This is useful when, for example, you want to rename a file, # for example - to adjust it file extension. /.inputrc syntax is…"
 date = "2026-06-24"
 
 [[extra.related]]
 path = "@/posts/2026-02-10-1103/index.md"
-label = "My new #bash alias: one function to go to the next folder like f…"
+label = "My new #bash alias: one function to go to the next folder (like from 2025 to 2026, from aaa to bbb) and the second one to #cd to prev: cdn() { local cur next cur=\"$(basename \"$PWD\")\" next=\"$( find ..…"
 date = "2026-02-10"
 
 [[extra.related]]
 path = "@/posts/2026-04-25-1683/index.md"
-label = "...and another useful #bash #alias to #remove the text inside si…"
+label = "...and another useful #bash #alias to #remove the text inside single #quotes by esc-k: # Clear the content between single quotes while preserving the quotes clearinsidequotes() { local…"
 date = "2026-04-25"
 
 [[extra.related]]
 path = "@/posts/2026-03-05-1336/index.md"
-label = "...one of my #bash aliases: to count files here: c { ls -1  wc -…"
+label = "...one of my #bash aliases: to count files here: c() { ls -1 | wc -l # count files here history -d \"$(history 1 | awk '{print $1}')\" # delete from history }"
 date = "2026-03-05"
 +++
 

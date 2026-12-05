@@ -23,7 +23,7 @@ ids = [508]
 
 [[extra.related]]
 path = "@/posts/2025-09-30-689/index.md"
-label = "The proportion of people on the #autism spectrum among #wikipedi…"
+label = "The proportion of people on the #autism spectrum among #wikipedia editors is higher than in the general population"
 date = "2025-09-30"
 
 [[extra.related]]
@@ -43,7 +43,7 @@ date = "2026-10-06"
 
 [[extra.related]]
 path = "@/posts/2026-08-02-2114/index.md"
-label = "#духота #health #powerlifting На каких витаминах ты присутствуеш…"
+label = "#духота #health #powerlifting На каких витаминах ты присутствуешь"
 date = "2026-08-02"
 +++
 

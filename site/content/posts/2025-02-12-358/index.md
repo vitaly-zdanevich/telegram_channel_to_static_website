@@ -30,22 +30,22 @@ date = "2026-03-08"
 
 [[extra.related]]
 path = "@/posts/2026-06-15-1832/index.md"
-label = "When #css is minified - so what can I do with that : Leave comme…"
+label = "When #css is minified - so what can I do with that :( Leave comments in such #userstyle"
 date = "2026-06-15"
 
 [[extra.related]]
 path = "@/posts/2026-01-26-948/index.md"
-label = "#css Wow I did a good ::selection for my #evernote style a::sele…"
+label = "#css Wow I did a good ::selection for my #evernote style a::selection { color: lightblue; text-decoration: underline solid blue 5px; }"
 date = "2026-01-26"
 
 [[extra.related]]
 path = "@/posts/2025-09-01-650/index.md"
-label = "Wow in #svg we can have #css, like .spinnera { animation: spinne…"
+label = "Wow in #svg we can have #css, like .spinnera { animation: spinnerMGfb .8s linear infinite; animation-delay: -.8s; } .spinnerb { animation-delay: -.65s; } .spinnerc { animation-delay: -.5s; }…"
 date = "2025-09-01"
 
 [[extra.related]]
 path = "@/posts/2026-02-05-1097/index.md"
-label = "I love #display aspect ratio 16x10 because I have the special sp…"
+label = "I love #display aspect ratio 16x10 because I have the special space for #youtube #ui, when most videos are 16x9"
 date = "2026-02-05"
 +++
 

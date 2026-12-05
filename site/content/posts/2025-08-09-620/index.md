@@ -1,7 +1,7 @@
 +++
 title = ""
 date = 2025-08-09T04:37:00+00:00
-description = "money ussr design Source.png)"
+description = "money ussr design Source"
 
 [taxonomies]
 days = ["2025-08-09"]

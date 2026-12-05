@@ -23,12 +23,12 @@ ids = [1071]
 
 [[extra.related]]
 path = "@/posts/2025-10-03-695/index.md"
-label = "#journal After traveling through multiple countries, I feel that…"
+label = "#journal After traveling through multiple countries, I feel that I prefer video games, books, YouTube. Some people love to travel so much..."
 date = "2025-10-03"
 
 [[extra.related]]
 path = "@/posts/2026-08-09-2130/index.md"
-label = "#mem #legs #washing Помыла ноги и хорошее отношение By evgenya22…"
+label = "#mem #legs #washing Помыла ноги и хорошее отношение By evgenya22, source"
 date = "2026-08-09"
 
 [[extra.related]]
@@ -38,7 +38,7 @@ date = "2026-03-29"
 
 [[extra.related]]
 path = "@/posts/2026-03-16-1475/index.md"
-label = "#abandone #belarus #globustut #year2005 Source,%D1%81%D0%BD%D1%8…"
+label = "#abandone #belarus #globustut #year2005"
 date = "2026-03-16"
 
 [[extra.related]]

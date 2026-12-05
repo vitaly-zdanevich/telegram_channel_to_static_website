@@ -32,7 +32,7 @@ date = "2026-02-05"
 
 [[extra.related]]
 path = "@/posts/2025-05-22-538/index.md"
-label = "Wikimedia Commons: загрузка через мой Python скрипт через gThumb…"
+label = "Wikimedia Commons: загрузка через мой Python скрипт через gThumb, и немного про dtMediaWiki для Darktable #video #my #commons Репозиторий этого моего нового скрипта Мои скрипты, для Википедии и…"
 date = "2025-05-22"
 
 [[extra.related]]

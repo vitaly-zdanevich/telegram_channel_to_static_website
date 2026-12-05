@@ -38,12 +38,12 @@ date = "2025-02-21"
 
 [[extra.related]]
 path = "@/posts/2026-05-31-1802/index.md"
-label = "With #llm I added 1920x1200 to #armiesofexigo #game And increase…"
+label = "With #llm I added 1920x1200 to #armiesofexigo #game And increased the #camera range."
 date = "2026-05-31"
 
 [[extra.related]]
 path = "@/posts/2026-05-05-1740/index.md"
-label = "#armiesofexigo: моя #лекция об игре, в Батуми #stillyoungbar Так…"
+label = "#armiesofexigo: моя #лекция об игре, в Батуми #stillyoungbar Также скачать эту заброшенную игру можно тут Все ссылки на это #видео"
 date = "2026-05-05"
 +++
 

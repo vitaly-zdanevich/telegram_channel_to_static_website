@@ -32,7 +32,7 @@ date = "2025-05-08"
 
 [[extra.related]]
 path = "@/posts/2025-07-04-595/index.md"
-label = "#preservation #belarus #library #science Для меня было открытием…"
+label = "#preservation #belarus #library #science Для меня было открытием, что абсолютное большинство научных материалов до сих пор не в сети. Я работал в Центральной научной библиотеке Академии наук и понял,…"
 date = "2025-07-04"
 
 [[extra.related]]

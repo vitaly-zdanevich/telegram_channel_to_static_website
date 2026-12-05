@@ -29,7 +29,7 @@ date = "2024-11-06"
 
 [[extra.related]]
 path = "@/posts/2026-03-22-1499/index.md"
-label = "#music #poppy #8bitlike Chorus P-O-P-P-Y, I'm Poppy P-O-P-P-Y, I…"
+label = "#music #poppy #8bitlike [Chorus] P-O-P-P-Y, I'm Poppy P-O-P-P-Y, I'm Poppy P-O-P-P-Y, I'm Poppy P-O-P-P-Y, that's me [Verse 1] Welcome to the new world, I'm your internet girl Open up and you'll see,…"
 date = "2026-03-22"
 
 [[extra.related]]

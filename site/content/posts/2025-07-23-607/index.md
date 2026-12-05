@@ -16,18 +16,18 @@ next_title = ""
 next_body = "So many hours\n#steam\n#masterororion"
 prev_id = 606
 prev_title = ""
-prev_body = "#harrypotter\n#northkorea\n#ai\n#demonflyingfox\nSource\")"
-views = 60
+prev_body = "#harrypotter\n#northkorea\n#ai\n#demonflyingfox\nSource"
+views = 61
 ids = [607]
 
 [[extra.related]]
 path = "@/posts/2025-08-30-647/index.md"
-label = "#film #music #russia #korolishut s1e5, scene about a new girl Ol…"
+label = "#film #music #russia #korolishut s1e5, scene about a new girl Olga"
 date = "2025-08-30"
 
 [[extra.related]]
 path = "@/posts/2025-08-30-646/index.md"
-label = "#film #music #russia #korolishut s1e5, start of the episode - li…"
+label = "#film #music #russia #korolishut s1e5, start of the episode - live show"
 date = "2025-08-30"
 
 [[extra.related]]

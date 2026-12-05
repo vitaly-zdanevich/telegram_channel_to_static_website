@@ -23,7 +23,7 @@ ids = [1763]
 
 [[extra.related]]
 path = "@/posts/2026-05-15-1761/index.md"
-label = "I love #ci so much that for the first time I depleted free 400 m…"
+label = "I love #ci so much that for the first time I depleted free 400 minutes per month, on #gitlab, on my FOSS non-commercial projects."
 date = "2026-05-15"
 
 [[extra.related]]
@@ -38,7 +38,7 @@ date = "2024-07-10"
 
 [[extra.related]]
 path = "@/posts/2024-06-03-50/index.md"
-label = "#gitlab: I love that it is possible to push to a repo that is no…"
+label = "#gitlab: I love that it is possible to push to a repo that is not exists yet - it will be created (private by default), and terminal will print a link to configure it. Its a dream to work for some…"
 date = "2024-06-03"
 
 [[extra.related]]
