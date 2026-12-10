@@ -10536,6 +10536,16 @@
             "body_html": "",
             "reply_to": 2064,
             "has_media": true,
+            "media": [
+              {
+                "kind": "video",
+                "file": "comment-2033173701-2073-01.mp4",
+                "storage": "release",
+                "source": "mtproto",
+                "media_id": 5424849883066572502,
+                "bytes": 321447779
+              }
+            ],
             "by_channel": true
           },
           {

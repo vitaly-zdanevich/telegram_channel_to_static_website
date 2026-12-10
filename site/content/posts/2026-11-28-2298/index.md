@@ -18,10 +18,10 @@ next_body = "#нагенерыши\nЯ люблю хмофу."
 prev_id = 2296
 prev_title = ""
 prev_body = "#thought\n#traveling - is looking at mostly ugly things.\nPopular places for travelers - like a plastic without spirit."
-views = 7
+views = 8
 forwarded_from = "нейрофуррятина"
 forwarded_from_url = "https://t.me/neurofurry/1129"
-forwarded_from_title = "Мемы про фуррей (местами сомнительные), нейроарт домашнего производства, немного веб-истории и веб-антропологии. ОСТОРОЖНО, МОГУТ БЫТЬ ТЕМЫ 18+! Тут нет порнографии, но может быть её обсуждение. · 190 subscribers"
+forwarded_from_title = "Мемы про фуррей (местами сомнительные), нейроарт домашнего производства, немного веб-истории и веб-антропологии. ОСТОРОЖНО, МОГУТ БЫТЬ ТЕМЫ 18+! Тут нет порнографии, но может быть её обсуждение. · 189 subscribers"
 ids = [2298]
 
 [[extra.related]]

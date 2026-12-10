@@ -15,7 +15,7 @@ og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_websi
 prev_id = 2306
 prev_title = ""
 prev_body = "Tried #openai #dot - their virtual machine on the cloud: unreliable, because it stops after around 20 minutes of work, so I will continue batch #commons uploading from the local #codex"
-views = 4
+views = 6
 ids = [2307, 2308, 2309]
 
 [[extra.related]]

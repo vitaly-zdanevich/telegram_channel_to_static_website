@@ -17,7 +17,7 @@ next_body = "#car\n#death\nSource"
 prev_id = 2131
 prev_title = ""
 prev_body = "#music\n#germany\n#goth\n#cassette\n#cementery\nSource"
-views = 233
+views = 235
 ids = [2132]
 
 [[extra.related]]

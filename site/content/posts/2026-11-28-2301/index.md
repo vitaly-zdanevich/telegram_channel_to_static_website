@@ -18,10 +18,10 @@ next_body = "I did the #plugin for #audacity: export without reencoding - throug
 prev_id = 2300
 prev_title = ""
 prev_body = "#нагенерыши"
-views = 7
+views = 8
 forwarded_from = "нейрофуррятина"
 forwarded_from_url = "https://t.me/neurofurry/1112"
-forwarded_from_title = "Мемы про фуррей (местами сомнительные), нейроарт домашнего производства, немного веб-истории и веб-антропологии. ОСТОРОЖНО, МОГУТ БЫТЬ ТЕМЫ 18+! Тут нет порнографии, но может быть её обсуждение. · 190 subscribers"
+forwarded_from_title = "Мемы про фуррей (местами сомнительные), нейроарт домашнего производства, немного веб-истории и веб-антропологии. ОСТОРОЖНО, МОГУТ БЫТЬ ТЕМЫ 18+! Тут нет порнографии, но может быть её обсуждение. · 189 subscribers"
 ids = [2301, 2302]
 
 [[extra.related]]

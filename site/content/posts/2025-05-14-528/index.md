@@ -31,6 +31,6 @@ date = "2026-02-18"
 
 `fuse-archive f.rar ~/mnt/`  
 
-[https://github.com/google/fuse-archive](<https://github.com/google/fuse-archive> "FUSE file system for archives and compressed files (ZIP, RAR, 7Z, ISO, TGZ, XZ...) · 265 stars · Languages: C++ 51%, Python 39%, Roff 7% · 495 commits · 31 forks · Apache-2.0 · archived · last push 2026-09-19")
+[https://github.com/google/fuse-archive](<https://github.com/google/fuse-archive> "FUSE file system for archives and compressed files (ZIP, RAR, 7Z, ISO, TGZ, XZ...) · 265 stars · Languages: C++ 51%, Python 39%, Roff 7% · 495 commits · 32 forks · Apache-2.0 · archived · last push 2026-09-19")
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-528-5269656982653106298.jpg") }}
