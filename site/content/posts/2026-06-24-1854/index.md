@@ -47,7 +47,7 @@ label = "#telegram added a feature request Add option to cache/prefetch all or s
 date = "2026-03-17"
 +++
 
-{{ tag(t="llm") }} did big {{ tag(t="telegram") }} {{ tag(t="stickers") }}, even the {{ tag(t="pull_request") }} [https://github.com/telegramdesktop/tdesktop/issues/4117](<https://github.com/telegramdesktop/tdesktop/issues/4117> "Telegram Desktop messaging app · 33861 stars · Languages: C++ 94%, Python 4%, Objective-C++ 1% · 29769 commits · 7859 forks · 871 open issues/PRs · GPL-3.0 · last push 2026-12-11")  
+{{ tag(t="llm") }} did big {{ tag(t="telegram") }} {{ tag(t="stickers") }}, even the {{ tag(t="pull_request") }} [https://github.com/telegramdesktop/tdesktop/issues/4117](<https://github.com/telegramdesktop/tdesktop/issues/4117> "Telegram Desktop messaging app · 33874 stars · Languages: C++ 94%, Python 4%, Objective-C++ 1% · 29770 commits · 7871 forks · 870 open issues/PRs · GPL-3.0 · last push 2026-12-12")  
 
 [The patch](https://gitlab.com/vitaly-zdanevich-configs/gentoo--etc-portage--thinkpad-t430/-/blob/amd/patches/net-im/telegram-desktop/large-adaptive-sticker-preview.patch).
 

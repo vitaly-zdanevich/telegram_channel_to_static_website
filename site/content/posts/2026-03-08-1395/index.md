@@ -20,7 +20,7 @@ prev_body = "Кто-то сделал полноценный 3D-симулято
 views = 11
 forwarded_from = "запуск завтра"
 forwarded_from_url = "https://t.me/ctodaily/2017"
-forwarded_from_title = "Будни технического директора @samatg (ex-CTO Meduza, Bookmate, Pure) заказать услуги @samatg · чатик @ctodailychat · архив https://ctodaily.org · подкаст https://zapuskzavtra.com · 39 651 subscribers"
+forwarded_from_title = "Будни технического директора @samatg (ex-CTO Meduza, Bookmate, Pure) заказать услуги @samatg · чатик @ctodailychat · архив https://ctodaily.org · подкаст https://zapuskzavtra.com · 39 756 subscribers"
 ids = [1395]
 +++
 

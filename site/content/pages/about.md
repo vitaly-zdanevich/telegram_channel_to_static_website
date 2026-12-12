@@ -10,7 +10,7 @@ template = "page.html"
 
 Software Engineer, from Belarus, from 2022 living in Sakartvello (Georgia country UTC+4). Working with Golang, AWS. Program in Vim. Love Gentoo Linux. Respect free and open software. Contributor to Wikipedia and other projects.
 
-**20** subscribers · **1.61K** images · **326** videos · **35** files · **1.18K** links · **32** audios
+**21** subscribers · **1.61K** images · **326** videos · **35** files · **1.18K** links · **32** audios
 
 🎧 Podcast: [audio](https://vitaly-zdanevich.github.io/telegram_channel_to_static_website/podcast.xml) · [video](https://vitaly-zdanevich.github.io/telegram_channel_to_static_website/video-podcast.xml)
 
@@ -22,19 +22,20 @@ Software Engineer, from Belarus, from 2022 living in Sakartvello (Georgia countr
 
 
 
-In the git repository: **86.3 MB** — **8%** of the [1 GB GitHub Pages limit](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits).
+In the git repository: **144 MB** — **14%** of the [1 GB GitHub Pages limit](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits).
 
-In [GitHub Releases](https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases): **15.3 GB** of media files — outside git, so it doesn't count toward the limit.
+In [GitHub Releases](https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases): **15.6 GB** of media files — outside git, so it doesn't count toward the limit.
 
 By kind:
 
-- **Audio** 59.9 MB
-- **Images** 15.1 MB
+- **Audio** 84.5 MB
+- **Images** 48.7 MB
 - **Other** 8.1 MB
 - **Text** 3.1 MB
 
 Largest files:
 
+- 24.6 MB — comment-2033173701-1872-01.flac
 - [7.7 MB — Exigo1920x1200.exe](@/posts/2026-05-31-1802/index.md "With #llm I added 1920x1200 to #armiesofexigo #game And increased the #camera range.")
 - [5.5 MB — Каждые_7_лет_клетки_полностью_регенериру_3.mp3](@/posts/2024-08-25-129/index.md)
 - [5.5 MB — Каждые_7_лет_клетки_полностью_регенериру_5.mp3](@/posts/2024-08-25-129/index.md)
@@ -44,15 +45,14 @@ Largest files:
 - [5.1 MB — complex_numbers_-_39_загробный_мир.mp3](@/posts/2024-04-27-36/index.md "Part of our new opera")
 - [4.9 MB — Каждые_7_лет_клетки_полностью_регенериру_7.mp3](@/posts/2024-08-25-129/index.md)
 - [4.8 MB — Каждые_7_лет_клетки_полностью_регенериру_4.mp3](@/posts/2024-08-25-129/index.md)
-- [4.8 MB — кургинян_фристайл.mp3](@/posts/2024-11-27-204/index.md "#meanna #sergeykurginyan К моим мыслям о человеческом счастье всегда почему-то примешивалось что-то грустное, теперь же, при виде счастливого человека, мною овладело тяжелое чувство, близкое к отчаянию. А до чего же много на свете счастливых Вы взгляните на эту жизнь: наглость и праздность сильных, …")
 
-Generated in **32m 57s**.
+Generated in **30m 45s**.
 
-Last updated **2026-12-11 21:23 UTC** · [build log](https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/actions/runs/48872661671)
+Last updated **2026-12-12 20:08 UTC** · [build log](https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/actions/runs/49017138003)
 
 [Google Lighthouse scores (mobile):](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fvitaly%2Dzdanevich%2Egithub%2Eio%2Ftelegram%5Fchannel%5Fto%5Fstatic%5Fwebsite)
 
-- **Performance** 49
+- **Performance** 50
 - **Accessibility** 85
 - **Best Practices** 100
 - **SEO** 82

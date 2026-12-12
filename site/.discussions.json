@@ -8512,6 +8512,16 @@
             "body_html": "",
             "reply_to": 1651,
             "has_media": true,
+            "media": [
+              {
+                "kind": "video",
+                "file": "comment-2033173701-1721-01.mp4",
+                "storage": "release",
+                "source": "mtproto",
+                "media_id": 5292166875730450614,
+                "bytes": 185583713
+              }
+            ],
             "by_channel": true
           }
         ]
@@ -8530,6 +8540,15 @@
             "body_html": "",
             "reply_to": 1652,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1653-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414275,
+                "bytes": 109209
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8539,6 +8558,15 @@
             "body_html": "",
             "reply_to": 1652,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1654-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414279,
+                "bytes": 269260
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8548,6 +8576,15 @@
             "body_html": "",
             "reply_to": 1652,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1655-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414280,
+                "bytes": 282575
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8557,6 +8594,15 @@
             "body_html": "",
             "reply_to": 1652,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1656-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414281,
+                "bytes": 278124
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8566,6 +8612,15 @@
             "body_html": "",
             "reply_to": 1652,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1657-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414282,
+                "bytes": 262853
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8575,6 +8630,15 @@
             "body_html": "",
             "reply_to": 1652,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1658-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414283,
+                "bytes": 264679
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8584,6 +8648,15 @@
             "body_html": "",
             "reply_to": 1652,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1659-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414284,
+                "bytes": 268548
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8593,6 +8666,16 @@
             "body_html": "",
             "reply_to": 1652,
             "has_media": true,
+            "media": [
+              {
+                "kind": "video",
+                "file": "comment-2033173701-1660-01.mp4",
+                "storage": "release",
+                "source": "mtproto",
+                "media_id": 5292166875730449685,
+                "bytes": 2052959
+              }
+            ],
             "by_channel": true
           }
         ]
@@ -8611,6 +8694,15 @@
             "body_html": "",
             "reply_to": 1661,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1662-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414354,
+                "bytes": 521527
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8620,6 +8712,15 @@
             "body_html": "",
             "reply_to": 1661,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1663-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414363,
+                "bytes": 458277
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8629,6 +8730,15 @@
             "body_html": "",
             "reply_to": 1661,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1664-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414364,
+                "bytes": 480595
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8638,6 +8748,15 @@
             "body_html": "",
             "reply_to": 1661,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1665-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414365,
+                "bytes": 375143
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8647,6 +8766,15 @@
             "body_html": "",
             "reply_to": 1661,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1666-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414366,
+                "bytes": 399421
+              }
+            ],
             "by_channel": true
           }
         ]
@@ -8665,6 +8793,15 @@
             "body_html": "",
             "reply_to": 1667,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1677-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414410,
+                "bytes": 715371
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8674,6 +8811,15 @@
             "body_html": "",
             "reply_to": 1667,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1678-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414404,
+                "bytes": 752022
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8683,6 +8829,15 @@
             "body_html": "",
             "reply_to": 1667,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1679-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414407,
+                "bytes": 828676
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8692,6 +8847,15 @@
             "body_html": "",
             "reply_to": 1667,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1680-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414405,
+                "bytes": 796026
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8701,6 +8865,15 @@
             "body_html": "",
             "reply_to": 1667,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1681-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414406,
+                "bytes": 744386
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8710,6 +8883,15 @@
             "body_html": "",
             "reply_to": 1667,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1682-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414409,
+                "bytes": 553856
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8719,6 +8901,15 @@
             "body_html": "",
             "reply_to": 1667,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1683-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414408,
+                "bytes": 706963
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8728,6 +8919,15 @@
             "body_html": "",
             "reply_to": 1667,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1684-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414414,
+                "bytes": 621715
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8737,6 +8937,15 @@
             "body_html": "",
             "reply_to": 1667,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1685-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414412,
+                "bytes": 712290
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8746,6 +8955,15 @@
             "body_html": "",
             "reply_to": 1667,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1686-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414413,
+                "bytes": 726550
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8755,6 +8973,15 @@
             "body_html": "",
             "reply_to": 1667,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1687-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414411,
+                "bytes": 675797
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8764,6 +8991,15 @@
             "body_html": "",
             "reply_to": 1667,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1688-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414425,
+                "bytes": 673581
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8773,6 +9009,15 @@
             "body_html": "",
             "reply_to": 1667,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1689-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414426,
+                "bytes": 831323
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8782,6 +9027,15 @@
             "body_html": "",
             "reply_to": 1667,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1690-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414427,
+                "bytes": 837192
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8791,6 +9045,15 @@
             "body_html": "",
             "reply_to": 1667,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1691-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414429,
+                "bytes": 818494
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8800,6 +9063,15 @@
             "body_html": "",
             "reply_to": 1667,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1692-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414428,
+                "bytes": 601515
+              }
+            ],
             "by_channel": true
           }
         ]
@@ -8818,6 +9090,15 @@
             "body_html": "",
             "reply_to": 1693,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1694-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414438,
+                "bytes": 589102
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8827,6 +9108,15 @@
             "body_html": "",
             "reply_to": 1693,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1695-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414439,
+                "bytes": 593741
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8836,6 +9126,15 @@
             "body_html": "",
             "reply_to": 1693,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1696-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414440,
+                "bytes": 570562
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8845,6 +9144,15 @@
             "body_html": "",
             "reply_to": 1693,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1699-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414472,
+                "bytes": 564835
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8854,6 +9162,15 @@
             "body_html": "",
             "reply_to": 1693,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1700-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414476,
+                "bytes": 492788
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8863,6 +9180,15 @@
             "body_html": "",
             "reply_to": 1693,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1701-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414473,
+                "bytes": 510375
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8872,6 +9198,15 @@
             "body_html": "",
             "reply_to": 1693,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1702-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414475,
+                "bytes": 536205
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8881,6 +9216,15 @@
             "body_html": "",
             "reply_to": 1693,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1703-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414474,
+                "bytes": 513257
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8890,6 +9234,15 @@
             "body_html": "",
             "reply_to": 1693,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1704-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414484,
+                "bytes": 443524
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8899,6 +9252,15 @@
             "body_html": "",
             "reply_to": 1693,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1705-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414485,
+                "bytes": 342726
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8908,6 +9270,15 @@
             "body_html": "",
             "reply_to": 1693,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1708-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414498,
+                "bytes": 260316
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8917,6 +9288,15 @@
             "body_html": "",
             "reply_to": 1693,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1709-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414500,
+                "bytes": 369833
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8926,6 +9306,15 @@
             "body_html": "",
             "reply_to": 1693,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1710-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414499,
+                "bytes": 275357
+              }
+            ],
             "by_channel": true
           },
           {
@@ -8935,6 +9324,15 @@
             "body_html": "",
             "reply_to": 1693,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1711-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414501,
+                "bytes": 319230
+              }
+            ],
             "by_channel": true
           }
         ]
@@ -8953,6 +9351,15 @@
             "body_html": "",
             "reply_to": 1697,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1698-01.jpg",
+                "source": "mtproto",
+                "media_id": 5291909495980233732,
+                "bytes": 151049
+              }
+            ],
             "by_channel": true
           }
         ]
@@ -8979,6 +9386,15 @@
             "body_html": "",
             "reply_to": 1707,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1712-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414505,
+                "bytes": 402378
+              }
+            ],
             "by_channel": true
           }
         ]
@@ -9005,6 +9421,15 @@
             "body_html": "",
             "reply_to": 1714,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1715-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414517,
+                "bytes": 210674
+              }
+            ],
             "by_channel": true
           }
         ]
@@ -9023,6 +9448,15 @@
             "body_html": "",
             "reply_to": 1716,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1717-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190414526,
+                "bytes": 203703
+              }
+            ],
             "by_channel": true
           }
         ]
@@ -9065,6 +9499,15 @@
             "body_html": "",
             "reply_to": 1723,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1724-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190415016,
+                "bytes": 202398
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9074,6 +9517,15 @@
             "body_html": "",
             "reply_to": 1723,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1725-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190415020,
+                "bytes": 175193
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9083,6 +9535,15 @@
             "body_html": "",
             "reply_to": 1723,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1726-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190415021,
+                "bytes": 143232
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9092,6 +9553,15 @@
             "body_html": "",
             "reply_to": 1723,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1727-01.jpg",
+                "source": "mtproto",
+                "media_id": 5292166876190415022,
+                "bytes": 148413
+              }
+            ],
             "by_channel": true
           }
         ]
@@ -9158,6 +9628,16 @@
             "body_html": "#webdesign\n#webgl",
             "reply_to": 1734,
             "has_media": true,
+            "media": [
+              {
+                "kind": "video",
+                "file": "comment-2033173701-1747-01.mp4",
+                "storage": "release",
+                "source": "mtproto",
+                "media_id": 5291805295318702732,
+                "bytes": 98111584
+              }
+            ],
             "by_channel": true
           }
         ]
@@ -9344,6 +9824,15 @@
             "body_html": "",
             "reply_to": 1761,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1771-01.jpg",
+                "source": "mtproto",
+                "media_id": 5303487795802347310,
+                "bytes": 457381
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9353,6 +9842,15 @@
             "body_html": "",
             "reply_to": 1761,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1772-01.jpg",
+                "source": "mtproto",
+                "media_id": 5303487795802347311,
+                "bytes": 406590
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9362,6 +9860,15 @@
             "body_html": "",
             "reply_to": 1761,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1773-01.jpg",
+                "source": "mtproto",
+                "media_id": 5303487795802347313,
+                "bytes": 396326
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9371,6 +9878,15 @@
             "body_html": "",
             "reply_to": 1761,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1774-01.jpg",
+                "source": "mtproto",
+                "media_id": 5303487795802347312,
+                "bytes": 427187
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9380,6 +9896,15 @@
             "body_html": "",
             "reply_to": 1761,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1775-01.jpg",
+                "source": "mtproto",
+                "media_id": 5303487795802347314,
+                "bytes": 516738
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9389,6 +9914,15 @@
             "body_html": "",
             "reply_to": 1761,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1776-01.jpg",
+                "source": "mtproto",
+                "media_id": 5303487795802347316,
+                "bytes": 241116
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9398,6 +9932,15 @@
             "body_html": "",
             "reply_to": 1761,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1777-01.jpg",
+                "source": "mtproto",
+                "media_id": 5303487795802347317,
+                "bytes": 258248
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9407,6 +9950,15 @@
             "body_html": "",
             "reply_to": 1761,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1778-01.jpg",
+                "source": "mtproto",
+                "media_id": 5303487795802347318,
+                "bytes": 359685
+              }
+            ],
             "by_channel": true
           }
         ]
@@ -9457,6 +10009,15 @@
             "body_html": "",
             "reply_to": 1786,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1788-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111717,
+                "bytes": 294479
+              }
+            ],
             "by_channel": true
           }
         ]
@@ -9507,6 +10068,15 @@
             "body_html": "",
             "reply_to": 1809,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1819-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111719,
+                "bytes": 118019
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9516,6 +10086,15 @@
             "body_html": "",
             "reply_to": 1809,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1820-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111721,
+                "bytes": 286937
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9525,6 +10104,15 @@
             "body_html": "",
             "reply_to": 1809,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1821-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111720,
+                "bytes": 231764
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9534,6 +10122,15 @@
             "body_html": "",
             "reply_to": 1809,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1822-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111722,
+                "bytes": 267420
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9543,6 +10140,15 @@
             "body_html": "",
             "reply_to": 1809,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1823-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111723,
+                "bytes": 193706
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9552,6 +10158,15 @@
             "body_html": "",
             "reply_to": 1809,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1824-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111724,
+                "bytes": 218616
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9561,6 +10176,15 @@
             "body_html": "",
             "reply_to": 1809,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1825-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111725,
+                "bytes": 100957
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9570,6 +10194,15 @@
             "body_html": "",
             "reply_to": 1809,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1826-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111726,
+                "bytes": 161399
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9579,6 +10212,15 @@
             "body_html": "",
             "reply_to": 1809,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1827-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111727,
+                "bytes": 376852
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9588,6 +10230,15 @@
             "body_html": "",
             "reply_to": 1809,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1828-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111728,
+                "bytes": 375582
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9597,6 +10248,15 @@
             "body_html": "",
             "reply_to": 1809,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1829-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111730,
+                "bytes": 468752
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9606,6 +10266,15 @@
             "body_html": "",
             "reply_to": 1809,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1830-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111729,
+                "bytes": 347002
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9615,6 +10284,15 @@
             "body_html": "",
             "reply_to": 1809,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1831-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111732,
+                "bytes": 290960
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9624,6 +10302,15 @@
             "body_html": "",
             "reply_to": 1809,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1832-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111731,
+                "bytes": 127701
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9633,6 +10320,15 @@
             "body_html": "",
             "reply_to": 1809,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1833-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111733,
+                "bytes": 134132
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9642,6 +10338,15 @@
             "body_html": "",
             "reply_to": 1809,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1834-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111735,
+                "bytes": 253707
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9651,6 +10356,15 @@
             "body_html": "",
             "reply_to": 1809,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1835-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111734,
+                "bytes": 269763
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9660,6 +10374,15 @@
             "body_html": "",
             "reply_to": 1809,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1836-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111736,
+                "bytes": 127362
+              }
+            ],
             "by_channel": true
           }
         ]
@@ -9686,6 +10409,15 @@
             "body_html": "",
             "reply_to": 1843,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1853-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111737,
+                "bytes": 365320
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9695,6 +10427,15 @@
             "body_html": "",
             "reply_to": 1843,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1854-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111738,
+                "bytes": 338599
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9704,6 +10445,15 @@
             "body_html": "",
             "reply_to": 1843,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1855-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111739,
+                "bytes": 387769
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9713,6 +10463,15 @@
             "body_html": "",
             "reply_to": 1843,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1856-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111741,
+                "bytes": 406468
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9722,6 +10481,15 @@
             "body_html": "",
             "reply_to": 1843,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1857-01.jpg",
+                "source": "mtproto",
+                "media_id": 5312395970291111740,
+                "bytes": 387813
+              }
+            ],
             "by_channel": true
           }
         ]
@@ -9772,6 +10540,15 @@
             "body_html": "",
             "reply_to": 1863,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1864-01.jpg",
+                "source": "mtproto",
+                "media_id": 5332432237540086299,
+                "bytes": 318466
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9781,6 +10558,15 @@
             "body_html": "",
             "reply_to": 1863,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1865-01.jpg",
+                "source": "mtproto",
+                "media_id": 5332432237540086300,
+                "bytes": 294826
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9790,6 +10576,15 @@
             "body_html": "",
             "reply_to": 1863,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1866-01.jpg",
+                "source": "mtproto",
+                "media_id": 5332432237540086301,
+                "bytes": 380562
+              }
+            ],
             "by_channel": true
           }
         ]
@@ -9808,6 +10603,15 @@
             "body_html": "<a href='https://www.idealo.de/preisvergleich/OffersOfProduct/200038660_-poppy-i-disagree-vinyl.html'>https://www.idealo.de/preisvergleich/OffersOfProduct/200038660_-poppy-i-disagree-vinyl.html</a>",
             "reply_to": 1867,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1869-01.jpg",
+                "source": "mtproto",
+                "media_id": 5332432237540086305,
+                "bytes": 327405
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9817,6 +10621,15 @@
             "body_html": "",
             "reply_to": 1867,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1870-01.jpg",
+                "source": "mtproto",
+                "media_id": 5332432237540086306,
+                "bytes": 404554
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9835,6 +10648,16 @@
             "body_html": "#music\n\n<a href='https://www.facebook.com/Poppy'>https://www.facebook.com/Poppy</a>\n\n<a href='https://impoppy.com/'>https://impoppy.com/</a>",
             "reply_to": 1867,
             "has_media": true,
+            "media": [
+              {
+                "kind": "audio",
+                "file": "comment-2033173701-1872-01.flac",
+                "title": "Poppy — I Disagree",
+                "source": "mtproto",
+                "media_id": 5332432237080121687,
+                "bytes": 25797869
+              }
+            ],
             "by_channel": true
           },
           {
@@ -9844,6 +10667,15 @@
             "body_html": "<a href='https://shop.revolvermag.com/products/poppy-oversized-tote-bag'>https://shop.revolvermag.com/products/poppy-oversized-tote-bag</a>",
             "reply_to": 1867,
             "has_media": true,
+            "media": [
+              {
+                "kind": "photo",
+                "file": "comment-2033173701-1873-01.jpg",
+                "source": "mtproto",
+                "media_id": 5332432237540086323,
+                "bytes": 308361
+              }
+            ],
             "by_channel": true
           }
         ]

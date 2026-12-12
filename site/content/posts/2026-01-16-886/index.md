@@ -18,7 +18,7 @@ next_body = "#commons: #count uploads from a specific user for a period of time,
 prev_id = 879
 prev_title = ""
 prev_body = "#belarus\n#architecture\n#castle\n#globustut\nKosava Castle\nSource"
-views = 12
+views = 13
 ids = [886]
 
 [[extra.related]]
