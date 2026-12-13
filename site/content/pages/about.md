@@ -22,19 +22,20 @@ Software Engineer, from Belarus, from 2022 living in Sakartvello (Georgia countr
 
 
 
-In the git repository: **144 MB** — **14%** of the [1 GB GitHub Pages limit](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits).
+In the git repository: **256 MB** — **25%** of the [1 GB GitHub Pages limit](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits).
 
 In [GitHub Releases](https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases): **15.6 GB** of media files — outside git, so it doesn't count toward the limit.
 
 By kind:
 
-- **Audio** 84.5 MB
-- **Images** 48.7 MB
+- **Images** 130 MB
+- **Audio** 116 MB
 - **Other** 8.1 MB
-- **Text** 3.1 MB
+- **Text** 3.2 MB
 
 Largest files:
 
+- 31.0 MB — comment-2033173701-718-01.flac
 - 24.6 MB — comment-2033173701-1872-01.flac
 - [7.7 MB — Exigo1920x1200.exe](@/posts/2026-05-31-1802/index.md "With #llm I added 1920x1200 to #armiesofexigo #game And increased the #camera range.")
 - [5.5 MB — Каждые_7_лет_клетки_полностью_регенериру_3.mp3](@/posts/2024-08-25-129/index.md)
@@ -44,15 +45,14 @@ Largest files:
 - [5.1 MB — Каждые_7_лет_клетки_полностью_регенериру_2.mp3](@/posts/2024-08-25-129/index.md)
 - [5.1 MB — complex_numbers_-_39_загробный_мир.mp3](@/posts/2024-04-27-36/index.md "Part of our new opera")
 - [4.9 MB — Каждые_7_лет_клетки_полностью_регенериру_7.mp3](@/posts/2024-08-25-129/index.md)
-- [4.8 MB — Каждые_7_лет_клетки_полностью_регенериру_4.mp3](@/posts/2024-08-25-129/index.md)
 
-Generated in **30m 45s**.
+Generated in **17m 30s**.
 
-Last updated **2026-12-12 20:08 UTC** · [build log](https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/actions/runs/49017138003)
+Last updated **2026-12-13 19:21 UTC** · [build log](https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/actions/runs/49150497437)
 
 [Google Lighthouse scores (mobile):](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fvitaly%2Dzdanevich%2Egithub%2Eio%2Ftelegram%5Fchannel%5Fto%5Fstatic%5Fwebsite)
 
-- **Performance** 50
+- **Performance** 55
 - **Accessibility** 85
 - **Best Practices** 100
 - **SEO** 82
