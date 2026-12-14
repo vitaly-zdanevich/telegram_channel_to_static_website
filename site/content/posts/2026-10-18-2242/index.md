@@ -41,9 +41,9 @@ label = "#death #grandmother #drink #kitchen #spirit"
 date = "2026-06-30"
 
 [[extra.related]]
-path = "@/posts/2026-10-18-2241/index.md"
-label = "#ai #spirit By bennettreloaded, source"
-date = "2026-10-18"
+path = "@/posts/2026-12-14-2310/index.md"
+label = "#life Computer from #xbox, actually - just a browser for now."
+date = "2026-12-14"
 +++
 
 {{ tag(t="eso") }}  

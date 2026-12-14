@@ -8,7 +8,7 @@ days = ["2025-09-10"]
 tags = ["map", "isis"]
 
 [extra]
-discussions_html = "<section class='discussions' aria-labelledby='comments-heading-669'><h2 id='comments-heading-669'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-983'><div class='comment-meta'><span class='comment-author'>Илья</span> · <a href='https://t.me/vitaly_zdanevich_chan/669?comment=983'><time datetime='2026-01-12T22:40:20+00:00'>2026-01-12 22:40 +00:00</time></a></div><div class='comment-body'></div><p class='comment-attachment'><a href='https://t.me/vitaly_zdanevich_chan/669?comment=983'>Attachment (not archived)</a></p></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/669?comment=0'>Reply on Telegram</a></p></section>"
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-669'><h2 id='comments-heading-669'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-983'><div class='comment-meta'><span class='comment-author'>Илья</span> · <a href='https://t.me/vitaly_zdanevich_chan/669?comment=983'><time datetime='2026-01-12T22:40:20+00:00'>2026-01-12 22:40 +00:00</time></a></div><div class='comment-body'></div><div class='comment-media'><video controls preload=\"metadata\" src=\"https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/media/comment-2033173701-983-01.mp4\"></video></div></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/669?comment=0'>Reply on Telegram</a></p></section>"
 id = 669
 day = "2025-09-10"
 tg_url = "https://t.me/vitaly_zdanevich_chan/669"

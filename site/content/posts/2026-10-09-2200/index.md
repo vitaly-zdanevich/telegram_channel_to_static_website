@@ -20,7 +20,7 @@ prev_body = "#golang\n#race\npackage main\nimport \"fmt\"\nfunc main() {\nvar do
 views = 10
 forwarded_from = "FroZi"
 forwarded_from_url = "https://t.me/aiFroZi/1310"
-forwarded_from_title = "Никогда не поздно. @Nyto4no - по всем вопросам https://t.me/FroZiwtf мой шитпост на русском. https://x.com/Fr0oZi образец амбассадора https://www.youtube.com/@FroZi-AI - мой YouTube канал. · 3 751 subscribers"
+forwarded_from_title = "Никогда не поздно. @Nyto4no - по всем вопросам https://t.me/FroZiwtf мой шитпост на русском. https://x.com/Fr0oZi образец амбассадора https://www.youtube.com/@FroZi-AI - мой YouTube канал. · 3 754 subscribers"
 ids = [2200]
 
 [[extra.related]]
@@ -53,7 +53,7 @@ date = "2025-02-21"
 
 Нужны Warcraft III 1.26a и файлы CS 1.6.  
 
-Репозиторий: [https://github.com/YazgulDev/warcraft-cs](<https://github.com/YazgulDev/warcraft-cs> "Counter-Strike-style offline FPS for Warcraft III 1.26a: RoC/TFT, gold buy menu, squads, configurable weapons and CS audio · 72 stars · Languages: C++ 76%, PowerShell 12%, Python 6% · 314 commits · 8 forks · 2 open issues/PRs · Apache-2.0 · last push 2026-11-09")  
+Репозиторий: [https://github.com/YazgulDev/warcraft-cs](<https://github.com/YazgulDev/warcraft-cs> "Counter-Strike-style offline FPS for Warcraft III 1.26a: RoC/TFT, gold buy menu, squads, configurable weapons and CS audio · 73 stars · Languages: C++ 76%, PowerShell 12%, Python 6% · 314 commits · 8 forks · 2 open issues/PRs · Apache-2.0 · last push 2026-11-09")  
 
 Видео автора мода: [https://www.youtube.com/watch?v=hW0TytuwpRA](<https://www.youtube.com/watch?v=hW0TytuwpRA> "Playing Counter Strike 1.6 in Warcraft 3 mod")
 

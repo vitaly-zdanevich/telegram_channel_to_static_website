@@ -19,7 +19,7 @@ next_body = "#vr\nSource"
 prev_id = 835
 prev_title = ""
 prev_body = "#webdesign\n#petersburg\n#theater"
-views = 25
+views = 26
 ids = [836]
 
 [[extra.related]]

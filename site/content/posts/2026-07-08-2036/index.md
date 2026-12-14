@@ -36,14 +36,14 @@ label = "#captcha"
 date = "2026-04-19"
 
 [[extra.related]]
+path = "@/posts/2026-12-14-2310/index.md"
+label = "#life Computer from #xbox, actually - just a browser for now."
+date = "2026-12-14"
+
+[[extra.related]]
 path = "@/posts/2026-08-09-2133/index.md"
 label = "#car #death"
 date = "2026-08-09"
-
-[[extra.related]]
-path = "@/posts/2025-10-22-716/index.md"
-label = "#medicine #death"
-date = "2025-10-22"
 +++
 
 {{ tag(t="life") }}  

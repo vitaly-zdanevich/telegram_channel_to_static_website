@@ -21,6 +21,11 @@ views = 29
 ids = [717]
 
 [[extra.related]]
+path = "@/posts/2026-12-14-2310/index.md"
+label = "#life Computer from #xbox, actually - just a browser for now."
+date = "2026-12-14"
+
+[[extra.related]]
 path = "@/posts/2026-09-15-2144/index.md"
 label = "#vr #life #blackmirror By dariagirnik"
 date = "2026-09-15"

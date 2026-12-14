@@ -17,7 +17,7 @@ next_body = "#arsenmarkaryan\n#alexjones\n#warhammer"
 prev_id = 393
 prev_title = ""
 prev_body = "Channel photo updated"
-views = 65
+views = 66
 ids = [394]
 
 [[extra.related]]

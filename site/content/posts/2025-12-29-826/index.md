@@ -18,7 +18,7 @@ next_body = "My #ram price is going up"
 prev_id = 825
 prev_title = ""
 prev_body = "#webdesign"
-views = 32
+views = 33
 ids = [826]
 
 [[extra.related]]

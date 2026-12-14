@@ -27,6 +27,11 @@ label = "#xbox #xbox360 #gameconsole #custom #glass From"
 date = "2026-06-15"
 
 [[extra.related]]
+path = "@/posts/2026-12-14-2310/index.md"
+label = "#life Computer from #xbox, actually - just a browser for now."
+date = "2026-12-14"
+
+[[extra.related]]
 path = "@/posts/2026-03-01-1269/index.md"
 label = "#webdesign #blue"
 date = "2026-03-01"
@@ -40,11 +45,6 @@ date = "2026-06-16"
 path = "@/posts/2026-06-15-1829/index.md"
 label = "#tech #psp #finalfantasy"
 date = "2026-06-15"
-
-[[extra.related]]
-path = "@/posts/2026-01-29-1013/index.md"
-label = "#webdesign #blue #batumi"
-date = "2026-01-29"
 +++
 
 {{ tag(t="xbox") }}  

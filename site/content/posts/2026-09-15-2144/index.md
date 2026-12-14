@@ -31,6 +31,11 @@ label = "#vr"
 date = "2024-11-04"
 
 [[extra.related]]
+path = "@/posts/2026-12-14-2310/index.md"
+label = "#life Computer from #xbox, actually - just a browser for now."
+date = "2026-12-14"
+
+[[extra.related]]
 path = "@/posts/2025-10-22-717/index.md"
 label = "#life #deep #silence Почему ты всё время молчишь, у тебя нет тем для разговора"
 date = "2025-10-22"
@@ -39,11 +44,6 @@ date = "2025-10-22"
 path = "@/posts/2025-03-16-426/index.md"
 label = "#life #esoteric #brodsky"
 date = "2025-03-16"
-
-[[extra.related]]
-path = "@/posts/2026-10-18-2242/index.md"
-label = "#eso #spirit #life #death By bennettreloaded, source"
-date = "2026-10-18"
 +++
 
 {{ tag(t="vr") }}  
