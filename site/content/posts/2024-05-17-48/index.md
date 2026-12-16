@@ -22,4 +22,4 @@ ids = [48]
 
 Overlay toolbars in Firefox, like in Safari!  
 
-[https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/overlay_fullscreen_toolbars.css](<https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/overlay_fullscreen_toolbars.css> "Collection of userstyles affecting the browser · 4596 stars · Languages: CSS 91%, JavaScript 8%, Python 1% · 1349 commits · 366 forks · 81 open issues/PRs · MPL-2.0 · last push 2026-12-13")
+[https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/overlay_fullscreen_toolbars.css](<https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/overlay_fullscreen_toolbars.css> "Collection of userstyles affecting the browser · 4601 stars · Languages: CSS 91%, JavaScript 8%, Python 1% · 1350 commits · 366 forks · 83 open issues/PRs · MPL-2.0 · last push 2026-12-15")

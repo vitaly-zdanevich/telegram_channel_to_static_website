@@ -11,6 +11,7 @@ tags = ["art", "depressive", "fear", "horn"]
 id = 2223
 day = "2026-10-13"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2223"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2223-5364077865814662422-y-718x1280-95375.jpg"
 next_id = 2224
 next_title = ""
 next_body = "#forest\n#cup\n#autumn\nSource"
@@ -52,5 +53,7 @@ date = "2026-10-13"
 {{ tag(t="horn") }}
 
 {{ pinterest(url="https://www.pinterest.com/pin/96475617015566011/") }}
+
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2223-5364077865814662422-y-718x1280-95375.jpg") }}
 
 👍 1

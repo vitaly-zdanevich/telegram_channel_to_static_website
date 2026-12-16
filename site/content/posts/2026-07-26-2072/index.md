@@ -11,6 +11,7 @@ tags = ["beige", "headphones", "love", "bear"]
 id = 2072
 day = "2026-07-26"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2072"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2072-5418053862284795574-y-720x1280-229494.jpg"
 next_id = 2073
 next_title = ""
 next_body = "#toy\n#animal\n#antlers\nSource"
@@ -52,3 +53,5 @@ date = "2026-02-21"
 {{ tag(t="bear") }}
 
 {{ pinterest(url="https://www.pinterest.com/pin/96475617015276603/") }}
+
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2072-5418053862284795574-y-720x1280-229494.jpg") }}

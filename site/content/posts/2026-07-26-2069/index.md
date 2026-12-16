@@ -11,12 +11,13 @@ tags = ["fashion", "ears", "hood", "cat", "green"]
 id = 2069
 day = "2026-07-26"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2069"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2069-5418053862284795564-y-736x951-137666.jpg"
 next_id = 2070
 next_title = ""
 next_body = "#psp\n#vita\n#game\nSource"
 prev_id = 2067
 prev_title = ""
-prev_body = "Моя #лекция про #evernote проекты, #saas, #everpublich на #zola - для публикации ноутбука в статический сайт, без #api\n#friendsbar\n#batumi\neverpublich.my\nПатч для больших стикеров в #telegram\n#titleonhover\nreeknote evernote cli\nМой синхронизатор Телеграм канала в сайт\nTo Evernote: Pinterest, [Wikipedia]( \"Daily GitHub Action that syncs a Wikipedia user's edits to Evernote — one note per edit (clickable editor, date, size change, diff link, an… · 0 stars · Languages: Python 100% · 53 commits · MIT · last push 2026-12-13\"), YandexMusic\nqt6 Evernote app\nrepack of the Evernote app\nYouTube\nВсе линки"
+prev_body = "Моя #лекция про #evernote проекты, #saas, #everpublich на #zola - для публикации ноутбука в статический сайт, без #api\n#friendsbar\n#batumi\neverpublich.my\nПатч для больших стикеров в #telegram\n#titleonhover\nreeknote evernote cli\nМой синхронизатор Телеграм канала в сайт\nTo Evernote: Pinterest, [Wikipedia]( \"Daily GitHub Action that syncs a Wikipedia user's edits to Evernote — one note per edit (clickable editor, date, size change, diff link, an… · 0 stars · Languages: Python 100% · 54 commits · MIT · last push 2026-12-15\"), YandexMusic\nqt6 Evernote app\nrepack of the Evernote app\nYouTube\nВсе линки"
 views = 23
 ids = [2069]
 
@@ -53,3 +54,5 @@ date = "2025-09-30"
 {{ tag(t="green") }}
 
 {{ pinterest(url="https://www.pinterest.com/pin/96475617015277561/") }}
+
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2069-5418053862284795564-y-736x951-137666.jpg") }}

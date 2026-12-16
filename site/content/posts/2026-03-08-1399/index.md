@@ -20,7 +20,7 @@ prev_body = "Заметил интересный тренд: после выхо
 views = 13
 forwarded_from = "Daniilak — Канал"
 forwarded_from_url = "https://t.me/daniilak/1724"
-forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 8 596 subscribers"
+forwarded_from_title = "Публикую собственные проекты в сфере программирования для души Рекламирую Чебоксары Для вопросов: @quokking Рекламы в канале нет · 8 554 subscribers"
 ids = [1399]
 
 [[extra.related]]

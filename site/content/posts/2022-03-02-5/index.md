@@ -62,14 +62,14 @@ date = "2026-10-12"
 <https://www.theverge.com/2018/5/15/17353194/lunar-library-wikipedia-moon-arch-foundation-astrobotic-spacex>  
 <https://mashable.com/article/moon-library-beresheet-crash-wikipedia>  
 <https://www.space.com/40598-lunar-library-wikipedia-astrobotic-moon-mission.html>  
-<https://en.wikipedia.org/wiki/Buddhism>  
+[https://en.wikipedia.org/wiki/Buddhism](<https://en.wikipedia.org/wiki/Buddhism> "Buddhism, also known as Buddhadharma and Dharmavinaya (transl. \"doctrines and disciplines\"), is an Indian religion and philosophy based on teachings attributed to the Buddha, a śramaṇa (wandering ascetic) and religious teacher who lived in 6th-4th century BCE. Buddhism is the world's fourth-large…")  
 
 <http://www.buddhanet.net/pdf_file/buddasa.pdf>  
 [https://judaism.stackexchange.com](https://judaism.stackexchange.com/)  
 [https://buddhism.stackexchange.com](https://buddhism.stackexchange.com/)  
 [https://christianity.stackexchange.com](https://christianity.stackexchange.com/)  
 
-<https://en.wikipedia.org/wiki/Randomized_controlled_trial>  
+[https://en.wikipedia.org/wiki/Randomized_controlled_trial](<https://en.wikipedia.org/wiki/Randomized_controlled_trial> "A randomized controlled trial (RCT) is a type of statistical experiment designed to evaluate the efficacy or safety of an intervention by minimizing bias through the random allocation of participants to one or more comparison groups. In this approach, at least one group receives the intervention…")  
 
 <https://www.webmd.com/depression/news/20170815/us-antidepressant-use-jumps-65-percent-in-15-years>  
 <https://www.cdc.gov/nchs/products/databriefs/db377.htm>  
@@ -77,11 +77,11 @@ date = "2026-10-12"
 "Коллапс моей личности" [https://youtu.be/5pkrlZGFzF0](<https://youtu.be/5pkrlZGFzF0> "коллапс моей личности")  
 
 <https://www.belta.by/society/view/osnovnye-pokazateli-avarijnosti-na-dorogah-belarusi-10-let-ustojchivo-sokraschajutsja-177484-2016>  
-[https://ru.wikipedia.org/wiki/Велодвижение\_в\_Белоруссии](https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%BE%D0%B4%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B2_%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%B8%D0%B8)  
+[https://ru.wikipedia.org/wiki/Велодвижение\_в\_Белоруссии](<https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%BE%D0%B4%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B2_%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%B8%D0%B8> "Велодвиже́ние в Беларуси — использование велосипеда как утилитарного транспорта вместо автомобиля и автобуса, рекреации, а также активности направленные на улучшение инфраструктуры для велосипедистов: понижение бордюров, создание велодорожек разного типа, увеличение количества велопарковок и вело…")  
 
 [https://www.belstat.gov.by](https://www.belstat.gov.by/)  
 
-[https://ru.wikipedia.org/wiki/Исачёв,\_Александр\_Анатольевич](https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%B0%D1%87%D1%91%D0%B2,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%90%D0%BD%D0%B0%D1%82%D0%BE%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87)  
+[https://ru.wikipedia.org/wiki/Исачёв,\_Александр\_Анатольевич](<https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%B0%D1%87%D1%91%D0%B2,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%90%D0%BD%D0%B0%D1%82%D0%BE%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87> "Алекса́ндр Анато́льевич Исачёв (бел. Алякса́ндр Анато́льевіч Ісачо́ў; 11 11 января 1955, Озаричи, Гомельская область — 5 декабря 1987 или 1986) — советский художник, график.")  
 
 <https://wiki.openstreetmap.org/wiki/Tag:natural=tree>  
 

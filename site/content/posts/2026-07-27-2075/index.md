@@ -11,6 +11,7 @@ tags = ["animal", "mouse", "grass", "ground", "watering", "cares"]
 id = 2075
 day = "2026-07-27"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2075"
+og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2075-5422557461912164384-y-736x982-91280.jpg"
 next_id = 2076
 next_title = ""
 next_body = "What a nice #arabic #logo"
@@ -54,3 +55,5 @@ date = "2026-03-13"
 {{ tag(t="cares") }}
 
 {{ pinterest(url="https://www.pinterest.com/pin/96475617015283430/") }}
+
+{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2075-5422557461912164384-y-736x982-91280.jpg") }}
