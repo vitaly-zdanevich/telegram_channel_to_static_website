@@ -11,7 +11,6 @@ tags = ["toy", "craft", "horn"]
 id = 2226
 day = "2026-10-13"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2226"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2226-5364077865814662426-y-736x835-98710.jpg"
 next_id = 2227
 next_title = ""
 next_body = "#toy\n#craft\n#love\nSource\nElly Vishnevsky\nwww.vishnya.etsy.com\nwww.vishnya.com"
@@ -52,5 +51,3 @@ date = "2026-10-13"
 {{ tag(t="horn") }}
 
 {{ pinterest(url="https://www.pinterest.com/pin/96475617015565992/") }}
-
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2226-5364077865814662426-y-736x835-98710.jpg") }}

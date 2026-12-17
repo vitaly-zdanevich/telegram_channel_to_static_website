@@ -11,7 +11,6 @@ tags = ["anime", "war", "ground"]
 id = 2074
 day = "2026-07-27"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2074"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2074-5422557461912164382-x-474x474-54273.jpg"
 next_id = 2075
 next_title = ""
 next_body = "#animal\n#mouse\n#grass\n#ground\n#watering\n#cares\nSource"
@@ -52,5 +51,3 @@ date = "2026-07-29"
 {{ tag(t="ground") }}
 
 {{ pinterest(url="https://www.pinterest.com/pin/96475617015283703/") }}
-
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2074-5422557461912164382-x-474x474-54273.jpg") }}

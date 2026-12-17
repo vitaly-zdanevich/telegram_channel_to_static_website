@@ -11,7 +11,6 @@ tags = ["psp", "vita", "game"]
 id = 2070
 day = "2026-07-26"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2070"
-og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2070-5418053862284795572-y-720x1280-203865.jpg"
 next_id = 2071
 next_title = ""
 next_body = "#food\n#hare\n#banana\n#blueberry\nSource"
@@ -52,5 +51,3 @@ date = "2026-02-03"
 {{ tag(t="game") }}
 
 {{ pinterest(url="https://www.pinterest.com/pin/96475617015277537/") }}
-
-{{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2070-5418053862284795572-y-720x1280-203865.jpg") }}

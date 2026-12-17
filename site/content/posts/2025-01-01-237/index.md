@@ -8,6 +8,7 @@ days = ["2025-01-01"]
 tags = ["ai", "LLM", "КогнитивныеИскажения", "ПолитическаяПредвзятость"]
 
 [extra]
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-237'><h2 id='comments-heading-237'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-2033173701-233'><div class='comment-meta'><span class='comment-author'>Катюша</span> · <a href='https://t.me/vitaly_zdanevich_chan/238?comment=233'><time datetime='2025-01-03T14:13:23+00:00'>2025-01-03 14:13 +00:00</time></a></div><div class='comment-body'>Офигеть, айсикью 120 это уровень аспиранта?? У меня 137 в универе было, госпаде, скоро даже чайник умнее меня будет😐</div></li></ol><p><a href='https://t.me/vitaly_zdanevich_chan/238?comment=0'>Reply on Telegram</a></p></section>"
 id = 237
 day = "2025-01-01"
 tg_url = "https://t.me/vitaly_zdanevich_chan/237"
@@ -21,7 +22,7 @@ prev_body = "Its real"
 views = 50
 forwarded_from = "Малоизвестное интересное"
 forwarded_from_url = "https://t.me/theworldisnoteasy/2010"
-forwarded_from_title = "Авторский взгляд через призму новейших исследований на наше понимание реальности, человеческой сущности и того, как ИИ меняет их. Зарегистрирован в РКН. Зеркало канала - https://dzen.ru/the_world_is_not_easy Рекламы и ВП в канале нет. Пиши… · 74 826 subscribers"
+forwarded_from_title = "Авторский взгляд через призму новейших исследований на наше понимание реальности, человеческой сущности и того, как ИИ меняет их. Зарегистрирован в РКН. Зеркало канала - https://dzen.ru/the_world_is_not_easy Рекламы и ВП в канале нет. Пиши… · 74 824 subscribers"
 ids = [237, 238]
 
 [[extra.related]]
