@@ -15,7 +15,7 @@ og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_websi
 prev_id = 2307
 prev_title = ""
 prev_body = "#stat\n#yandexmusic\n#nightwish\n#tatu\n#complexnumbers\nBut mostly: #podzorova"
-views = 5
+views = 8
 ids = [2310]
 
 [[extra.related]]
