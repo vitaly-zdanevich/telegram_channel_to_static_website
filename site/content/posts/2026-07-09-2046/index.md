@@ -19,7 +19,7 @@ prev_body = "#map\n#googlemap\n#turkiye\n#sakartvelo"
 views = 38
 forwarded_from = "дисконнект із реальністю"
 forwarded_from_url = "https://t.me/connection_with_reality/9934"
-forwarded_from_title = "We are open source channel Place where the Internet is not dead MAIN IN BRAINROT · 1 614 subscribers"
+forwarded_from_title = "We are open source channel Place where the Internet is not dead MAIN IN BRAINROT · 1 618 subscribers"
 ids = [2046]
 +++
 

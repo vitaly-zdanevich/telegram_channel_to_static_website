@@ -12,10 +12,13 @@ id = 2310
 day = "2026-12-14"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2310"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2310-5260558485282301011-y-1280x720-200449.jpg"
+next_id = 2311
+next_title = ""
+next_body = "#yandex\n#yandexmusic\n#ai\n#character"
 prev_id = 2307
 prev_title = ""
 prev_body = "#stat\n#yandexmusic\n#nightwish\n#tatu\n#complexnumbers\nBut mostly: #podzorova"
-views = 8
+views = 9
 ids = [2310]
 
 [[extra.related]]

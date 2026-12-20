@@ -32,6 +32,11 @@ label = "#ui #yandex #samara"
 date = "2026-02-03"
 
 [[extra.related]]
+path = "@/posts/2026-12-19-2311/index.md"
+label = "#yandex #yandexmusic #ai #character"
+date = "2026-12-19"
+
+[[extra.related]]
 path = "@/posts/2026-10-14-2229/index.md"
 label = "#logo #heart #yandex #pain"
 date = "2026-10-14"
@@ -40,11 +45,6 @@ date = "2026-10-14"
 path = "@/posts/2026-05-13-1756/index.md"
 label = "#code #russian #yandex #language From"
 date = "2026-05-13"
-
-[[extra.related]]
-path = "@/posts/2025-08-20-632/index.md"
-label = "Как работает дата-центр Яндекса в Финляндии Heating of a city by #datacenter #yandex #video #heat"
-date = "2025-08-20"
 +++
 
 {{ tag(t="yandex") }}  

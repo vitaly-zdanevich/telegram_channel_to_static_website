@@ -20,7 +20,7 @@ prev_body = "Payment -&gt; #crypto -&gt; Select your #wallet\nwoodev.net"
 views = 51
 forwarded_from = "IT Happens Batumi"
 forwarded_from_url = "https://t.me/it_happens_batumi/5"
-forwarded_from_title = "Сходки айтишников в Батуми · 12 subscribers"
+forwarded_from_title = "Сходки айтишников в Батуми · 13 subscribers"
 ids = [1799]
 
 [[extra.related]]
