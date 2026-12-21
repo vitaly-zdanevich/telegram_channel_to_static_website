@@ -15,7 +15,7 @@ og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_websi
 prev_id = 2310
 prev_title = ""
 prev_body = "#life Computer from #xbox, actually - just a browser for now."
-views = 2
+views = 6
 ids = [2311]
 
 [[extra.related]]
