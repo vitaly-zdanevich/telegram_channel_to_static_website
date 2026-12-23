@@ -21,7 +21,7 @@ prev_body = "#fashion\n#boy"
 views = 13
 forwarded_from = "Анонсы Laboratory Bar & Hookah (Batumi)"
 forwarded_from_url = "https://t.me/it_laboratory_batumi/774"
-forwarded_from_title = "Info : https://t.me/it_laboratory_batumi/471 🍔 Menu: https://menu.qrm.ge/laboratory-bar/1 Events in coctail/hookah bar We have private chat @marstut · 358 subscribers"
+forwarded_from_title = "Info : https://t.me/it_laboratory_batumi/471 🍔 Menu: https://menu.qrm.ge/laboratory-bar/1 Events in coctail/hookah bar We have private chat @marstut · 357 subscribers"
 ids = [1088]
 
 [[extra.related]]

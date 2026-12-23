@@ -21,7 +21,7 @@ prev_body = "I am on #gentoo because it compiles for my CPU (-march=native and o
 views = 15
 forwarded_from = "Анонсы Laboratory Bar & Hookah (Batumi)"
 forwarded_from_url = "https://t.me/it_laboratory_batumi/771"
-forwarded_from_title = "Info : https://t.me/it_laboratory_batumi/471 🍔 Menu: https://menu.qrm.ge/laboratory-bar/1 Events in coctail/hookah bar We have private chat @marstut · 358 subscribers"
+forwarded_from_title = "Info : https://t.me/it_laboratory_batumi/471 🍔 Menu: https://menu.qrm.ge/laboratory-bar/1 Events in coctail/hookah bar We have private chat @marstut · 357 subscribers"
 ids = [933]
 
 [[extra.related]]
