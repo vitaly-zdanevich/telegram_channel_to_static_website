@@ -18,7 +18,7 @@ next_body = ""
 prev_id = 496
 prev_title = ""
 prev_body = "#wikipedia\n#ui\n#navigation"
-views = 24
+views = 25
 ids = [497]
 +++
 

@@ -14,11 +14,11 @@ tg_url = "https://t.me/vitaly_zdanevich_chan/576"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-576-5370830868660219290.jpg"
 next_id = 577
 next_title = ""
-next_body = "#sakartvelo\nSource"
+next_body = "#sakartvelo\n#symbol\n#bank\nSource"
 prev_id = 575
 prev_title = ""
 prev_body = "#my\n#film\n#korolishut\n#alcohol\ns1e6"
-views = 39
+views = 40
 ids = [576]
 
 [[extra.related]]

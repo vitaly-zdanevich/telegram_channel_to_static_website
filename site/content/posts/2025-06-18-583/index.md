@@ -18,13 +18,8 @@ next_body = "#commons\nTODO list"
 prev_id = 582
 prev_title = ""
 prev_body = ""
-views = 38
+views = 39
 ids = [583]
-
-[[extra.related]]
-path = "@/posts/2025-06-18-577/index.md"
-label = "#sakartvelo"
-date = "2025-06-18"
 
 [[extra.related]]
 path = "@/posts/2025-05-14-534/index.md"
@@ -45,6 +40,11 @@ date = "2025-04-15"
 path = "@/posts/2026-05-05-1735/index.md"
 label = "#architecture of #village houses in #sakartvelo"
 date = "2026-05-05"
+
+[[extra.related]]
+path = "@/posts/2026-04-25-1686/index.md"
+label = "#photo #batumi #dog"
+date = "2026-04-25"
 +++
 
 {{ tag(t="photo") }}  

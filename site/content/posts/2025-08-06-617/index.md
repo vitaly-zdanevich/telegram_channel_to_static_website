@@ -19,13 +19,8 @@ next_body = "Georgian man (Zaal Sikharulidze) with falcon wearing Chokha on Tbil
 prev_id = 616
 prev_title = ""
 prev_body = "#darkmode\n#gif"
-views = 42
+views = 43
 ids = [617]
-
-[[extra.related]]
-path = "@/posts/2025-06-18-577/index.md"
-label = "#sakartvelo"
-date = "2025-06-18"
 
 [[extra.related]]
 path = "@/posts/2025-05-13-527/index.md"
@@ -46,6 +41,11 @@ date = "2025-10-21"
 path = "@/posts/2025-10-21-711/index.md"
 label = "#games #steam"
 date = "2025-10-21"
+
+[[extra.related]]
+path = "@/posts/2025-08-09-623/index.md"
+label = "#games #steam Can you imagine that, I know this guy"
+date = "2025-08-09"
 +++
 
 Imagine a 2d side-scroll quest-action game with such visual style  

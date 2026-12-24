@@ -16,7 +16,7 @@ next_body = "#evernote image editor: beautiful"
 prev_id = 497
 prev_title = ""
 prev_body = "#compression\n#xz\n#zstd\n#lz4\n#zlib\n#meta\nSource"
-views = 24
+views = 25
 ids = [498]
 +++
 

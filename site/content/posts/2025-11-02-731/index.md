@@ -19,7 +19,7 @@ next_body = "#webdesign"
 prev_id = 730
 prev_title = ""
 prev_body = "#sakartvelo\n#batumi\n#misha\n#trump"
-views = 24
+views = 25
 ids = [731]
 
 [[extra.related]]

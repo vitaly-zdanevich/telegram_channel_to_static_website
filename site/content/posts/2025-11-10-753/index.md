@@ -18,7 +18,7 @@ next_body = "#painting\n#bible\n#angel\n#gustavedore\nStudy for \"Jacob's Dream\
 prev_id = 752
 prev_title = ""
 prev_body = "Another one is dead - the blue circles ended last month."
-views = 21
+views = 22
 ids = [753]
 
 [[extra.related]]

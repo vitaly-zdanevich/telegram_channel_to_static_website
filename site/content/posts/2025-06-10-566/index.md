@@ -18,7 +18,7 @@ next_body = "#darkpattern"
 prev_id = 565
 prev_title = ""
 prev_body = "#webdesign"
-views = 33
+views = 34
 ids = [566]
 
 [[extra.related]]

@@ -17,7 +17,7 @@ next_body = "【ORIGINAL SONG АНИМАТИК】「САХАР」 - Planya ch\n#
 prev_id = 631
 prev_title = ""
 prev_body = "Percent of people who think their culture is superior to others\n#map\n#culture\n#sakartvelo\nSource"
-views = 43
+views = 44
 ids = [632]
 
 [[extra.related]]

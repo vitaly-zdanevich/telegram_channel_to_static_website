@@ -17,7 +17,7 @@ next_body = "#livecoding\n#batman\n#binarysearch\n#leetcode with games :("
 prev_id = 569
 prev_title = ""
 prev_body = "#stat\n#oscar\n#books\n#dantealigieri\nSource"
-views = 34
+views = 35
 ids = [570]
 
 [[extra.related]]

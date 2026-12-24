@@ -1,11 +1,11 @@
 +++
 title = ""
 date = 2025-06-18T17:00:44+00:00
-description = "sakartvelo Source"
+description = "sakartvelo symbol bank Source"
 
 [taxonomies]
 days = ["2025-06-18"]
-tags = ["sakartvelo"]
+tags = ["sakartvelo", "symbol", "bank"]
 
 [extra]
 id = 577
@@ -18,7 +18,7 @@ next_body = ""
 prev_id = 576
 prev_title = ""
 prev_body = "#photo\n#batumi\n#chandelier"
-views = 35
+views = 36
 ids = [577, 578, 579, 580, 581]
 
 [[extra.related]]
@@ -48,6 +48,8 @@ date = "2025-02-08"
 +++
 
 {{ tag(t="sakartvelo") }}  
+{{ tag(t="symbol") }}  
+{{ tag(t="bank") }}  
 
 [Source](https://georgiaabout.com/gold-lion-figurine-second-half-of-the-3rd-millennium-b-c-kakheti-tsnori)
 

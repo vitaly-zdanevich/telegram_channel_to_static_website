@@ -63,13 +63,13 @@ date = "2026-06-24"
 [logseq.com](http://logseq.com/) свободные заметки в markdown  
 [github.com/boo-yee/nixnote2](<http://github.com/boo-yee/nixnote2> "Nixnote - Evernote desktop client for Linux · 5 stars · Languages: C++ 97%, Java 1%, CMake 1% · 2731 commits · GPL-3.0 · last push 2025-10-08") FOSS клиент для Evernote на C++ и Qt  
 [github.com/vitaly-zdanevich/reeknote](<http://github.com/vitaly-zdanevich/reeknote> "Command-line Evernote client · 1 star · Languages: Rust 92%, Shell 5%, Python 2% · 95 commits · 3 open issues/PRs · GPL-3.0 · last push 2026-12-18") мой CLI на Rust  
-[github.com/syncthing/syncthing](<http://github.com/syncthing/syncthing> "Open Source Continuous File Synchronization · 92047 stars · Languages: Go 85%, HTML 7%, JavaScript 6% · 8259 commits · 5719 forks · 420 open issues/PRs · MPL-2.0 · last push 2026-12-22") FOSS синхронизация данных через ваши устройства  
+[github.com/syncthing/syncthing](<http://github.com/syncthing/syncthing> "Open Source Continuous File Synchronization · 92085 stars · Languages: Go 85%, HTML 7%, JavaScript 6% · 8259 commits · 5721 forks · 419 open issues/PRs · MPL-2.0 · last push 2026-12-23") FOSS синхронизация данных через ваши устройства  
 
 Бесплатный хостинг:  
 [aws.amazon.com/lambda](http://aws.amazon.com/lambda)  
 
 Про стили - чтобы сайты выгляди как надо вам а не дизайнеру:  
-[github.com/openstyles/stylus](<http://github.com/openstyles/stylus> "Stylus - Userstyles Manager · 7086 stars · Languages: JavaScript 83%, CSS 12%, HTML 5% · 5247 commits · 391 forks · 92 open issues/PRs · GPL-3.0 · last push 2026-12-22")  
+[github.com/openstyles/stylus](<http://github.com/openstyles/stylus> "Stylus - Userstyles Manager · 7089 stars · Languages: JavaScript 83%, CSS 12%, HTML 5% · 5249 commits · 393 forks · 91 open issues/PRs · GPL-3.0 · last push 2026-12-23")  
 [userstyles.world/user/vitaly-zdanevich](http://userstyles.world/user/vitaly-zdanevich)  
 [gitlab.com/vitaly-zdanevich-styles/evernote](http://gitlab.com/vitaly-zdanevich-styles/evernote)  
 

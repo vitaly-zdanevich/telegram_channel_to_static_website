@@ -18,7 +18,7 @@ next_body = "#money\n#ussr\n#design\nSource"
 prev_id = 618
 prev_title = ""
 prev_body = "Georgian man (Zaal Sikharulidze) with falcon wearing Chokha on Tbilisoba festival\n#sakartvelo\n#fashion\n#chokha\nSource"
-views = 36
+views = 37
 ids = [619]
 
 [[extra.related]]

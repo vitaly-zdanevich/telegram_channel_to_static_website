@@ -17,7 +17,7 @@ next_body = "good\n#evernote\n#youtube\n#ifttt"
 prev_id = 729
 prev_title = ""
 prev_body = "I continue to write my script for importing ratings from #metacritic reviewers, creating #wikidata items for sites that no longer exists, and trying to download these dead sites from web.archive.org so that I can later put them on Gitlab’s free static hosting, because there is no content search on web.archive.org"
-views = 156
+views = 157
 ids = [730]
 
 [[extra.related]]
@@ -36,14 +36,14 @@ label = "#batumi Oh my, I live here From"
 date = "2026-06-21"
 
 [[extra.related]]
-path = "@/posts/2025-06-18-577/index.md"
-label = "#sakartvelo"
-date = "2025-06-18"
-
-[[extra.related]]
 path = "@/posts/2026-07-29-2103/index.md"
 label = "#trump #gender By theceosonly"
 date = "2026-07-29"
+
+[[extra.related]]
+path = "@/posts/2026-05-04-1734/index.md"
+label = "#map #batumi Between the Black Sea and the mountains."
+date = "2026-05-04"
 +++
 
 {{ tag(t="sakartvelo") }}  

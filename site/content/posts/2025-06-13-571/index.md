@@ -17,7 +17,7 @@ next_body = "#archiving\nLost."
 prev_id = 570
 prev_title = ""
 prev_body = "#meditation\n#dantealigieri\nSource"
-views = 31
+views = 32
 ids = [571]
 
 [[extra.related]]

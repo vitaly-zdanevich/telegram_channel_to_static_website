@@ -18,7 +18,7 @@ next_body = "#korolishut\nSource"
 prev_id = 571
 prev_title = ""
 prev_body = "#livecoding\n#batman\n#binarysearch\n#leetcode with games :("
-views = 39
+views = 40
 ids = [573]
 
 [[extra.related]]

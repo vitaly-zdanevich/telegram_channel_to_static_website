@@ -18,7 +18,7 @@ next_body = "My new #darkmode: numbeo.com"
 prev_id = 557
 prev_title = ""
 prev_body = "Рисунки скриншотов из игр!\nКто узнал ВСЁ?"
-views = 35
+views = 36
 ids = [565]
 
 [[extra.related]]

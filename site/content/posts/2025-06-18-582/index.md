@@ -15,8 +15,8 @@ next_title = ""
 next_body = "#photo\n#sakartvelo\n#botanicgarden\n#ladder"
 prev_id = 577
 prev_title = ""
-prev_body = "#sakartvelo\nSource"
-views = 35
+prev_body = "#sakartvelo\n#symbol\n#bank\nSource"
+views = 36
 ids = [582]
 +++
 

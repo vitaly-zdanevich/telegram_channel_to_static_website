@@ -18,13 +18,8 @@ next_body = "Returned to uploading of artifacts from moneymuseum.by, through my 
 prev_id = 617
 prev_title = ""
 prev_body = "Imagine a 2d side-scroll quest-action game with such visual style\nDecoration sketch for the play 'King Lear' (1948) by Sergo Kobuladze Georgian State Museum of Theatre, Music, Film and Choreography - Art Palace\n#games\n#art\n#sergokobuladze 1909 - 1978\n#sakartvelo\nSource"
-views = 40
+views = 41
 ids = [618]
-
-[[extra.related]]
-path = "@/posts/2025-06-18-577/index.md"
-label = "#sakartvelo"
-date = "2025-06-18"
 
 [[extra.related]]
 path = "@/posts/2025-01-29-346/index.md"
@@ -45,6 +40,11 @@ date = "2026-02-05"
 path = "@/posts/2025-09-30-686/index.md"
 label = "#fashion #istanbul"
 date = "2025-09-30"
+
+[[extra.related]]
+path = "@/posts/2025-04-15-470/index.md"
+label = "Source #sakartvelo #taxes"
+date = "2025-04-15"
 +++
 
 > Georgian man (Zaal Sikharulidze) with falcon wearing Chokha on Tbilisoba festival

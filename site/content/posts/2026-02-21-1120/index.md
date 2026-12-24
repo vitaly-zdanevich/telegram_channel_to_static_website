@@ -50,6 +50,6 @@ date = "2026-01-24"
 {{ tag(t="ai") }}  
 {{ tag(t="codex") }}  
 
-{{ tag(t="love") }} [Codex](<https://github.com/openai/codex> "Coding agent that runs in your terminal · 139762 stars · Languages: Rust 97%, Python 2%, TypeScript 0% · 15682 commits · 22147 forks · 30664 open issues/PRs · Apache-2.0 · last push 2026-12-23"), using it almost every day, recently solved a few long lasting technical problems thanks to him.
+{{ tag(t="love") }} [Codex](<https://github.com/openai/codex> "Coding agent that runs in your terminal · 139866 stars · Languages: Rust 97%, Python 2%, TypeScript 0% · 15708 commits · 22154 forks · 30805 open issues/PRs · Apache-2.0 · last push 2026-12-24"), using it almost every day, recently solved a few long lasting technical problems thanks to him.
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-1000/telegram-image-1120-5244641018655740008.jpg") }}

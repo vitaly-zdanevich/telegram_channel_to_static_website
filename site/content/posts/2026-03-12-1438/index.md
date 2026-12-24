@@ -18,7 +18,7 @@ next_body = "#webdesign\n#animal\n#cat"
 prev_id = 1437
 prev_title = ""
 prev_body = "#building\n#bricks\n#village\n#white\n#slonim\n#belarus\n#globustut\n#year2005\nSource"
-views = 22
+views = 23
 ids = [1438]
 
 [[extra.related]]
@@ -32,11 +32,6 @@ label = "#ad #newspaper #design #toxic From"
 date = "2026-06-18"
 
 [[extra.related]]
-path = "@/posts/2025-06-18-577/index.md"
-label = "#sakartvelo"
-date = "2025-06-18"
-
-[[extra.related]]
 path = "@/posts/2024-10-08-159/index.md"
 label = "Wow #design"
 date = "2024-10-08"
@@ -45,6 +40,11 @@ date = "2024-10-08"
 path = "@/posts/2024-07-13-89/index.md"
 label = "Another good #design"
 date = "2024-07-13"
+
+[[extra.related]]
+path = "@/posts/2024-04-27-34/index.md"
+label = "This website looks soooo special #design"
+date = "2024-04-27"
 +++
 
 {{ tag(t="design") }}  

@@ -18,7 +18,7 @@ next_body = "#wikipedia\n#mimino\nРабота в Тушетии в опреде
 prev_id = 743
 prev_title = ""
 prev_body = "Emotional reasoning is a cognitive process by which an individual concludes that their emotional reaction proves something is true, despite contrary empirical evidence. Emotional reasoning creates an 'emotional truth', which may be in direct conflict with the inverse 'perceptional truth'\nThe combination of an increase in emotional arousal and the inhibition of parts of the brain leads to emotional reasoning\n#psy"
-views = 26
+views = 27
 ids = [744]
 
 [[extra.related]]
@@ -32,11 +32,6 @@ label = "#architecture Дом со щуками From"
 date = "2025-12-10"
 
 [[extra.related]]
-path = "@/posts/2025-06-18-577/index.md"
-label = "#sakartvelo"
-date = "2025-06-18"
-
-[[extra.related]]
 path = "@/posts/2026-06-14-1826/index.md"
 label = "#bus #architecture"
 date = "2026-06-14"
@@ -45,6 +40,11 @@ date = "2026-06-14"
 path = "@/posts/2025-04-15-470/index.md"
 label = "Source #sakartvelo #taxes"
 date = "2025-04-15"
+
+[[extra.related]]
+path = "@/posts/2026-04-11-1623/index.md"
+label = "Usual #school in #china? #lenin 【【城】一行代码让整个网站瘫痪，永不过时的黑客技术】"
+date = "2026-04-11"
 +++
 
 {{ tag(t="school") }} in {{ tag(t="sakartvelo") }}  

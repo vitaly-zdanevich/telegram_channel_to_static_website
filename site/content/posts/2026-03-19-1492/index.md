@@ -18,18 +18,13 @@ next_body = "wow #wikibase/#wikidata in #cli"
 prev_id = 1491
 prev_title = ""
 prev_body = "#telegram added a feature request\nAdd option to cache/prefetch all or selected channels\nLike podcasts app can download episodes when Wi-Fi is available.\nWhy: when I have wi-fi at home but mobile network is not working on street."
-views = 22
+views = 23
 ids = [1492]
 
 [[extra.related]]
 path = "@/posts/2026-03-12-1438/index.md"
 label = "#design #typography #newspaper #sakartvelo"
 date = "2026-03-12"
-
-[[extra.related]]
-path = "@/posts/2025-06-18-577/index.md"
-label = "#sakartvelo"
-date = "2025-06-18"
 
 [[extra.related]]
 path = "@/posts/2026-10-12-2218/index.md"
@@ -45,6 +40,11 @@ date = "2026-07-08"
 path = "@/posts/2025-04-15-470/index.md"
 label = "Source #sakartvelo #taxes"
 date = "2025-04-15"
+
+[[extra.related]]
+path = "@/posts/2026-05-05-1735/index.md"
+label = "#architecture of #village houses in #sakartvelo"
+date = "2026-05-05"
 +++
 
 {{ tag(t="typography") }}  

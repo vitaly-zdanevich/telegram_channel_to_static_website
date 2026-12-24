@@ -18,13 +18,8 @@ next_body = "#game\n#playstation\n#design\nBy retourverslegaming, source"
 prev_id = 2174
 prev_title = ""
 prev_body = "#song\n#china\n#contrast\n#scream\nBy yukina0000v, source"
-views = 61
+views = 62
 ids = [2175]
-
-[[extra.related]]
-path = "@/posts/2025-06-18-577/index.md"
-label = "#sakartvelo"
-date = "2025-06-18"
 
 [[extra.related]]
 path = "@/posts/2025-04-15-470/index.md"
@@ -45,6 +40,11 @@ date = "2025-08-20"
 path = "@/posts/2025-08-08-618/index.md"
 label = "Georgian man (Zaal Sikharulidze) with falcon wearing Chokha on Tbilisoba festival #sakartvelo #fashion #chokha"
 date = "2025-08-08"
+
+[[extra.related]]
+path = "@/posts/2025-06-18-577/index.md"
+label = "#sakartvelo #symbol #bank"
+date = "2025-06-18"
 +++
 
 {{ tag(t="sakartvelo") }}  

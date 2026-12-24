@@ -18,7 +18,7 @@ next_body = "#scene\nAREA 5150: demo for the original IBM PC (4.77MHz 8088), CGA
 prev_id = 620
 prev_title = ""
 prev_body = "#money\n#ussr\n#design\nSource"
-views = 37
+views = 38
 ids = [621]
 
 [[extra.related]]

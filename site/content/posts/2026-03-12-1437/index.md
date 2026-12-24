@@ -18,7 +18,7 @@ next_body = "#design\n#typography\n#newspaper\n#sakartvelo\nSource"
 prev_id = 1436
 prev_title = ""
 prev_body = "#building\n#gray\n#bricks\n#slonim\n#belarus\n#year2005\nSource"
-views = 22
+views = 23
 ids = [1437]
 
 [[extra.related]]

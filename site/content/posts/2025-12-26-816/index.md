@@ -17,13 +17,8 @@ next_body = "#ukraine\n#mariupol\n#architecture\n#building\n#war\nSource"
 prev_id = 815
 prev_title = ""
 prev_body = "#starwars\n#village\n#татуиново\nSource"
-views = 33
+views = 34
 ids = [816]
-
-[[extra.related]]
-path = "@/posts/2025-06-18-577/index.md"
-label = "#sakartvelo"
-date = "2025-06-18"
 
 [[extra.related]]
 path = "@/posts/2026-03-07-1370/index.md"
@@ -44,6 +39,11 @@ date = "2026-05-05"
 path = "@/posts/2025-10-05-697/index.md"
 label = "#turkey #map #population"
 date = "2025-10-05"
+
+[[extra.related]]
+path = "@/posts/2025-09-08-656/index.md"
+label = "#iran #tehran #photo"
+date = "2025-09-08"
 +++
 
 {{ tag(t="it") }}  

@@ -18,7 +18,7 @@ next_body = "#painting\n#bible\n#gustavedore\n#year1891\nThe Bible panorama, or 
 prev_id = 753
 prev_title = ""
 prev_body = "#design\n#webdesign\n#webdesignold\n#xbox"
-views = 20
+views = 21
 ids = [754]
 
 [[extra.related]]

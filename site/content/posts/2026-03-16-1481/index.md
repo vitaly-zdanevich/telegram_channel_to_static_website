@@ -19,7 +19,7 @@ next_body = "#telegram added a feature request\nAdd option to cache/prefetch all
 prev_id = 1475
 prev_title = ""
 prev_body = "#abandone\n#belarus\n#globustut\n#year2005\nSource"
-views = 30
+views = 31
 ids = [1481, 1482, 1483, 1484, 1485, 1486, 1487, 1488, 1489, 1490]
 
 [[extra.related]]

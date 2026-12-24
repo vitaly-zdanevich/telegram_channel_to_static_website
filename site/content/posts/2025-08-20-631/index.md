@@ -18,7 +18,7 @@ next_body = "Как работает дата-центр Яндекса в Фи�
 prev_id = 630
 prev_title = ""
 prev_body = "Кин-дза-дза Japanese disc\n#cover\n#design\n#scifi\n#bluray"
-views = 70
+views = 71
 ids = [631]
 
 [[extra.related]]
@@ -42,9 +42,9 @@ label = "#map of articles and photos"
 date = "2025-06-21"
 
 [[extra.related]]
-path = "@/posts/2025-06-18-577/index.md"
-label = "#sakartvelo"
-date = "2025-06-18"
+path = "@/posts/2026-05-04-1734/index.md"
+label = "#map #batumi Between the Black Sea and the mountains."
+date = "2026-05-04"
 +++
 
 Percent of people who think their culture is superior to others  

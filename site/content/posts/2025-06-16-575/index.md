@@ -17,7 +17,7 @@ next_body = "#photo\n#batumi\n#chandelier"
 prev_id = 574
 prev_title = ""
 prev_body = "#korolishut\nSource"
-views = 37
+views = 38
 ids = [575]
 
 [[extra.related]]

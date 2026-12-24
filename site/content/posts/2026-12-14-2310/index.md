@@ -18,7 +18,7 @@ next_body = "#yandex\n#yandexmusic\n#ai\n#character"
 prev_id = 2307
 prev_title = ""
 prev_body = "#stat\n#yandexmusic\n#nightwish\n#tatu\n#complexnumbers\nBut mostly: #podzorova"
-views = 13
+views = 14
 ids = [2310]
 
 [[extra.related]]

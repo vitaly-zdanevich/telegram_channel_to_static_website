@@ -17,7 +17,7 @@ next_body = "#my\n#film\n#korolishut\n#alcohol\ns1e6"
 prev_id = 573
 prev_title = ""
 prev_body = "#archiving\nLost."
-views = 38
+views = 39
 ids = [574]
 
 [[extra.related]]

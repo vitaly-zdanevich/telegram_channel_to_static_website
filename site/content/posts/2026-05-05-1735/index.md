@@ -17,7 +17,7 @@ next_body = "#bilibili #convertion #progress - nice #ux"
 prev_id = 1734
 prev_title = ""
 prev_body = "#map\n#batumi\nBetween the Black Sea and the mountains."
-views = 18
+views = 19
 ids = [1735]
 
 [[extra.related]]
@@ -36,14 +36,14 @@ label = "#architecture Дом со щуками From"
 date = "2025-12-10"
 
 [[extra.related]]
-path = "@/posts/2025-06-18-577/index.md"
-label = "#sakartvelo"
-date = "2025-06-18"
-
-[[extra.related]]
 path = "@/posts/2026-06-14-1826/index.md"
 label = "#bus #architecture"
 date = "2026-06-14"
+
+[[extra.related]]
+path = "@/posts/2025-04-15-470/index.md"
+label = "Source #sakartvelo #taxes"
+date = "2025-04-15"
 +++
 
 {{ tag(t="architecture") }} of {{ tag(t="village") }} houses in {{ tag(t="sakartvelo") }}  

@@ -18,7 +18,7 @@ next_body = "#alien\n#poster\n#film\n#blackandwhite\nSource"
 prev_id = 804
 prev_title = ""
 prev_body = "#history\n#batumi\n#countries"
-views = 33
+views = 34
 ids = [805]
 
 [[extra.related]]
@@ -52,6 +52,6 @@ date = "2024-04-27"
 {{ tag(t="mascon") }}  
 {{ tag(t="design") }}  
 
-[https://github.com/TecharoHQ/anubis](<https://github.com/TecharoHQ/anubis> "Weighs the soul of incoming HTTP requests to stop AI crawlers · 25071 stars · Languages: Go 83%, TypeScript 5%, Shell 4% · 990 commits · 871 forks · 439 open issues/PRs · MIT · last push 2026-12-21")
+[https://github.com/TecharoHQ/anubis](<https://github.com/TecharoHQ/anubis> "Weighs the soul of incoming HTTP requests to stop AI crawlers · 25109 stars · Languages: Go 83%, TypeScript 5%, Shell 4% · 990 commits · 871 forks · 440 open issues/PRs · MIT · last push 2026-12-21")
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0500/telegram-image-805-5350719435192339794-y-841x838-73080.jpg") }}
