@@ -46,13 +46,13 @@ Largest files:
 - [5.1 MB — complex_numbers_-_39_загробный_мир.mp3](@/posts/2024-04-27-36/index.md "Part of our new opera")
 - [4.9 MB — Каждые_7_лет_клетки_полностью_регенериру_7.mp3](@/posts/2024-08-25-129/index.md)
 
-Generated in **15m 15s**.
+Generated in **10m 10s**.
 
-Last updated **2026-12-24 11:44 UTC** · [build log](https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/actions/runs/51575178525)
+Last updated **2026-12-25 11:43 UTC** · [build log](https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/actions/runs/51778012819)
 
 [Google Lighthouse scores (mobile):](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fvitaly%2Dzdanevich%2Egithub%2Eio%2Ftelegram%5Fchannel%5Fto%5Fstatic%5Fwebsite)
 
-- **Performance** 52
+- **Performance** 53
 - **Accessibility** 85
 - **Best Practices** 100
 - **SEO** 73
