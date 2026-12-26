@@ -14,13 +14,13 @@ tg_url = "https://t.me/vitaly_zdanevich_chan/724"
 next_id = 726
 next_title = ""
 next_body = "#logo\n#homm3\n#newworldcomputing\nFrom the YouTube commend:\nQuite possibly the most stylish and badass game company intros\n[ \"New World Computing (2002)\")\n[Source]( \"New World Computing (2002)\")"
-prev_id = 720
+prev_id = 721
 prev_title = ""
-prev_body = "Downloaded by #wget a dying website indiegamewebsite.com\nThe command:\nwget --mirror --convert-links --adjust-extension --page-requisites --no-parent --no-host-directories\nTelegram limit is 4GB, to extract:\ncat indiegamewebsite.part.tar.xz. indiegamewebsite.tar.xz\ntar -xvJf indiegamewebsite.tar.xz\nAlso published to and\n#archivation\n#games\n#website"
+prev_body = ""
 views = 34
 forwarded_from = "Игромания"
 forwarded_from_url = "https://t.me/igromania/80802"
-forwarded_from_title = "Официальный канал «Игромании» 🎮 Новости игровой индустрии, обзоры, рецензии, аналитика, трейлеры и всё самое интересное из мира видеоигр и гейминга. Сайт: igromania.ru Купить журналы: https://clck.ru/3Vaipx Наш чат: https://t.me/+W16us31sM… · 59 139 subscribers"
+forwarded_from_title = "Официальный канал «Игромании» 🎮 Новости игровой индустрии, обзоры, рецензии, аналитика, трейлеры и всё самое интересное из мира видеоигр и гейминга. Сайт: igromania.ru Купить журналы: https://clck.ru/3Vaipx Наш чат: https://t.me/+W16us31sM… · 59 153 subscribers"
 ids = [724, 725]
 
 [[extra.related]]
