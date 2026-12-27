@@ -22,6 +22,11 @@ views = 63
 ids = [2175]
 
 [[extra.related]]
+path = "@/posts/2026-12-26-2313/index.md"
+label = "#photos #tbilisi"
+date = "2026-12-26"
+
+[[extra.related]]
 path = "@/posts/2025-04-15-470/index.md"
 label = "Source #sakartvelo #taxes"
 date = "2025-04-15"
@@ -40,11 +45,6 @@ date = "2025-08-20"
 path = "@/posts/2025-08-08-618/index.md"
 label = "Georgian man (Zaal Sikharulidze) with falcon wearing Chokha on Tbilisoba festival #sakartvelo #fashion #chokha"
 date = "2025-08-08"
-
-[[extra.related]]
-path = "@/posts/2025-06-18-577/index.md"
-label = "#sakartvelo #symbol #bank"
-date = "2025-06-18"
 +++
 
 {{ tag(t="sakartvelo") }}  

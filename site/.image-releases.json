@@ -24977,6 +24977,230 @@
         "height": 1280,
         "bytes": 55529
       }
+    },
+    {
+      "message_id": 2313,
+      "media_id": 5296321724473355109,
+      "declared_bytes": 260832,
+      "tag": "images-2000",
+      "asset": "telegram-image-2313-5296321724473355109-y-964x1280-260832.jpg",
+      "bytes": 260832,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 260832
+      }
+    },
+    {
+      "message_id": 2314,
+      "media_id": 5296321724473355110,
+      "declared_bytes": 272764,
+      "tag": "images-2000",
+      "asset": "telegram-image-2314-5296321724473355110-y-964x1280-272764.jpg",
+      "bytes": 272764,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 272764
+      }
+    },
+    {
+      "message_id": 2315,
+      "media_id": 5296321724473355111,
+      "declared_bytes": 158538,
+      "tag": "images-2000",
+      "asset": "telegram-image-2315-5296321724473355111-y-964x1280-158538.jpg",
+      "bytes": 158538,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 158538
+      }
+    },
+    {
+      "message_id": 2316,
+      "media_id": 5296321724473355112,
+      "declared_bytes": 286237,
+      "tag": "images-2000",
+      "asset": "telegram-image-2316-5296321724473355112-y-964x1280-286237.jpg",
+      "bytes": 286237,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 286237
+      }
+    },
+    {
+      "message_id": 2317,
+      "media_id": 5296321724473355113,
+      "declared_bytes": 273589,
+      "tag": "images-2000",
+      "asset": "telegram-image-2317-5296321724473355113-y-964x1280-273589.jpg",
+      "bytes": 273589,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 273589
+      }
+    },
+    {
+      "message_id": 2318,
+      "media_id": 5296321724473355114,
+      "declared_bytes": 262760,
+      "tag": "images-2000",
+      "asset": "telegram-image-2318-5296321724473355114-y-964x1280-262760.jpg",
+      "bytes": 262760,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 262760
+      }
+    },
+    {
+      "message_id": 2319,
+      "media_id": 5296321724473355115,
+      "declared_bytes": 216682,
+      "tag": "images-2000",
+      "asset": "telegram-image-2319-5296321724473355115-y-964x1280-216682.jpg",
+      "bytes": 216682,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 216682
+      }
+    },
+    {
+      "message_id": 2320,
+      "media_id": 5296321724473355116,
+      "declared_bytes": 124506,
+      "tag": "images-2000",
+      "asset": "telegram-image-2320-5296321724473355116-y-964x1280-124506.jpg",
+      "bytes": 124506,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 124506
+      }
+    },
+    {
+      "message_id": 2321,
+      "media_id": 5296321724473355117,
+      "declared_bytes": 87109,
+      "tag": "images-2000",
+      "asset": "telegram-image-2321-5296321724473355117-y-964x1280-87109.jpg",
+      "bytes": 87109,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 87109
+      }
+    },
+    {
+      "message_id": 2322,
+      "media_id": 5296321724473355118,
+      "declared_bytes": 147237,
+      "tag": "images-2000",
+      "asset": "telegram-image-2322-5296321724473355118-y-964x1280-147237.jpg",
+      "bytes": 147237,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 147237
+      }
+    },
+    {
+      "message_id": 2323,
+      "media_id": 5296321724473355119,
+      "declared_bytes": 100898,
+      "tag": "images-2000",
+      "asset": "telegram-image-2323-5296321724473355119-y-964x1280-100898.jpg",
+      "bytes": 100898,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 100898
+      }
+    },
+    {
+      "message_id": 2324,
+      "media_id": 5296321724473355120,
+      "declared_bytes": 280307,
+      "tag": "images-2000",
+      "asset": "telegram-image-2324-5296321724473355120-y-964x1280-280307.jpg",
+      "bytes": 280307,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 280307
+      }
+    },
+    {
+      "message_id": 2325,
+      "media_id": 5296321724473355121,
+      "declared_bytes": 113061,
+      "tag": "images-2000",
+      "asset": "telegram-image-2325-5296321724473355121-y-964x1280-113061.jpg",
+      "bytes": 113061,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 113061
+      }
+    },
+    {
+      "message_id": 2326,
+      "media_id": 5296321724473355122,
+      "declared_bytes": 194665,
+      "tag": "images-2000",
+      "asset": "telegram-image-2326-5296321724473355122-y-964x1280-194665.jpg",
+      "bytes": 194665,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 194665
+      }
+    },
+    {
+      "message_id": 2327,
+      "media_id": 5296321724473355123,
+      "declared_bytes": 124928,
+      "tag": "images-2000",
+      "asset": "telegram-image-2327-5296321724473355123-y-964x1280-124928.jpg",
+      "bytes": 124928,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 124928
+      }
+    },
+    {
+      "message_id": 2328,
+      "media_id": 5296321724473355124,
+      "declared_bytes": 146383,
+      "tag": "images-2000",
+      "asset": "telegram-image-2328-5296321724473355124-y-964x1280-146383.jpg",
+      "bytes": 146383,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 146383
+      }
     }
   ]
 }

@@ -12,10 +12,13 @@ id = 2311
 day = "2026-12-19"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2311"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2311-5273758629179892326-y-576x1280-55529.jpg"
+next_id = 2312
+next_title = ""
+next_body = ""
 prev_id = 2310
 prev_title = ""
 prev_body = "#life Computer from #xbox, actually - just a browser for now."
-views = 7
+views = 10
 ids = [2311]
 
 [[extra.related]]

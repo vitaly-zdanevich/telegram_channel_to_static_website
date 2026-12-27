@@ -57,4 +57,6 @@ date = "2026-11-21"
 
 [https://oxxxymiron.com](https://oxxxymiron.com/)
 
-{{ youtube(id="ByEDNOcu7bg") }}
+*Oxxxymiron — ''Где нас нет''*
+
+{{ audio(src="11_Где_нас_нет_.flac") }}

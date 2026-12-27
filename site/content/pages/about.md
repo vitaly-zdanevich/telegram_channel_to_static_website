@@ -10,7 +10,7 @@ template = "page.html"
 
 Software Engineer, from Belarus, from 2022 living in Sakartvello (Georgia country UTC+4). Working with Golang, AWS. Program in Vim. Love Gentoo Linux. Respect free and open software. Contributor to Wikipedia and other projects.
 
-**21** subscribers · **1.61K** images · **326** videos · **35** files · **1.19K** links · **32** audios
+**21** subscribers · **1.63K** images · **326** videos · **35** files · **1.19K** links · **35** audios
 
 🎧 Podcast: [audio](https://vitaly-zdanevich.github.io/telegram_channel_to_static_website/podcast.xml) · [video](https://vitaly-zdanevich.github.io/telegram_channel_to_static_website/video-podcast.xml)
 
@@ -22,19 +22,20 @@ Software Engineer, from Belarus, from 2022 living in Sakartvello (Georgia countr
 
 
 
-In the git repository: **258 MB** — **25%** of the [1 GB GitHub Pages limit](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits).
+In the git repository: **293 MB** — **29%** of the [1 GB GitHub Pages limit](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits).
 
 In [GitHub Releases](https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases): **15.6 GB** of media files — outside git, so it doesn't count toward the limit.
 
 By kind:
 
+- **Audio** 150 MB
 - **Images** 132 MB
-- **Audio** 116 MB
 - **Other** 8.1 MB
 - **Text** 3.2 MB
 
 Largest files:
 
+- [34.0 MB — 11_Где_нас_нет_.flac](@/posts/2025-06-07-551/index.md "#music #oxxxymiron [Интро: Mikolt Gyuricza] Sino hora sancta morta Sino hora sancta morta Sino hora sancta morta [Припев: Oxxxymiron] Там, где нас нет, — горит невиданный рассвет Где нас нет — море и рубиновый закат Где нас нет — лес как малахитовый браслет Где нас нет, на Лебединых островах Где нас…")
 - 31.0 MB — comment-2033173701-718-01.flac
 - 24.6 MB — comment-2033173701-1872-01.flac
 - [7.7 MB — Exigo1920x1200.exe](@/posts/2026-05-31-1802/index.md "With #llm I added 1920x1200 to #armiesofexigo #game And increased the #camera range.")
@@ -44,15 +45,14 @@ Largest files:
 - [5.4 MB — Каждые_7_лет_клетки_полностью_регенериру_1.mp3](@/posts/2024-08-25-129/index.md)
 - [5.1 MB — Каждые_7_лет_клетки_полностью_регенериру_2.mp3](@/posts/2024-08-25-129/index.md)
 - [5.1 MB — complex_numbers_-_39_загробный_мир.mp3](@/posts/2024-04-27-36/index.md "Part of our new opera")
-- [4.9 MB — Каждые_7_лет_клетки_полностью_регенериру_7.mp3](@/posts/2024-08-25-129/index.md)
 
-Generated in **14m 39s**.
+Generated in **23m 20s**.
 
-Last updated **2026-12-26 11:13 UTC** · [build log](https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/actions/runs/51937776700)
+Last updated **2026-12-27 11:33 UTC** · [build log](https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/actions/runs/52099360830)
 
 [Google Lighthouse scores (mobile):](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fvitaly%2Dzdanevich%2Egithub%2Eio%2Ftelegram%5Fchannel%5Fto%5Fstatic%5Fwebsite)
 
-- **Performance** 52
+- **Performance** 54
 - **Accessibility** 85
 - **Best Practices** 100
 - **SEO** 73

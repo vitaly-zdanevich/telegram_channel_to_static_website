@@ -32,6 +32,11 @@ label = "Looks what I found - another #archiving group"
 date = "2025-04-15"
 
 [[extra.related]]
+path = "@/posts/2026-12-26-2313/index.md"
+label = "#photos #tbilisi"
+date = "2026-12-26"
+
+[[extra.related]]
 path = "@/posts/2025-05-10-514/index.md"
 label = "#image #archiving"
 date = "2025-05-10"
@@ -40,11 +45,6 @@ date = "2025-05-10"
 path = "@/posts/2025-08-16-629/index.md"
 label = "On January 29, 2015, about 15 years after the original release of Heroes of Might & Magic III, Ubisoft released a new high-definition version of the game compatible with PCs as well as Android and iOS…"
 date = "2025-08-16"
-
-[[extra.related]]
-path = "@/posts/2025-04-18-474/index.md"
-label = "#archiving #preservation #internetarchive #jasonscott #man #hat #harddrives Jason Scott, Internet Archive employee, photo in color From"
-date = "2025-04-18"
 +++
 
 <https://habr.com/en/articles/775726>  
