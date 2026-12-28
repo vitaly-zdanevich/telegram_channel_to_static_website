@@ -25201,6 +25201,132 @@
         "height": 1280,
         "bytes": 146383
       }
+    },
+    {
+      "message_id": 2329,
+      "media_id": 5300825324100723288,
+      "declared_bytes": 99531,
+      "tag": "images-2000",
+      "asset": "telegram-image-2329-5300825324100723288-y-964x1280-99531.jpg",
+      "bytes": 99531,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 99531
+      }
+    },
+    {
+      "message_id": 2330,
+      "media_id": 5300825324100723289,
+      "declared_bytes": 77822,
+      "tag": "images-2000",
+      "asset": "telegram-image-2330-5300825324100723289-y-964x1280-77822.jpg",
+      "bytes": 77822,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 77822
+      }
+    },
+    {
+      "message_id": 2331,
+      "media_id": 5300825324100723290,
+      "declared_bytes": 100632,
+      "tag": "images-2000",
+      "asset": "telegram-image-2331-5300825324100723290-y-964x1280-100632.jpg",
+      "bytes": 100632,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 100632
+      }
+    },
+    {
+      "message_id": 2332,
+      "media_id": 5300825324100723291,
+      "declared_bytes": 230294,
+      "tag": "images-2000",
+      "asset": "telegram-image-2332-5300825324100723291-y-964x1280-230294.jpg",
+      "bytes": 230294,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 230294
+      }
+    },
+    {
+      "message_id": 2333,
+      "media_id": 5300825324100723292,
+      "declared_bytes": 149598,
+      "tag": "images-2000",
+      "asset": "telegram-image-2333-5300825324100723292-y-1280x964-149598.jpg",
+      "bytes": 149598,
+      "photo_variant": {
+        "kind": "y",
+        "width": 1280,
+        "height": 964,
+        "bytes": 149598
+      }
+    },
+    {
+      "message_id": 2334,
+      "media_id": 5300825324100723293,
+      "declared_bytes": 126149,
+      "tag": "images-2000",
+      "asset": "telegram-image-2334-5300825324100723293-y-964x1280-126149.jpg",
+      "bytes": 126149,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 126149
+      }
+    },
+    {
+      "message_id": 2335,
+      "media_id": 5300825324100723294,
+      "declared_bytes": 190976,
+      "tag": "images-2000",
+      "asset": "telegram-image-2335-5300825324100723294-y-964x1280-190976.jpg",
+      "bytes": 190976,
+      "photo_variant": {
+        "kind": "y",
+        "width": 964,
+        "height": 1280,
+        "bytes": 190976
+      }
+    },
+    {
+      "message_id": 2336,
+      "media_id": 5300825324100723295,
+      "declared_bytes": 239686,
+      "tag": "images-2000",
+      "asset": "telegram-image-2336-5300825324100723295-y-1280x964-239686.jpg",
+      "bytes": 239686,
+      "photo_variant": {
+        "kind": "y",
+        "width": 1280,
+        "height": 964,
+        "bytes": 239686
+      }
+    },
+    {
+      "message_id": 2337,
+      "media_id": 5300825324100723296,
+      "declared_bytes": 290096,
+      "tag": "images-2000",
+      "asset": "telegram-image-2337-5300825324100723296-y-1280x964-290096.jpg",
+      "bytes": 290096,
+      "photo_variant": {
+        "kind": "y",
+        "width": 1280,
+        "height": 964,
+        "bytes": 290096
+      }
     }
   ]
 }

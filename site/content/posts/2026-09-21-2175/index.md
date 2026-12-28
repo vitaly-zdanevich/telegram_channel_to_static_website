@@ -22,6 +22,11 @@ views = 63
 ids = [2175]
 
 [[extra.related]]
+path = "@/posts/2026-12-27-2329/index.md"
+label = "#photos #tbilisi"
+date = "2026-12-27"
+
+[[extra.related]]
 path = "@/posts/2026-12-26-2313/index.md"
 label = "#photos #tbilisi"
 date = "2026-12-26"
@@ -40,11 +45,6 @@ date = "2026-05-05"
 path = "@/posts/2025-08-20-631/index.md"
 label = "Percent of people who think their culture is superior to others #map #culture #sakartvelo"
 date = "2025-08-20"
-
-[[extra.related]]
-path = "@/posts/2025-08-08-618/index.md"
-label = "Georgian man (Zaal Sikharulidze) with falcon wearing Chokha on Tbilisoba festival #sakartvelo #fashion #chokha"
-date = "2025-08-08"
 +++
 
 {{ tag(t="sakartvelo") }}  

@@ -26,6 +26,11 @@ label = "Girl with a Pearl Earring #art Artwork by Olga Pavolga Shot by Thatch J
 date = "2025-03-14"
 
 [[extra.related]]
+path = "@/posts/2026-12-27-2329/index.md"
+label = "#photos #tbilisi"
+date = "2026-12-27"
+
+[[extra.related]]
 path = "@/posts/2026-12-26-2313/index.md"
 label = "#photos #tbilisi"
 date = "2026-12-26"
@@ -39,11 +44,6 @@ date = "2026-02-05"
 path = "@/posts/2026-10-13-2223/index.md"
 label = "#art #depressive #fear #horn"
 date = "2026-10-13"
-
-[[extra.related]]
-path = "@/posts/2026-10-08-2190/index.md"
-label = "#mem #library #russian #belarus By mgbf2, source"
-date = "2026-10-08"
 +++
 
 {{ tag(t="tbilisi") }}  

@@ -18,7 +18,7 @@ next_body = ""
 prev_id = 2310
 prev_title = ""
 prev_body = "#life Computer from #xbox, actually - just a browser for now."
-views = 10
+views = 12
 ids = [2311]
 
 [[extra.related]]

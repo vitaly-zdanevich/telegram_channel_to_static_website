@@ -12,11 +12,19 @@ id = 2313
 day = "2026-12-26"
 tg_url = "https://t.me/vitaly_zdanevich_chan/2313"
 og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-2000/telegram-image-2313-5296321724473355109-y-964x1280-260832.jpg"
+next_id = 2329
+next_title = ""
+next_body = "#photos\n#tbilisi"
 prev_id = 2312
 prev_title = ""
 prev_body = ""
-views = 3
+views = 5
 ids = [2313, 2314, 2315, 2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328]
+
+[[extra.related]]
+path = "@/posts/2026-12-27-2329/index.md"
+label = "#photos #tbilisi"
+date = "2026-12-27"
 
 [[extra.related]]
 path = "@/posts/2025-04-15-471/index.md"
