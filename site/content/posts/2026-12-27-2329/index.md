@@ -15,7 +15,7 @@ og_image = "https://github.com/vitaly-zdanevich/telegram_channel_to_static_websi
 prev_id = 2313
 prev_title = ""
 prev_body = "#photos\n#tbilisi"
-views = 3
+views = 5
 ids = [2329, 2330, 2331, 2332, 2333, 2334, 2335, 2336, 2337]
 
 [[extra.related]]

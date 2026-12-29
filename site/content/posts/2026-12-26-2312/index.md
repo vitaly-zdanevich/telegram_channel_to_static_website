@@ -15,7 +15,7 @@ next_body = "#photos\n#tbilisi"
 prev_id = 2311
 prev_title = ""
 prev_body = "#yandex\n#yandexmusic\n#ai\n#character"
-views = 5
+views = 6
 ids = [2312]
 +++
 
