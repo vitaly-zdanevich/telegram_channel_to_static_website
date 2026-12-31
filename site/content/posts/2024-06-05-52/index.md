@@ -20,7 +20,7 @@ views = 60
 ids = [52]
 +++
 
-I love this project: free personal VPN on WireGuard (integrated into Linux kernel), works on AWS free tier also [https://github.com/trailofbits/algo](<https://github.com/trailofbits/algo> "Set up a personal VPN in the cloud · 30588 stars · Languages: Python 68%, Jinja 18%, Shell 13% · 1394 commits · 2373 forks · 95 open issues/PRs · AGPL-3.0 · last push 2026-12-30")  
+I love this project: free personal VPN on WireGuard (integrated into Linux kernel), works on AWS free tier also [https://github.com/trailofbits/algo](<https://github.com/trailofbits/algo> "Set up a personal VPN in the cloud · 30587 stars · Languages: Python 71%, Jinja 17%, Shell 11% · 1422 commits · 2374 forks · 87 open issues/PRs · AGPL-3.0 · last push 2026-12-31")  
 
 I found that on MacDonalds Wi-Fi I cannot update my system - looks like it block some activity, but I can with VPN.
 
