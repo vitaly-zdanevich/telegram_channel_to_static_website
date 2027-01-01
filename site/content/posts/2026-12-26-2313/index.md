@@ -18,7 +18,7 @@ next_body = "#photos\n#tbilisi"
 prev_id = 2312
 prev_title = ""
 prev_body = ""
-views = 6
+views = 9
 ids = [2313, 2314, 2315, 2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328]
 
 [[extra.related]]

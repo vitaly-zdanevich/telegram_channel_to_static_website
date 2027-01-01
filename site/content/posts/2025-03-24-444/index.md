@@ -37,6 +37,6 @@ date = "2026-04-15"
 {{ tag(t="security") }}  
 {{ tag(t="webextension") }}  
 
-[https://github.com/extesy/hoverzoom/discussions/670](<https://github.com/extesy/hoverzoom/discussions/670> "Browser extension for Chrome, Firefox, and Edge to zoom images and videos on mouse hover · 2109 stars · Languages: JavaScript 96%, HTML 2%, CSS 1% · 2260 commits · 236 forks · 69 open issues/PRs · last push 2026-12-30")
+[https://github.com/extesy/hoverzoom/discussions/670](<https://github.com/extesy/hoverzoom/discussions/670> "Browser extension for Chrome, Firefox, and Edge to zoom images and videos on mouse hover · 2111 stars · Languages: JavaScript 96%, HTML 2%, CSS 1% · 2261 commits · 236 forks · 67 open issues/PRs · last push 2026-12-31")
 
 {{ img(src="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/releases/download/images-0000/telegram-image-444-5406954455607405651.jpg") }}

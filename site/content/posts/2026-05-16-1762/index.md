@@ -62,14 +62,14 @@ date = "2026-06-24"
 [obsidian.md](http://obsidian.md/) проприетарный софт для заметок в markdown  
 [logseq.com](http://logseq.com/) свободные заметки в markdown  
 [github.com/boo-yee/nixnote2](<http://github.com/boo-yee/nixnote2> "Nixnote - Evernote desktop client for Linux · 5 stars · Languages: C++ 97%, Java 1%, CMake 1% · 2731 commits · GPL-3.0 · last push 2025-10-08") FOSS клиент для Evernote на C++ и Qt  
-[github.com/vitaly-zdanevich/reeknote](<http://github.com/vitaly-zdanevich/reeknote> "Command-line Evernote client · 1 star · Languages: Rust 92%, Shell 5%, Python 2% · 95 commits · 3 open issues/PRs · GPL-3.0 · last push 2026-12-18") мой CLI на Rust  
-[github.com/syncthing/syncthing](<http://github.com/syncthing/syncthing> "Open Source Continuous File Synchronization · 92381 stars · Languages: Go 85%, HTML 7%, JavaScript 6% · 8267 commits · 5731 forks · 407 open issues/PRs · MPL-2.0 · last push 2026-12-29") FOSS синхронизация данных через ваши устройства  
+[github.com/vitaly-zdanevich/reeknote](<http://github.com/vitaly-zdanevich/reeknote> "Command-line Evernote client · 2 stars · Languages: Rust 92%, Shell 5%, Python 2% · 95 commits · 3 open issues/PRs · GPL-3.0 · last push 2026-12-18") мой CLI на Rust  
+[github.com/syncthing/syncthing](<http://github.com/syncthing/syncthing> "Open Source Continuous File Synchronization · 92423 stars · Languages: Go 85%, HTML 7%, JavaScript 6% · 8268 commits · 5735 forks · 405 open issues/PRs · MPL-2.0 · last push 2027-01-01") FOSS синхронизация данных через ваши устройства  
 
 Бесплатный хостинг:  
 [aws.amazon.com/lambda](http://aws.amazon.com/lambda)  
 
 Про стили - чтобы сайты выгляди как надо вам а не дизайнеру:  
-[github.com/openstyles/stylus](<http://github.com/openstyles/stylus> "Stylus - Userstyles Manager · 7101 stars · Languages: JavaScript 83%, CSS 12%, HTML 5% · 5285 commits · 399 forks · 89 open issues/PRs · GPL-3.0 · last push 2026-12-28")  
+[github.com/openstyles/stylus](<http://github.com/openstyles/stylus> "Stylus - Userstyles Manager · 7106 stars · Languages: JavaScript 83%, CSS 12%, HTML 5% · 5294 commits · 400 forks · 87 open issues/PRs · GPL-3.0 · last push 2027-01-01")  
 [userstyles.world/user/vitaly-zdanevich](http://userstyles.world/user/vitaly-zdanevich)  
 [gitlab.com/vitaly-zdanevich-styles/evernote](http://gitlab.com/vitaly-zdanevich-styles/evernote)  
 
